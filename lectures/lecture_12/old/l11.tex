@@ -1,0 +1,458 @@
+% $Header$
+%\RequirePackage{flashmovie}
+
+%\documentclass[xelatex]{beamer}
+\documentclass[professionalfont,xcolor=svgnames]{beamer}
+\pdfpageattr {/Group << /S /Transparency /I true /CS /DeviceRGB>>}
+
+
+    \usepackage[T1,T2A]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage[english,russian]{babel}
+
+	\usepackage[cm-default]{fontspec}
+	\usepackage{xunicode}
+	\usepackage{xltxtra}
+
+%	\usepackage{fourier}
+%\usepackage{cmbright}
+%\usepackage{concrete}
+	\usepackage{media9}
+
+   
+\mode<presentation>
+{
+\usetheme{Malmoe} % Warsaw,Hannover,boxes
+\usecolortheme[RGB={50,100,150}]{structure} 
+%\usecolortheme[named=DimGray]{structure} 
+%\usecolortheme{beaver} % orchid,lily,dolphin,beetle,crane
+\usebackgroundtemplate{\includegraphics[width=\paperwidth]{../quadr-95.png}}
+\setbeamertemplate{navigation symbols}{} 
+\useoutertheme{infolines} 
+%\setbeamerfont{structure}{series=\bfseries} 
+\setbeamertemplate{items}[circle] 
+\setsansfont{Ubuntu}
+}
+
+%% svg import 
+\newcommand{\executeiffilenewer}[1]{%
+{\immediate\write18{#1}}%
+}
+\newcommand{\includesvg}[1]{%
+\executeiffilenewer{inkscape -z -D --file=#1.svg --export-pdf=#1.pdf --export-latex}%
+\input{#1.pdf_tex}%
+}
+%\newcommand{\includesvg}[1]%
+%{\write18{inkscape -z -D --file={#1}.svg --export-pdf={#1}.pdf --export-latex >& /dev/null}%
+%\input{i{#1}.pdf_tex}%
+%}
+
+\hypersetup{
+	unicode=true,
+	bookmarks=false
+}
+
+
+\title []%[Термостаты и Баростаты] % (optional, use only with long paper titles)
+{Лекция 11: Расчёты свободной энергии}
+
+\subtitle
+{Курс: Молекулярное моделирование в применении к биомолекулам}
+
+\author[Головин А.В.] % (optional, use only with lots of authors)
+{Головин ~А.В. \inst{1} }
+
+\institute[МГУ] % (optional, but mostly needed)
+{
+  \inst{1}%
+  МГУ им М.В. Ломоносова, Факультет Биоинженерии и Биоинформатики 
+   }
+
+% - Use the \inst command only if there are several affiliations.
+% - Keep it simple, no one is interested in your street address.
+
+\date[Весна, 2012] % (optional, should be abbreviation of conference name)
+{Москва, 2012}
+\subject{Лекция 11: Расчёты свободной энергии}
+% This is only inserted into the PDF information catalog. Can be left
+% out. 
+
+
+ \pgfdeclareimage[height=0.5cm]{university-logo}{../msu-logo.png}
+ \logo{\pgfuseimage{university-logo}}
+
+% Delete this, if you do not want the table of contents to pop up at
+% the beginning of each subsection:
+\AtBeginSubsection[]
+{
+  \begin{frame}<beamer>{Содержание}
+    \tableofcontents[currentsection,currentsubsection]
+  \end{frame}
+}
+
+
+% If you wish to uncover everything in a step-wise fashion, uncomment
+% the following command: 
+
+%\beamerdefaultoverlayspecification{<+->}
+
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Содержание}
+  \tableofcontents
+  % You might wish to add the option [pausesections]
+\end{frame}
+
+
+\section{Введение}
+
+\begin{frame}{Свободная энергия}{}
+ \begin{itemize}
+  \item
+	  Изменение свободной энергии определяет направление реакции.
+  \item
+	  Сравнивая изменения свободной энергии можно изучать эффективность ингибиторов.
+  \item
+	  Определение значений свободной энергии позволяет соотносить результаты моделирования с экспериментальными результатами.
+ \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Немного теории}{}
+ \begin{itemize}
+\item
+	Так как большинство данных  получено при постоянном давлении, то наиболее распространено выражение свободной энергии как энергии Гиббса.
+\item
+	МД и МК трудно использовать для расчёта энергии Гиббса, так как оба метода “не любят” те места фазового пространства где энергия не минимальна. 
+ \end{itemize}
+\vspace{0.2cm}
+\[ A=k_B T ln \left ( \iint \partial p^N \partial r^N e^{\frac{+H(p^n,r^N)}{k_B T}} \rho( p^N,r^N)\right )	\]
+\end{frame}
+
+\begin{frame}{А что если:}
+	\begin{itemize}
+		\item
+			 Нам надо сравнить свободные энергии этанола и этантиола в воде.
+		 \item
+			 Для решения этой задачи МД и МК могут подойти,
+			 \vspace{0.5cm}
+			  Рассмотрим три метода:
+			  \begin{itemize}
+			\item
+			   Термодинамическая пертурбация.
+		   \item
+			   Термодинамическое интегрирование.
+		   \item
+			   Метод медленного роста.
+			  \end{itemize}
+	\end{itemize}
+\end{frame}
+
+\section{Термодинамическая пертурбация}
+
+\begin{frame}{Термодинамическая пертурбация:}
+	Х - это этанол в кубике воды \\
+	Y - это этантиол в кубике воды
+	\vspace{0.3cm}
+	$$ \Delta A =A_X - A_Y = k_B T ln(\frac{Q_Y}{Q_X}) $$
+	$$ \Delta A= k_B T \left ( \frac
+		{ \iint  \partial p^N \partial r^N e^{-\frac{H_Y(p^n,r^N)}{k_B T}} }
+		{ \iint  \partial p^N \partial r^N e^{-\frac{H_X(p^n,r^N)}{k_B T}} }
+	\right ) $$
+	В терминах средних значений по ансамблю:
+	$$ \Delta A=k_B T \left < exp \left ( \frac{H_Y(p^n,r^N)}{k_B T}- \frac{H_X(p^n,r^N)}{k_B T}\right ) \right >_0 $$ 
+\end{frame}
+
+\begin{frame}{Термодинамическая пертурбация:}
+	$$ \Delta A=k_B T \left < exp \left ( \frac{H_Y(p^n,r^N)}{k_B T}- \frac{H_X(p^n,r^N)}{k_B T}\right ) \right >_0 $$ 
+	$$ - \Delta A=k_B T \left < exp \left ( \frac{H_X(p^n,r^N)}{k_B T}- \frac{H_Y(p^n,r^N)}{k_B T}\right ) \right >_1 $$  \\
+	\vspace{1.0cm}
+	\textbf{Реализация уравнений проста:}\\
+	Нам надо посчитать поведение этанола в воде и для найденных конформаций посчитать энергию этантиола.\\
+   	И для контроля, превращение наоборот. 
+\end{frame}
+
+
+\begin{frame}{Термодинамическая пертурбация:}
+	\begin{itemize}
+		\item
+			Предыдущий подход хорош, если фазовые пространства молекул похожи или значимо пресекаются.
+		\item
+			Если пространства не пересекаются давайте введём состояние 1 между состояниями X и Y т.е.:\\
+			\vspace{0.5cm}
+			$$ k_BT << | H_X -H_Y |  $$
+			$$ - \Delta A=k_B T \left < exp \left ( \frac{( H_Y -H_1 )}{k_BT} - \frac{( H_1 -H_X )}{k_BT} \right ) \right >  $$
+			
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Термодинамическая пертурбация, реализация}
+	$$ U=\sum_{bonds}{ \frac{k_{bi}}{2} ( l_i - l_0)^2} + \sum_{angles}{ \frac{k_{ai}}{2} ( \phi_i - \phi_0)^2} + \sum_{torsions} { \frac{V_n}{2} (1 + cos(n\omega - \gamma))} + $$
+	 $$ + \sum_{i=1}^N \sum_{j=i+1}^N  \left (   4 \epsilon_{ij} \left [ \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^{12} - \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^6  \right ] + 
+	 \frac{q_i q_j}{ 4\pi \epsilon_0 r_{ij}} \right ) $$ \\
+Задаём значение \lambda\,  от 0 до 1 и делаем МД для каждого \lambda\, :
+$$ k_b(\lambda) = \lambda k_b (Y) + (1-\lambda) k_b (X)  \quad
+ k_a(\lambda) = \lambda k_a (Y) + (1-\lambda) k_a (X) $$
+$$ ...... $$
+$$ q (\lambda) = \lambda q (Y) + (1-\lambda) q (X) \quad 
+\epsilon (\lambda) = \lambda \epsilon (Y) + (1-\lambda) \epsilon (X) $$
+$$ \sigma (\lambda) = \lambda \sigma (Y) + (1-\lambda) \sigma (X) $$
+\end{frame}
+
+\begin{frame}{Термодинамическая пертурбация, реализация}
+	\begin{itemize}
+		\item
+			На самом деле для каждого значения параметра сопряжения (\lambda) надо сначала уравновесить систему и только после этого снимать значения энергий.
+		 \item
+			 Расчёт с \lambda\, от 0 до 1 это прямая выборка
+		 \item
+			 Расчёт с \lambda\, от 1 до 0 это обратная выборка 
+		 \item
+			 Бывает двойная выборка
+	\end{itemize}
+\begin{center}
+	\setlength{\fboxsep}{1pt}
+	\fcolorbox{black}{white}{ 
+		\includegraphics[width=0.4\textwidth]{l1.png}  
+		\includegraphics[width=0.4\textwidth]{l2.png}
+}
+\end{center}
+	    \tiny{Иллюстрации: Leach,1996}
+\end{frame}
+
+\section{Термодинамическое интегрирование}
+\begin{frame}{Термодинамическое интегрирование:}
+	\begin{itemize}
+		\item
+        Можно интегрировать изменение энергии по параметру сопряжения
+	\end{itemize}
+	$$ \Delta A= \int_{\lambda=0}^{\lambda=1} \left < \frac{\partial H(p^n,r^N)}{\partial\lambda} 
+	\right >_\lambda \partial\lambda ; \quad 
+	\frac{\partial H}{\partial\lambda} \approx \frac{\Delta H}{\Delta\lambda}$$
+	\begin{center}
+	\setlength{\fboxsep}{1pt}
+                       \begin{figure}
+                                \def\svgwidth{0.9\textheight}
+                                \includesvg{d1}
+                        \end{figure}
+
+	\end{center}
+\end{frame}
+
+
+\begin{frame}{Метод медленного роста}
+	\begin{itemize}
+		\item
+			Делаем маленькие шаги так, что бы Гамольтиан следующего шага был близок к текущему.
+	\end{itemize}
+	\vspace{0.5cm}
+	$$ \Delta A = \sum_{i=0;\lambda=0}^{i=N;\lambda=1}(H_{i+1} -H_i) $$
+\end{frame}
+
+\section{Термодинамические циклы}
+\begin{frame}{Термодинамические циклы}
+	\begin{itemize}
+		\item
+			 Исследователей часто интересует энергия нековалентного связывания лиганда с рецептором.
+		 \item
+			 Допустим у на есть два лиганда. Можно посчитать их $\Delta\Delta G$ просто промоделировав процесс связывания, но это трудно исполнимо. 
+		 \item
+			 Так как свободная энергия это функция состояния, то:
+	\end{itemize}
+	\begin{center}
+             \begin{figure}
+                      \def\svgwidth{0.9\textheight}
+                      \includesvg{cycle1}
+             \end{figure}
+	\end{center}
+	Надо всего-то посчитать переход из одного лиганда в другой, как в растворе, так и в белке. 
+\end{frame}
+	
+\begin{frame}{Расчёт абсолютного изменения свободной энергии}
+	\begin{itemize}
+		\item
+			 Основная идея — это делать термодинамические циклы через состояния комплекса в растворе и газовой фазе. 
+	\end{itemize}
+	\begin{center}
+        \begin{figure}
+                \def\svgwidth{1.0\textheight}
+                \includesvg{cycle2}
+         \end{figure} 
+	\end{center}
+$$	\Delta G_{bind}= \Delta G_{gas}(R+L \rightarrow  RL ) + \Delta G_{sol}(RL) - \Delta G_{sol}(R)-  \Delta G_{sol}(L) $$
+	подставляем: $$ \Delta G_{sol}(X)= \Delta G_{gas}(X \rightarrow 0 )- \Delta G_{sol}(X \rightarrow 0 )$$
+	и $\Delta G_{gas} $ сокращается $$	\Delta G_{bind}= \Delta G_{sol}(L \rightarrow 0 ) -\Delta G_{sol}(LR \rightarrow R ) $$
+\end{frame}
+
+
+\section{Расчёт изменения энтальпии и энтропии}
+
+\begin{frame}{Расчёт изменения энтальпии и энтропии}
+	\begin{itemize}
+		\item
+			 Изменение свободной энергии может быть рассчитано достаточно точно. В хороших случаях ошибка всего 1 ккал/моль.
+		 \item
+			 Изменение энтальпии можно было бы посчитать сравнив потенциальные энергии двух систем, но там достаточно большие значения с большими ошибками. 
+		 \item
+			 На сегодняшний момент расчёт энтальпии и энтропии в моделирование даёт ошибки на порядок большие, чем расчёт свободной энергии.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Компоненты свободной энергии}
+ При использовании термодинамического интегрирования: 
+ $$ \Delta A= \int_{\lambda=0}^{\lambda=1} \left < \frac{\partial H(p^n,r^N)}{\partial\lambda} 
+   \right >_\lambda \partial\lambda $$
+   $$ \left < \frac{\partial H}{\partial\lambda} \right > = \left < \frac{\partial H_{bond}}{\partial\lambda} + 
+        \frac{\partial H_{angle}}{\partial\lambda} ... \right >$$
+   $$ \Delta A= \Delta A_{bond} + \Delta A_{angle} $$
+
+	\begin{itemize}
+		\item	
+			Необходимо отметить, что только сумма компонент является осмысленной. 
+		\item
+			Интересное применение этого подхода получило исследование связывания биотина со стрептавидином.
+	\end{itemize}
+\end{frame}
+\section{Подводные камни и особенности}
+\begin{frame}{Подводные камни}
+	\begin{itemize}
+		\item
+			 Существует два основных источника ошибок:
+			 \begin{itemize}
+				 \item
+			 Неточность расчёта гамилтиана, ошибки в силовом поле, неправильный расчёт взаимодействий .
+		 \item
+			 Недостаточная выборка из фазового пространства. 
+			 \end{itemize}
+		 \item
+			 К сожалению нет рецепта для определения достаточности выборки. 
+		 \item
+			 Сравнение прямой и обратной выборки может указывать на гистерезис.  Если выборка маленькая  гистерезис будет стремится к 0. Это явный признак малой выборки.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Особенности применения методов}
+	\begin{itemize}
+		\item МК используют для малых жестких молекул.
+		\item МД используют для крупных информационно подвижных  молекул. 
+		\item Метод медленного роста почти не используют, так как считается, что молекула не успевает адаптироваться к  изменению \lambda.
+		\item Преимущество интегрирования и пертурбации это возможность уточнить некий диапазон \lambda\, без пересчёта остальных  значений.
+		\item Возможно динамическое изменение \lambda.
+		\item Иногда используют модифицированные потенциалы.
+	\end{itemize}
+\end{frame}
+
+
+\section{Потенциал средней силы}
+\begin{frame}{Потенциал средней силы}
+	\begin{itemize}
+		\item
+			 Мы рассмотрели изменение свободной энергии при "мутации" вещества.
+		 \item
+			 Изменение свободной энергии вдоль какой либо координаты (расстояние. торсионный угол  и т.д.) называют потенциал средней силы (PMF)
+		 \item
+			 Этот  процесс выглядит гораздо более "физичным"
+		 \item
+			 Опять же проблема: МД и МК "не хотят уходить" из областей с низкой энергией.
+ 	 \end{itemize}
+\end{frame}
+			 
+\begin{frame}{PMF, umbrella sampling}
+	\begin{itemize}
+		\item Umbrella sampling (US) модифицирует потенциал, что позволяет эффективно исследовать области с высокой энергией.
+		\item Модификация потенциала записывается как пертурбация:	 
+	\end{itemize}
+	\vspace{0.5cm}
+	$ \dot{U}(r^N)= U(r^N) - W(r^N) $, где часто: $ W(r^N)=k_w(r^N-r_0^N)^2 $ \\
+	\vspace{0.5cm}
+	Естественно, что распределение не Больцмановское. Но можно поправить: 
+	$$ <A>=\frac { \left < A(r^N)e^{+\frac{W(r^N)}{k_B T}} \right >_W }
+	             { \left < e^{+\frac{W(r^N)}{k_B T}} \right >_W } $$
+
+\end{frame}
+	
+\begin{frame}{Пример:}
+	Рассмотрим диссоциацию протофибрилы и одной молекулы аммилойдного пептида. 
+\begin{center}
+	\setlength{\fboxsep}{1pt}
+	\fcolorbox{black}{white}{ 
+	\includegraphics[width=0.8\textwidth]{umbrella_schematic2.jpg}
+} 
+\end{center}
+\tiny{ Иллюстрация: Justin Lemkul, http://www.bevanlab.biochem.vt.edu}
+\end{frame}
+	
+\begin{frame}{Пример:}
+	\begin{itemize}
+	\item Запустим: \\ \vspace{0.1cm}
+\tiny\texttt grompp -f umbrella.mdp -c conf0.gro -p topol.top -o umbrella0.tpr  \\
+...  \\
+grompp -f umbrella.mdp -c conf450.gro -p topol.top  -o umbrella22.tpr
+\normalsize
+\item Обработаем: \\ \vspace{0.1cm}
+	\tiny\texttt g\_wham -it tpr-files.dat -if pullf-files.dat -o -hist -unit kCal \\
+\normalsize
+\item  Итого:
+	\end{itemize}
+	\begin{center}	
+	\setlength{\fboxsep}{1pt}
+	\fcolorbox{black}{white}{
+		\includegraphics[width=0.45\textwidth]{PMF_WT_31windows.jpg}	
+		\includegraphics[width=0.45\textwidth]{histo.jpg}	
+	} 
+	\end{center}
+	\vspace{-0.2cm}
+\tiny{ Иллюстрация: Justin Lemkul, http://www.bevanlab.biochem.vt.edu}
+\end{frame}
+
+
+\section{Другие методы}
+
+\begin{frame}{"Быстрые" методы расчёта свободной энергии}
+	\begin{itemize}
+		\item Очевидно, что расчёт свободной энергии это ресурсоёмкий процесс. 
+		\item Один из путей, как \lambda-динамика, это получение информации о наборе молекул за один расчёт.
+		\item Другой путь это ограничение количества запусков для получения результата.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{$\lambda$-динамика}
+	\begin{itemize}
+		\item Основная суть — это изменение $\lambda$ в ходе моделирования, причём изменение не только от одного вещества к другому, но к множеству других.
+		\item Например исследуем как меняется $\lambda$ при исследовании многих заместителей.
+	\end{itemize}
+	\begin{center}	
+	\setlength{\fboxsep}{1pt}
+	\fcolorbox{black}{white}{
+		\includegraphics[width=0.9\textwidth]{nihms136554f2.jpg}	
+	} 
+
+	\end{center}
+	\vspace{-0.2cm}
+	\tiny{ Иллюстрация: J Comput Chem. 2009 Aug;30(11):1692-700. Knight JL, Brooks CL 3rd. }
+\end{frame}
+
+\begin{frame}{Linear response (LR)}
+	\begin{itemize}
+		\item Суть идеи состоит в проведении всего двух запусков: комплекса и лиганда в воде. 
+		$$ \Delta G= \beta (< U^{el}_{LR} > -  < U^{el}_{LS} >) + \alpha (< U^{VdW}_{LR} > - < U^{VdW}_{LS}>) $$
+        $$ \Delta G_{hydr}= \beta < U^{el}_{hydr} > + \alpha < U^{VdW}_{hydr} >  + \gamma SASA $$
+	\item Где коэффициенты находятся либо аналитически, либо, как во втором случае эмпирически, подгонкой.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\begin{center}
+	Вопросы?
+	\end{center}
+\end{frame}
+
+
+\end{document}
+
+

@@ -1,0 +1,530 @@
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Уравнение Шредингера}
+	\[ \left ( -\frac{\hbar^2}{m}( \left [ \frac{\partial^2}{\partial x} + \frac{\partial^2}{\partial y} + \frac{\partial^2}{\partial z} \right ] +V \right )
+		\Psi (r,t) = i\hbar \frac{\partial \Psi(r,t)}{\partial t} 
+	\]
+	Или:
+	\[
+		H\Psi = E\Psi ; \quad H= \frac{-\hbar^2}{m} \nabla^2 - \frac{Ze^2}{4\pi \varepsilon_0 r}
+	\]
+  В молекулярной механике где апроксимируем электронную плотность уравнениями класической физики.
+	\[
+		F= m \frac{\partial^2r}{\partial t^2}
+	\]
+   Осталось придумать как следить за эволюцией системы во времени.
+
+\end{frame}
+
+
+\begin{frame}{Простое уравнение силового поля (СП)}
+
+\begin{center}
+$$ U=\sum_{bonds}{ \frac{k_i}{2} ( l_i - l_0)^2} + \sum_{angles}{ \frac{k_i}{2} ( \phi_i - \phi_0)^2} + \sum_{torsions} { \frac{V_n}{2} (1 + cos(n\omega - \gamma))} + $$
+$$ + \sum_{i=1}^N \sum_{j=i+1}^N  \left (   4 \epsilon_{ij} \left [ \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^{12} - \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^6  \right ] + 
+\frac{q_i q_j}{ 4\pi \epsilon_0 r_{ij}} \right ) $$  
+    \begin{tikzpicture} [xscale=.7,yscale=.6]
+%bond
+        \node (b1) at (4,3) {};
+        \node (b2) at (6,3) {};
+        \node (b3) at (0,0) {Молеклярная динамика};
+        \node (b4) at (10,0) {Монте-Карло};
+        \draw [ color   = red,   thick, ->  ] (b1) -- (b3);
+        \draw [ color   = blue,   thick, ->  ] (b2) -- (b4);
+        \end{tikzpicture}
+
+\end{center}
+
+\tiny{%
+\[ v(t+\frac{\Delta t}{2})=v(t-\frac{\Delta t}{2}) + \frac{F(t)}{m} \Delta t
+    \qquad
+    \qquad
+acc \left (o \to \eta \right)=min \left (1, exp \left \{ -\beta \left [ U(r^{N}) -U(r^{N})
+\right ] \right \}  \right ) 
+\]
+}
+\end{frame}
+
+\begin{frame}{Молекулярная динамика}
+\begin{figure}
+\centering
+\begin{tikzpicture}[node distance=1cm, auto]  
+\tikzset{%
+    mynode/.style={rectangle,draw=brown, top color=blue!10,bottom color=blue!10 },
+    myarrow/.style={->, >=latex', shorten >=1pt, thick},
+    mylabel/.style={text width=7em, text centered} 
+}  
+\node (nGray)   [mynode]   at      (0, 3) 
+{%
+    \begin{minipage}{0.4\textwidth}
+        \footnotesize Рассчёт силы действующей на атом  
+        \begin{center}
+        \normalsize
+$ F_i= \sum_j F_{ij} $
+       \end{center}
+    \end{minipage}
+};
+\node (nRed)    [mynode]    at      (5, 0)
+{%
+    \begin{minipage}{0.4\textwidth}
+       \footnotesize Расчёт новых координат  
+        \normalsize
+        \begin{center}
+            $ \frac{\partial^2r_i}{\partial t^2}=\frac{F_i}{m_i} $ \\
+            $ \frac{\partial r_i}{\partial t} =v_i , \frac{\partial
+            v_i}{\partial t} = \frac{F_i}{m_i} $
+       \end{center}
+    \end{minipage}
+};
+\node[mylabel, below of=nGray] (label1) at (-1,2) {%
+    \begin{minipage}{0.1\textwidth}
+           \[ \Delta t \]
+    \end{minipage}
+   };  
+\draw [ color   = red,   ultra thick,  -> ](nGray) |- (nRed);
+\draw [ color   = brown, ultra thick,  -> ](nRed) |- (nGray);
+
+
+
+\end{tikzpicture} 
+\medskip
+\end{figure}
+
+\end{frame}
+
+\begin{frame}{Коллективные переменные (CV)}
+    \begin{itemize}
+        \item Положение всех атомов в пространстве явно избыточная информация
+            для описания некоторых простых процессов
+        \item Коллективные переменные это некоторые значения которые наиболее
+            значительно изменяются в ходе процесса, который нас интересует
+        \item Трудно предположить заранее все важные коллективные переменные 
+        \item Недостаток описания приводит к гистерезису
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Примеры коллективных переменных}
+    \centering
+    \begin{tabular}{ccc}
+ALPHABETA	& ALPHARMSD	&ANGLE	\\
+ANTIBETARMSD & CELL	& CH3SHIFTS	\\
+CONSTANT	& CONTACTMAP & COORDINATION \\
+DHENERGY & DIHCOR	& DIPOLE	\\
+DISTANCE	&ENERGY	& GYRATION	\\
+NOE	& PARABETARMSD & PATHMSD	\\
+PATH & POSITION	& PROPERTYMAP	\\
+RDC & TORSION	 & VOLUME\\
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Пример анализа на основе CV}
+    \[ E \approx -\frac{1}{\beta}log(P) \]
+\centering
+\includegraphics[width=0.7\textwidth]{cv1cv2}
+\end{frame}
+
+
+
+
+
+\begin{frame}{Общая схема}
+\includegraphics[height=0.9\textheight]{enhancedmethods.pdf}
+\end{frame}
+
+
+\begin{frame}{Методы с сохранением исходного распределения конформаций}
+	\begin{itemize}
+		\item С переходом между ансамблями c репликами: REMD, 
+	        \item С переходом между ансамблями \textbf{без} реплик:  AWH
+		\item Без перехода между ансамблями: Adiabatic free energy dynamics, TAMD и Self-guided Molec-
+ular/Langevin Dynamics
+	\end{itemize}
+\end{frame}
+
+ \section{REMD}
+ \begin{frame}
+{Метод обмена репликами (REMD)}
+     \begin{itemize}
+         \item Основная идея: запустить параллельно несколько счётов с разными температурами.
+          \item Мы можем выбрать правило когда производить обмен конформациями.
+          \item Если мы проводим обмен когда потенциальная энергия одной из
+                реплик ниже чем других, то это похоже на моделирование отжига.
+            \item Такой подход часто используется для моделирования самосборки.
+      \end{itemize}
+ \end{frame}
+
+
+ \begin{frame}
+{REMD}
+     \begin{itemize}
+         \item Цель метода это ускорить сканирование (sampling) конформационного
+     пространства. 
+         \item Применимо к переходам через значимые энергетические барьеры.
+         \item В Gromacs обмен между репликами происходит случайно по условию:
+    \end{itemize}
+\vspace{0.2cm}
+     \[ P(1 \leftrightarrow 2)=\min\left(1,\exp\left[
+             \left(\frac{1}{k_B T_1} - \frac{1}{k_B T_2}\right)(U_1 - U_2)
+              \right] \right)
+     \]
+\vspace{0.2cm}
+     A скорости маштабируются:  $(T_1/T_2)^{\pm0.5}$
+ \end{frame}
+
+\begin{frame}{REMD}
+\centering
+ \begin{tikzpicture}[node distance=1cm, auto ]
+\tikzset{%
+%mynode/.style={rectangle,draw=black!50, top color=green!10,bottom color=blue!10 },
+mynode/.style={rectangle,draw=white!50, top color=white!10,bottom color=white!10 },
+myarrow/.style={->, >=latex', shorten >=1pt, thick},
+mylabel/.style={text width=7em, text centered}
+fuzzy/.style={decorate, decoration={random steps,segment length=0.5mm,amplitude=0.15pt}}]
+}
+\node (1) [mynode] at (3, 8) {4};
+\node (2) [mynode] at (3, 7) {3};
+\node (3) [mynode] at (3, 6) {2};
+\node (4) [mynode] at (3, 5) {1};
+\node (5) [mynode] at (3, 4) {0};
+\node (6) [mynode] at (5, 8) {3};
+\node (7) [mynode] at (5, 7) {4};
+\node (8) [mynode] at (5, 6) {2};
+\node (9) [mynode] at (5, 5) {1};
+\node (10) [mynode] at (5, 4) {0};
+\node (11) [mynode] at (7, 8) {2};
+\node (12) [mynode] at (7, 7) {0};
+\node (13) [mynode] at (7, 6) {1};
+\node (14) [mynode] at (7, 5) {3};
+\node (15) [mynode] at (7, 4) {4};
+\node (16) [mynode] at (9, 8) {2};
+\node (17) [mynode] at (9, 7) {0};
+\node (18) [mynode] at (9, 6) {3};
+\node (19) [mynode] at (9, 5) {1};
+\node (20) [mynode] at (9, 4) {4};
+\node (21) [mynode] at (6, 8) {$\dots$};
+\node (22) [mynode] at (6, 7) {$\dots$};
+\node (23) [mynode] at (6, 6) {$\dots$};
+\node (24) [mynode] at (6, 5) {$\dots$};
+\node (25) [mynode] at (6, 4) {$\dots$};
+\node (26) [mynode] at (2, 8) {\includegraphics[scale=0.13]{remd_1_1}};
+\node (27) [mynode] at (2, 7) {\includegraphics[scale=0.13]{remd_1_2}};
+\node (28) [mynode] at (2, 6) {\includegraphics[scale=0.13]{remd_1_3}};
+\node (29) [mynode] at (2, 5) {\includegraphics[scale=0.13]{remd_1_4}};
+\node (30) [mynode] at (2, 4) {\includegraphics[scale=0.13]{remd_1_5}};
+\node (31) [mynode] at (10.2, 8) {\includegraphics[scale=0.15]{remd_2}};
+\node (32) [mynode] at (10, 4) {\includegraphics[scale=0.15]{remd_3}};
+\node (33) [mynode] at (1, 9) {};
+\node (34) [mynode] at (1, 3) {};
+\node (35) [mynode] at (10, 3) {};
+\node (36) [mynode] at (0.5, 6) {\rotatebox{90}{\small{Индекс температуры}}};
+\node (37) [mynode] at (6, 2.5) {\small{Время}};
+\begin{scope}[->,rounded corners=2mm]
+\draw [ color = black!50, thick, -> ](1.east) -> (7.west);
+\draw [ color = black!50, thick, -> ](2.east) -> (6.west);
+\draw [ color = black!50, thick, -> ](3.east) -> (8.west);
+\draw [ color = black!50, thick, -> ](4.east) -> (9.west);
+\draw [ color = black!50, thick, -> ](5.east) -> (10.west);
+\draw [ color = black!50, thick, -> ](11.east) -> (16.west);
+\draw [ color = black!50, thick, -> ](12.east) -> (17.west);
+\draw [ color = black!50, thick, -> ](13.east) -> (19.west);
+\draw [ color = black!50, thick, -> ](14.east) -> (18.west);
+\draw [ color = black!50, thick, -> ](15.east) -> (20.west);
+\draw [ color = black!50, thick, -> ](34) -> (33);
+\draw [ color = black!50, thick, -> ](34) -> (35);
+\end{scope}
+\end{tikzpicture} 
+\end{frame}
+
+
+ \begin{frame}{REMD: количество реплик}
+     Разница между температурами (репликами):
+     \[
+     U_1 - U_2 =  N_{df} \frac{c}{2} k_B (T_1 - T_2)
+ \]
+где $N_{df}$ это количестве степеней свободы и "с" это величина от 1 до 2 для
+системы белок вода.\\
+Если $T_2 = (1+\epsilon) T_1$ тогда вероятность обмена:
+\[
+P(1 \leftrightarrow 2)
+  = \exp\left( -\frac{\epsilon^2 c\,N_{df}}{2 (1+\epsilon)} \right)
+\approx \exp\left(-\epsilon^2 \frac{c}{2} N_{df} \right)
+\]
+Таким образом для вероятности обмена  $e^{-2}\approx 0.135$
+получаем $\epsilon \approx 2/\sqrt{c\,N_{df}}$.\\
+И если мы контролируем длину
+связей, то: $N_{df} \approx 2\, N_{atoms}$\\ 
+и при  $c$ = 2 надо использовать:
+$\epsilon=1/\sqrt{N_{atoms}}$.
+\end{frame}
+
+\begin{frame}{Результат REMD}
+         \centering
+\begin{tikzpicture}\node {
+\includegraphics[width=0.45\textwidth]{rem_path_}
+\includegraphics[width=0.45\textwidth]{rem_path_0_}
+};
+\end{tikzpicture}
+
+\end{frame}
+
+\begin{frame}{REST и REST2}
+	\begin{itemize}
+		\item Этот подход основан на partial tempering, т.е.  скалировании параметров силового поля для части системы 
+		\item У каждой реплики свой уровень маштабирования  параметров , в моделировании идет обмен репликами
+		\item 	В  REST2 члены функции энергии  дополнительно масштабируются на $T_m/T_0$, 
+		\item Компания Schr\"{o}dinger предложила для относительной свободной энергии связывания  одновременно выполненять алхимические преобразования лиганда и  примененять REST2 к области вокруг лиганда. Это FEP+
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Оценка сэмплинга}
+	\includegraphics[width=0.3\textwidth]{goodmixing.png}
+	\includegraphics[width=0.3\textwidth]{slowmixing.png}
+        \includegraphics[width=0.3\textwidth]{sepmixing.png}
+\end{frame}
+
+\begin{frame}{Расширение ансамбля}
+	Моделирование расширенного ансамбля похожа на обмен репликами, но использует только одну траекторию, перемещающуюся между состояниями $K$. 
+
+	В частности, одна реплика или «ходок» выбирает пары $(x,k)$ из общего распределения конфигураций
+
+	\[
+	\nu(x,k) \propto e^{g_k-u_k(x)},	
+	\]
+	Распределение:
+	\[
+	\nu(k | x) = \frac{e^{g_k - u_k(x)}}{\sum\limits_{k'=1}^K e^{g_{k'} - u_{k'}(x)}}.
+	\]
+
+\end{frame}
+
+\begin{frame}{}
+\includegraphics[width=.3\textwidth]{emptywell.png}
+\includegraphics[width=.3\textwidth]{halfwell.png}
+\includegraphics[width=.3\textwidth]{fullwell.png}
+	\begin{itemize}
+		\item В начале смещающие веса как функция термодинамического состояния неизвестны.
+		\item По мере моделирования случайный шагоход выбирает состояния и откладывает  вероятность посещения в каждом месте. 
+		\item В конце моделирования веса, заданные высотой вероятности в каждой лунке, равны свободной энергии каждой точки. 
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Wang-Landau AWH}
+ WL: \[
+h_{\mathrm{new}}(i) = h_{\mathrm{old}}(i) + 1,
+g_{i,\mathrm{new}} = g_{i,\mathrm{old}} - \delta.
+    \]
+
+AWH: \[
+	g_{i,new} = g_{i,old} - t^{-1}\nu(x|k),
+	h_{\mathrm{new}}(i) = h_{\mathrm{old}}(i) + \nu(i|x),
+g_{i,\mathrm{new}} = g_{i,\mathrm{old}} - \ln{\frac{h_{\mathrm{new}}(i)K}{N}},
+\]
+\end{frame}
+
+\begin{frame}{Использование СV для влияния на МД, ABMD}
+    \textbf{adiabatic biased MD}
+    \[ 
+        V(\rho(t)) = \left \{ \begin{array}{ll} \frac{K}{2}\left(\rho(t)-\rho_m(t)\right)^2, &\rho(t)>\rho_m(t)\\ 0, & \rho(t)\le\rho_m(t), \end{array} \right .
+    \]
+    \[
+        \rho(t)=\left(CV(t)-TO\right)^2
+    \]
+    Суть метода состоит в движении системы к заданным занчениям CV используя
+    гармонический потенциал, котрый изменяет термические флуктуации если система
+    не движется к заданным значениям CV.
+\end{frame}  
+
+\begin{frame}{TAMD/d-AFED и EXTENDED LAGRANGIAN в Plumed}
+	\[
+		V=\sum_i \frac{k_i}{2} (x_i-s_i)^2 + \sum_i \frac{\dot{s}_i^2}{2m_i}
+	\]
+	\begin{itemize}
+		\item
+	Таким образом, результирующий потенциал похож на RESTRAINT, но центр удержания перемещается со временем в соответствии с гамильтоновой динамикой.
+		\item
+			Можно обеспечить ненулевое трение. Затем это используется в термостате Ланжевена, чтобы реализовать метод TAMD/dAFED. 
+		\item
+			Обычно в TAMD используется динамика Ланжевена с завышенными параметрами, а в dAFED - гауссовский термостат.
+	\end{itemize}
+\end{frame}
+
+
+
+
+
+\begin{frame}{Общая схема}
+\includegraphics[height=0.9\textheight]{enhancedmethods.pdf}
+\end{frame}
+
+\begin{frame}{Управляемые методы (неравновесные), steered MD}
+    Позволяет добавлять временно зависимый гармонический потенциал на одну или
+    несколько переменных. 
+    \[ 
+        V(\vec{s},t) = \frac{1}{2} \kappa(t) ( \vec{s} - \vec{s}_0(t) )^2
+\]
+или 
+
+    \begin{eqnarray*} H_\lambda(X,t)&=&H(X)+U_\lambda(X,t)\\ &=&H(X)+\frac{k(t)}{2}(s(X)-\lambda(t))^2\\ &=&H(X)+\frac{k(t)}{2}(s(X)-s_0-vt)^2. \end{eqnarray*}
+%\begin{fram
+%    Jarzynski $\Delta F=-\beta^{-1}\ln \langle \exp^{-\beta W} \rangle $
+\end{frame} 
+
+
+\begin{frame}{Использование СV для влияния на МД, WALLS}
+Суть очень проста выставление "стен" в виде штрафа за пределами занчения CV
+\[ 
+    \sum_i {k_i}((x_i-a_i+o_i)/s_i)^e_i
+\]
+\end{frame}
+
+
+\begin{frame}{Сэмплирование к известной цели, локализация}
+	\begin{itemize}
+		\item 	В широком смысле локализация означает выборку только в небольшом, четко определенном объеме конфигурационного пространства. 
+		\item	Выборка усиливается путем указания начальных и конечных координат моделирования и локализации их в четко определенной области пространства 
+		\item	Локализованная выборка в пределах области $i$ может быть достигнута либо наложением ограничений вокруг $z_i$, либо ограничивающим потенциалом $U^{\mathrm{bias}}_i(x)$ .
+	\end{itemize}
+\end{frame}
+
+
+\begin{frame}{МД в моделировании самосборки белка}
+  \setlength{\fboxsep}{3pt}
+   \fcolorbox{black}{white}{\includegraphics[height=0.7\textheight]{g48.png}}
+   \tiny{DOI: 10.1038/NPHYS1713}
+\end{frame}
+
+
+\begin{frame}{Adaptive seeding}
+        \begin{itemize}
+            \item Традиционный подход: несколько длинных траекторий
+            \item Альтернатива: методы стохастического кинетического
+                сканирования.
+	\item Reinforcement Learning Based Adaptive Sampling (REAP)	
+         \end{itemize}
+     \vspace{0.2cm}
+     Фолдинг это стохастический процесс с экспоненциальной кинетикой,т.е.
+     количество молекул,которые собрались: \[ f(t) = M [ 1–exp^{(-kt)}] \]
+    для малых  времён: \[ f(t) \sim  Mkt \quad M \sim 10,000 procs, k \sim
+    1/10,000ns, t \sim 20ns/proc \]
+    ожидается, что можно увидеть 20 раз сборку белка.
+    \begin{itemize}
+        \item Это эффективно.
+        \item Эргодично
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Accelerated MD}
+    \[ 
+	\Delta V(r) = \left \{ \begin{array}{ll} \frac{(E-V(r))^2}{\alpha+E-V(r)}, &V(r)<E\\ 
+	0, & V(r)>E, \end{array} \right .
+    \]
+
+\end{frame}
+
+
+\begin{frame}{Метадинамика}
+    \[
+        V(\vec{s},t) = \sum_{ k \tau < t} W(k \tau) \exp\left( -\sum_{i=1}^{d} \frac{(s_i-s_i^{(0)}(k \tau))^2}{2\sigma_i^2} \right).
+    \]
+    \begin{center}
+\includegraphics[width=0.6\textwidth]{meta-w}
+    \end{center}
+\end{frame}    
+
+\begin{frame}{ Well tempered metadynamics}
+
+        \[
+            V({s},t)= \sum_{t'=0,\tau_G,2\tau_G,\dots}^{t'<t} W e^{-V({s}({q}(t'),t')/\Delta T} \exp\left( -\sum_{i=1}^{d} \frac{(s_i({q})-s_i({q}(t'))^2}{2\sigma_i^2} \right)
+        \]
+
+Этот вариант метадинамики позволяет добавлять энергию более акккуратно, что
+приводит к тому, что добавленое количество энергии начинает стремиться к
+энергии перехода между состояниями. 
+
+\end{frame}     
+
+\begin{frame}{Обсуждение}
+    Премущества
+    \begin{itemize}
+        \item
+            Ускорение событий путём выталкивания системы из известной области
+        \item 
+            Знание результата не нужно, возможно все, что может быть в этой
+            системе
+        \item
+            Возможность востановить профиль поверхности потенциальной энергии
+    \end{itemize}
+    Недостатки
+    \begin{itemize}
+        \item
+            Динамика и температура измененны человеком.
+        \item 
+            Данные о кинетики процессов не доступны (а может  и нет :
+            arXiv:1309.5323, Tiwari \& Parrinello)
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Выбор CV}
+    Правильный выбор CV это критический момент, вот некоторые требования:
+    \begin{itemize}
+        \item
+            CV должны описывать процесс иинтереса
+        \item 
+            Включать все медленно изменяющиеся степени свободы
+        \item 
+            Количество CV должно быть не большим
+        \item
+            Используйте химическую/физическую интуицию
+        \item 
+            Подход проб и ошибок
+    \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Метадинамика с обменом между CV}
+    Используя правило Метрополиса:
+    \[
+        \min\left( 1, \exp \left[ \beta ( V_G^a(x^a,t)+V_G^b(x^b,t)-V_G^a(x^b,t)-V_G^b(x^a,t) ) \right] \right)
+    \]
+    Запускаются несколько паралельных траекторий c разными CV, которые обмениваются
+    конформациями как в REMD
+
+\end{frame}
+
+\begin{frame}{Примеры с использованием метадинмики}
+    Образование структуры белка на основе знания химических сдвигов и реконструкция FES   белка :\\
+\begin{center}
+    \includegraphics[width=0.5\textwidth]{be_nmr}
+    \includegraphics[width=0.3\textwidth]{be_ss_change}\\
+\end{center}   
+    doi: 10.1073/pnas.1218350110.
+\end{frame}
+
+\begin{frame}{Примеры с использованием метадинмики}
+    Изучение процесса фолдинга белка: \\
+\begin{center}
+    \includegraphics[width=0.4\textwidth]{trpc}
+    \includegraphics[width=0.2\textwidth]{gb1-states}\\
+\end{center}   
+\tiny JOURNAL OF CHEMICAL THEORY AND COMPUTATION, 5, 2197 (2009) 
+\end{frame}
+
+\begin{frame}{Примеры с использованием метадинмики}
+    Определение пути лиганда к сайту связывания:\\
+\begin{center}
+    \includegraphics[width=0.3\textwidth]{funnel.png}
+    \includegraphics[width=0.3\textwidth]{funnel-scheme}
+\end{center}   
+    doi: 10.1073/pnas.1303186110
+\end{frame}
+
+\begin{frame}{Примеры с использованием метадинмики}
+    Аккуратное определение механизма связывания лиганда: \\
+\begin{center}
+    \includegraphics[height=0.7\textheight]{hiv_scheme}\\
+\end{center}   
+\tiny JOURNAL OF THE AMERICAN CHEMICAL SOCIETY, 131, 11811 (2009)
+\end{frame}

@@ -1,0 +1,426 @@
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Содержание}
+  \tableofcontents
+  % You might wish to add the option [pausesections]
+\end{frame}
+
+
+\section{Свойства лигандов}
+
+\begin{frame}{Описание молекул}{}
+ \begin{itemize}
+	 \item Molecular descriptors. Параметры молекул это некие свойства в количественном описании, которые можно легко рассчитать зная только формулу молекулы. \\
+		 \vspace{1cm}
+		 \textbf{Примеры:}
+		 \begin{itemize}
+			 \item Молекулярная масса
+				 \item Количество атомов
+				 \item Распределение вода/октан
+				 \item Электротопологические индексы
+				 \item Молярная поляризуемость
+				 \item Топологические двугранные углы
+ \end{itemize}
+ \end{itemize}
+\end{frame}
+
+\begin{frame}{Описание молекул}{}
+ \begin{itemize}
+	 \item 1D,брутто формула \\
+		 \begin{itemize}
+			 \item Молекулярная масса
+			 \item Количество атомов
+        \end{itemize}
+    \item 2D, структура 
+		 \begin{itemize}
+				 \item Распределение вода/октан
+                 \item Fingerprints
+				 \item Топологические двугранные углы
+ \end{itemize}
+    \item 3D, пространственная структура 
+		 \begin{itemize}
+				 \item Дипольный момент
+                 \item Объем и поверхность  молекулы 
+				 \item Частичные заряды на атомах
+ \end{itemize}
+ \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}{Распределение октанол/вода}{}
+ \begin{itemize}
+	 \item		  log P где Р степень распределения вещества  в системе  октанол/вода. 
+	 \item		   Для некоторых  веществ трудно определить экспериментально.
+	 \item		    Можно использовать метод пертурбации свободной энергии. Есть ряд неудобств.
+	 \item			 Используют фрагментарный подход. Распределение для молекулы равно сумме распределения компонентов с коэффициентами.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Реализация: CLOGP}
+	\begin{itemize}
+		\item	 Предложено разбивать молекулу по одинарным связям на фрагменты.  
+	\end{itemize}
+	\begin{center}
+        %\setlength{\fboxsep}{10pt}
+        %  \fcolorbox{black}{white}{%
+           \includegraphics[width=0.8\textwidth]{leach1.png}
+        %}
+	\end{center}
+	\tiny{Leach,1996}
+	\end{frame}
+
+\begin{frame}{Молярная рефрактивность}
+Молярная рефрактивность отражает способность газа преломлять свет, что так же отражает поляризуемость молекулы.
+$$ MR=\frac{(n^2-1)MW}{(n^2+1)d} $$
+\textit{d} это плотность\\ 
+\textit{n} это некий индекс не сильно изменяющийся для органических соединений.
+\begin{itemize}
+	\item
+		На основании этого значения часто судят о размере молекулы и собственно плотности вещества
+    \item
+        Применяют разбиение на фрагметны, как в CLOGP
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Топологические индексы.}
+	\begin{itemize}
+		\item Хол и Кир предложили множество индексов позволяющих судить о молекуле в одной цифре.
+	\end{itemize}
+$$ v = \frac{p_i - h_i}{Z_i -p_i - 1} $$	
+{\tiny
+$ p $ : количество s и p  электронов ;
+$ h $ : количество атомов водорода при атоме; $d = p - h $  \\}
+\normalsize
+\textbf{Chi — молекулярные соединения:}
+\centering
+\begin{columns}
+	\begin{column}{0.3\textwidth}
+		\small
+			$$ ^0 \chi =\sum_{atoms} (d_i)^{-1/2}  $$
+			$$ ^0 \chi^v =\sum_{atoms} (v_i)^{-1/2}  $$
+			$$ ^1 \chi =\sum_{atoms} (d_id_j)^{-1/2}  $$
+			$$ ^1 \chi^v =\sum_{atoms} (v_iv_j)^{-1/2}  $$
+		\end{column}
+		\begin{column}{0.7\textwidth}
+			\centering
+			        % \setlength{\fboxsep}{1pt}
+			        %   \fcolorbox{black}{white}{%
+			          \includegraphics[width=0.8\textheight]{leach2.png}
+			        %  } \\
+	\tiny{Leach,1996}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+
+\begin{frame}{Электронный эффект}
+	Константа \textit{δ} отражает влияние заместителя на смещение электронной плотности. \\
+	Эффект можно увидеть при отрыве протона
+	\begin{center}	
+%			        \setlength{\fboxsep}{1pt}
+%			          \fcolorbox{black}{white}{
+			          \includegraphics[width=1.2\textheight]{qsar.png}
+%			         }
+	\end{center}
+	X=H   $$ K_h= K_{diss}= \frac{[PhCO_2^-]}{[PhCO_2H]} $$
+\end{frame}
+
+\begin{frame}{Фармакофорные индексы}
+	\begin{itemize}
+		\item	Как правило выделяют три точки. 
+		\item	Определяют расстояния между точками для разных  конформеров.
+	\end{itemize}
+	\begin{center}
+			        % \setlength{\fboxsep}{1pt}
+			        %   \fcolorbox{black}{white}{%
+			          \includegraphics[width=0.7\textheight]{leach3.png}
+	        %  }
+  	 \tiny{Leach,1996}
+	\end{center}
+
+\end{frame}
+
+\begin{frame}{Создание выборки}
+	\begin{itemize}
+		\item	   Для поиска заготовки для лекарства важно создать хорошую стартовую выборку  соединений.
+		\item	   Используют рассчитанные параметры молекул для оценки качества выборки.
+		\item	   Надо добиться нормального распределения параметров.
+		\item	   Избегают высокой корреляции для избежания пере представленности выборки.
+	\end{itemize}
+\end{frame}
+
+
+\begin{frame}{Оценка подобия соединений}
+	\begin{itemize}
+		\item	   Dice: \[ S_{a,b} = \frac{2\sum_{i}^{N}x_{ia}x_{ib}}{\sum_{i}^{N}x_{ia}^2 + \sum_{i}^{N}x_{ib}^2 }\] или 
+            \[S_{a,b} = 2 \frac{|x_a  \cap  x_b|}{| x_a | +| x_b |} \]
+            
+		\item	   Tanimoto коофицент.
+		\item	   Cosine коофицент.
+		\item	   Евклидово растояние.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Redundancy}
+	\begin{center}
+        \includegraphics[height=0.85\textheight]{correlations}
+	\end{center}
+\end{frame}
+
+\section{QSAR}
+\begin{frame}{QSAR, количественные соотношения структура/ активность}
+	\begin{itemize}
+		\item 
+			 QSAR — построение математической модели для описания соотношений структура-активность
+			 Задача предсказать свойства молекулы in vivo
+			 В целом такое соотношение можно записать как:
+			 $$ v=f(p) $$ где \textit{v}: активность, а \textit{р}: свойсва из структуры \\
+			 $$ log \left  (\frac{1}{C} \right )=k_1 log P -k_2 (log P)^2 + k_3 \sigma + k_4 $$
+			 $$ \pi=log \left (\frac{P_X}{P_H} \right ) ;\quad
+		 log \left ( \frac{1}{C} \right ) =k_1 \pi  -k_2 \pi^2 + k_3 \sigma + k_4 $$
+	 \item На сегодняшний день существует множество модификаций этой простой формулы, которые учитывают множество параметров молекулы
+	\end{itemize}
+\end{frame}
+		 
+
+\begin{frame}{QSAR, выбор соединений}
+	\begin{itemize}
+		\item	  Для поиска коэффициентов надо синтезировать набор соединений с разными Р.
+		\item  Желательно равномерное распределение выбранных соединений в шкале Р. 
+		\item   Возможна также вариация соединений при разных рН и температуре.
+	\end{itemize}
+\end{frame}
+	
+\begin{frame}{Получение уравнения}
+	\begin{itemize}
+		\item Простейший подход это определение зависимости активности от параметра как линейной регрессии. Тогда определение коэффициентов это просто метод наименьших квадратов.
+		\item Линейная регрессия расширяется до  множественной линейной регрессии, где более чем одна независимая переменная. 
+		\item Считается, что для статистически значимого определения необходимо не менее 5 соединений на каждый параметр.
+		\item Существуют генетические  алгоритмы для поиска коэффициентов регрессии.  
+	\end{itemize}
+\end{frame}
+			
+%\begin{frame}{Диаграмма Крейга}
+%	\begin{center}
+%        \setlength{\fboxsep}{1pt}
+%          \fcolorbox{black}{white}{
+%             \begin{figure}
+%              \def\svgwidth{0.9\textheight}
+%              \includesvg{kreig}	
+%		  \end{figure}
+%		   }
+%	\end{center}
+%\end{frame}
+
+\begin{frame}{Кросс-валидация}
+	 Распространённый способ проверки это выборочное удаление данных из выборки и сравнение результатов.
+\end{frame}
+
+\begin{frame}{Использование QSAR}
+	\begin{itemize}
+		\item   Главная задача это предсказать оптимальную структуру
+		\item   Часто бывает, что QSAR хорошо работает при интерполяции, а не при экстраполяции.
+		\item   Бывает необходимо использовать не линейную зависимость, применяют параболическую. 
+		\item   Существует билинейная модель:
+			$$ log(1/C)= k_1 log P - k_2(log(\beta P +1)) + k_3 $$
+		\item	Отсутствие корреляций для параметра скорее всего означает, что этот параметр не задействован в механизме.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{ADME}
+	\begin{itemize}
+		\item   Absorption, Distribution, Metabolism, Elimination
+		\item   „Fail early, fail fast, fail cheap“
+	\end{itemize}
+
+\end{frame}
+
+
+\section{ML в  хемоинформатике}
+\begin{frame}{ML в  хемоинформатике}
+    \begin{itemize}
+            \item Улучшение анализа HTS данных, в основном регрессии
+            \item Улучшение предсказания  афиности, токсичности, фармокинетике для заданных соединений. Регресии и не только.
+            \item Генерация новых  соединений под указанную задачу
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Дескрипторы}
+    \begin{itemize}
+        \item 0D Формула: молекулярный вес, количество атомов и связей
+        \item 1D Химические графы: фрагменты, функциональные группы 
+        \item 2D Топология структуры: индексы  Weiner, Balaban, Randic, BCUTS
+        \item 3D Геометрия молекулы:  WHIM, autocorrelation, 3D-MORSE, GETAWAY
+        \item 4D Химическая информация:  Volsurf, GRID, Raptor
+        \end{itemize}
+\end{frame}
+
+
+\begin{frame}{1D}
+    \begin{itemize}
+        \item Одномерные дескрипторы - это скаляры:  количество атомов, количество связей, молекулярный вес, суммы атомных свойств или количество фрагментов
+        \item Просты в вычислении, страдают от проблем вырожденности, когда различные соединения сопоставляются с идентичными значениями дескриптора
+        \item Одномерные дескрипторы обычно используются вместе с многомерными дескрипторами или выражаются как вектор из нескольких одномерных дескрипторов. 
+     \end{itemize}
+\end{frame}
+
+\begin{frame}{2D}
+    \begin{itemize}
+        \item Двумерные химические дескрипторы являются наиболее частым типом дескрипторов
+        \item Включают топологические индексы, молекулярные профили и двухмерные дескрипторы автокорреляции 
+        \item Важной особенностью 2D-дескрипторов  является инвариантность графа, когда на значения дескрипторов не влияет перенумерация узлов (вершин) графа. 
+        \item Cистема $Mold^2$ быстро генерирует до 200 типов 2D-дескрипторов для больших составных наборов данных. 
+        \item Коммерческие программные пакеты  включают систему DRAGON, до 5000 декскрипторов. 
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{3D}
+    \begin{itemize}
+        \item 3D дескрипторы извлекают химические особенности из трехмерных геометрий  и наиболее чувствительны структурным изменениям 
+        \item Могут  включать дескрипторы автокорреляции, данные об  заместителях , дескрипторы поверхности, объема и квантово-химические дескрипторы
+        \item Трехмерные химические дескрипторы полезны для идентификации «каркасов» - отдельных химических каркасов со сходной связывающей активностью
+        \item Ключевым ограничением является вычислительная сложность генерации конформеров и выравнивания структур
+     \end{itemize}
+\end{frame}
+\begin{frame}{3D}
+    \begin{itemize}
+        \item Предсказанные конформации могут не соответствовать соответствующим биоактивным конформациям.
+        \item Химические дескрипторы 4D являются расширением  дескрипторов 3D, которые одновременно рассматривают несколько структурных конформаций 
+        \item  Эш и Фурчес применили MD киназы ERK2 для вычисления трехмерных дескрипторов по сеткой на основе траектории 20 нс и показали, что такие четырехмерные химические дескрипторы могут эффективно отличать наиболее активные ингибиторы ERK2 от неактивных с более высокой степенью обогащения. 
+     \end{itemize}
+\end{frame}
+
+\begin{frame}{Fingerprints}
+    \begin{itemize}
+        \item FP это многомерные векторы, элементами которых являются значения химических дескрипторов 
+        \item MACCS представляют собой двумерные двоичные FP (0 и 1), каждый из которых 166 бит указывает на наличие или отсутствие определенных ключей подструктуры
+        \item Daylight FP и ECFP  позволяют извлекать патерны до определенной длины или диаметра из графа структуры, и  могут динамически
+            индексировать представления с использованием хэш-функций, что  часто обеспечивают более высокую специфичность.
+        \end{itemize}
+\end{frame}
+
+
+\begin{frame}{ECFP}
+    \begin{center}
+        \includegraphics[height=0.8\textheight]{ecfp-tr}\\
+
+        \footnotesize 10.1021/ci100050t
+    \end{center}
+\end{frame}
+
+\begin{frame}{Fingerprints}
+    \begin{itemize}
+        \item  Последние разработки - это continuous kernel  и встроенные нейронные FP. Это внутренние представления, полученные с помощью SVM и нейронных сетей.
+        \item Duvenaud et al. распространил концепцию свертки на молекулы, представленные в виде двумерных молекулярных графов. 
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{3D fingerprints}
+    \begin{itemize}
+        \item 3D FP  включают химические характеристики, основанные на фармакофорных паттернах, свойствах поверхности, молекулярных объемах или взаимодействия молекул 
+        \item MIF, реализованное в GRID. FP на основе MIF помещает лиганд в сетку с фиксированным интервалом и вычисляет электронный, стерический и гидрофобный вклад независимо в каждой точке сетки.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{3D fingerprints}
+    \begin{itemize}
+        \item FP на основе MIF можно затем использовать в сравнительном анализе молекулярного поля (CoMFA) путем установления взаимосвязей между точками трехмерной сетки и активностями соединения. 
+        \item Зависимость от относительной ориентации молекул внутри  сетки является основным ограничением.
+        \item   Баскин и Жохова недавно представили подход непрерывного молекулярного поля (CMF), который заменяет сетку непрерывной функцией
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{SPLIF}
+    \begin{center}
+        \includegraphics[height=0.8\textheight]{splif-1.png}
+
+        \footnotesize 10.1021/ci500319f
+    \end{center}
+\end{frame}
+\begin{frame}{SPLIF}
+    \begin{center}
+        \includegraphics[height=0.6\textheight]{splif-2.png}
+    \end{center}
+\end{frame}
+
+
+
+
+
+\begin{frame}{Включение bioassay}
+	\centering
+    \includegraphics[height=.7\textheight]{chem-assay.png}\\
+    Комбинация структурных и данных об активности позволяет улучшить производительность и показывает эффективный переход между scafolds \\
+    \footnotesize 10.1186/s13321-019-0376-1
+\end{frame}
+
+\section{Генеративные подходы}
+
+
+\begin{frame}{Агент}
+    \includegraphics[width=.99\textwidth]{chem-gen-agent.png}
+    doi.org/10.1186/s13321-017-0235-x
+\end{frame}
+\begin{frame}{Генерация по подобию}
+    \includegraphics[width=.99\textwidth]{chem-gen-agent2.png}
+    doi.org/10.1186/s13321-017-0235-x
+\end{frame}
+
+\begin{frame}{ Generative Autoencoder}
+	\centering
+    \includegraphics[height=.8\textheight]{chem-gen-ae}\\
+    разработан для использования с RNN
+\end{frame}
+
+\begin{frame}{AE и GAN}
+    \begin{itemize}
+        \item Предварительно обученный автокодер использовался для сопоставления молекулярной структуры с латентным вектором
+        \item GAN был обучен с использованием латентных векторов в качестве входных и выходных данных 
+        \item После обучения GAN выбранные скрытые векторы были отображены обратно в структуры  
+    \end{itemize}
+\end{frame}
+\begin{frame}{AE и GAN}
+    \centering
+    \includegraphics[height=.8\textheight]{chem-gen-gan}
+\end{frame}
+
+\section{Frameworks}
+
+\begin{frame}{DeepChem}
+    
+    \begin{itemize}
+        \item Имеет множество модулей для Featurization  молекул 
+        \item Упрощенное использование TensorFlow, Pytorch и тд
+        \item Коллекция рецептов
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{OpenChem}
+    \centering 
+	\includegraphics[height=.8\textheight]{openchem}
+\end{frame}
+
+\begin{frame}{Направления для работы}
+    \begin{itemize}
+        \item Методы основанные на подобии рассматривают подобные вещества и белки, равномерное распределение отсутсвует.
+            \vspace{.2cm}
+        \item Описание features сделать количественным.
+            \vspace{.2cm}
+        \item Методы основаны на datasets. Нужна адаптация под успешные предсказания.
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Направления для работы}
+    \begin{itemize}
+        \item Объеденение баз данных. Комбинирование макисмально доступного количества данных для пары белок-ингибитор.
+            \vspace{.2cm}
+        \item Правильно включение структурно-функциональных  данных для лигандов и белков.
+            \vspace{.2cm}
+        \end{itemize}
+\end{frame}

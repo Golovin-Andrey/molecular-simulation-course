@@ -1,0 +1,404 @@
+% $Header$
+%\RequirePackage{flashmovie}
+
+%\documentclass[xelatex]{beamer}
+\documentclass[professionalfont,xcolor=svgnames,aspectratio=169]{beamer}
+% \pdfpageattr {/Group << /S /Transparency /I true /CS /DeviceRGB>>}
+    \usepackage[T1,T2A]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage[english,russian]{babel}
+	\usepackage[cm-default]{fontspec}
+	\usepackage{xunicode}
+	\usepackage{xltxtra}
+	\usepackage{media9}
+
+   
+\mode<presentation>
+{
+\usetheme{Malmoe} % Warsaw,Hannover,boxes
+\usecolortheme[RGB={50,100,150}]{structure} 
+%\usecolortheme[named=DimGray]{structure} 
+%\usecolortheme{beaver} % orchid,lily,dolphin,beetle,crane
+\usebackgroundtemplate{\includegraphics[width=\paperwidth]{../quadr-95.png}}
+\setbeamertemplate{navigation symbols}{} 
+\useoutertheme{infolines} 
+%\setbeamerfont{structure}{series=\bfseries} 
+\setbeamertemplate{items}[circle] 
+\setsansfont{Ubuntu}
+}
+
+%% svg import 
+\newcommand{\executeiffilenewer}[1]{%
+{\immediate\write18{#1}}%
+}
+\newcommand{\includesvg}[1]{%
+\executeiffilenewer{inkscape -z -D --file=#1.svg --export-pdf=#1.pdf --export-latex}%
+\input{#1.pdf_tex}%
+}
+%\newcommand{\includesvg}[1]%
+%{\write18{inkscape -z -D --file={#1}.svg --export-pdf={#1}.pdf --export-latex >& /dev/null}%
+%\input{i{#1}.pdf_tex}%
+%}
+
+\hypersetup{
+	unicode=true,
+	bookmarks=false
+}
+
+
+\title []%[Термостаты и Баростаты] % (optional, use only with long paper titles)
+{Лекция 12: Поиск новых биоактивных молекул и химоинформатика}
+
+\subtitle
+{Курс: Молекулярное моделирование в применении к биомолекулам}
+
+\author[Головин А.В.] % (optional, use only with lots of authors)
+{Головин ~А.В. \inst{1} }
+
+\institute[МГУ] % (optional, but mostly needed)
+{
+  \inst{1}%
+  МГУ им М.В. Ломоносова, Факультет Биоинженерии и Биоинформатики 
+   }
+
+% - Use the \inst command only if there are several affiliations.
+% - Keep it simple, no one is interested in your street address.
+
+\date[Весна, 2012] % (optional, should be abbreviation of conference name)
+{Москва, 2012}
+\subject{Лекция 12: Поиск новых био-активных молекул и химоинформатика}
+% This is only inserted into the PDF information catalog. Can be left
+% out. 
+
+
+ \pgfdeclareimage[height=0.5cm]{university-logo}{../msu-logo.png}
+ \logo{\pgfuseimage{university-logo}}
+
+% Delete this, if you do not want the table of contents to pop up at
+% the beginning of each subsection:
+\AtBeginSubsection[]
+{
+  \begin{frame}<beamer>{Содержание}
+    \tableofcontents[currentsection,currentsubsection]
+  \end{frame}
+}
+
+
+% If you wish to uncover everything in a step-wise fashion, uncomment
+% the following command: 
+
+%\beamerdefaultoverlayspecification{<+->}
+
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Содержание}
+  \tableofcontents
+  % You might wish to add the option [pausesections]
+\end{frame}
+
+
+\section{Активные молекулы}
+
+\begin{frame}{Активные молекулы}{}
+ \begin{itemize}
+	\item В основном биологически активные молекулы взаимодействуют нековалентно с биополимерами
+	\item Агонисты связываются как нативные лиганды и дают тот же эффект
+	\item Антагонисты конкурируют или препятствуют связыванию нативного лиганда
+	\item Обратные агонисты связываются и оказывают эффект, обратный эффекту нативного лиганда
+	\item Хорошие молекулы показывают высокую комплементарность поверхности биополимера
+ \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Свойства лекарства}{}
+ \begin{itemize}
+\item     Лекарством обычно являются не только те молекулы, которые хорошо связываются с биополимером.
+\item	  Лекарство должно иметь приемлемую растворимость
+\item	  Часто бывает, что лекарству надо проникнуть сквозь мембрану.
+\item	  Хорошо когда лекарство в итоге метаболизируется, а не накапливается в тканях.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Как искать активные молекулы?}
+	\begin{itemize}
+		\item	Можно пытаться искать вещества в биоматериалах. 
+		\item	Можно проводить роботизированное сканирование библиотеки соединений на активность в разных тестах. 
+		\item Недостаток сканирования: не все тесты можно адаптировать под робота.
+		\item   Возможен высокий уровень шума из-за неспецифических взаимодействий
+		\item    Можно применить фильтрацию по подобию соединений, для этого нужны ИТ.
+		\end{itemize}
+	\end{frame}
+
+\section{Химоинформатика}
+
+\begin{frame}[fragile]{Компьютерное представление молекул}`
+	\begin{itemize}
+		\item Хранение в компьютере молекулы как изображения имеет малую ценность
+		\item Большинство современных баз данных представляет молекулу как граф, с узлами и рёбрами
+		\item Графы представляются как таблицы связей. 
+	\end{itemize}
+\begin{verbatim}
+Marvin  04200617372D          
+  4  3  0  0  0  0            999 V2000 
+    0.0000    0.0000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+    0.7145   -0.4125    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0
+   -0.7145   -0.4125    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+    0.0000    0.8250    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0
+  1  4  2  0  0  0  0
+  2  1  1  0  0  0  0
+  3  1  1  0  0  0  0
+M  END  
+\end{verbatim}
+
+\end{frame}
+
+\begin{frame}[fragile]{Линейное представление молекул, SMILES}
+Молекула представляется в виде диаграммы и каждый атом проходится только один раз 
+%	 \begin{verbatim}
+	 \begin{tabular}{|c|c|}
+%		 \hline
+%		 CC ethane & {[OH3+]} hydronium ion \\
+%	   O=C=O carbon dioxide & [[2H]]O[[2H]] deuterium oxide \\
+%		C\#Nhydrogen cyanide & [[235U]] uranium-235 \\
+%CCN(CC)CC triethylamine& F/C=C/F E-difluoroethene \\
+%	CC(=O)Oacetic acid & F/C=C\slash F Z-difluoroethene \\
+%  C1CCCCC1 cyclohexane & N[[C@@H]](C)C(=O)O L-alanine \\
+%		 c1ccccc1 benzene & N[[C@H]](C)C(=O)O D-alanine \\
+%		 \hline
+%	 \end{tabular}
+% \end{verbatim}
+Реакции в виде SMILES
+\begin{verbatim}
+[I-].[Na+].C=CCBr>>[Na+].[Br-].C=CCI    реакция замещения
+(C(=O)O).(OCC)>>(C(=O)OCC).(O)          образование сложного эфира
+\end{verbatim}
+\end{frame}
+
+
+\begin{frame}{Стандартизация SMILES}
+	\begin{itemize}
+		\item  Очевидно, что одну молекулу можно описать разными способами.
+		\item Морган в 1965 году предложил рассматривать каждый атом по свойству его окружения. 
+		\item  Стандартные SMILES называют Unique.
+	\end{itemize}
+\begin{tabular}
+	\hline
+	Input SMILES	&	Unique SMILES \\
+	\hline
+		OCC			&	CCO \\
+%[CH3][CH2][OH]	&	CCO\\
+	   C-C-O			&	CCO\\
+	C(O)C			&	CCO\\
+OC(=O)C(Br)(Cl)N &	NC(Cl)(Br)C(=O)O\\
+ClC(Br)(N)C(=O)O &	NC(Cl)(Br)C(=O)O\\
+O=C(O)C(N)(Br)Cl &	NC(Cl)(Br)C(=O)O\\
+	\hline
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Описание SMILES: атомы}
+	\begin{itemize}
+		\item	 Однобуквенные атомы, а именно :  B, C, N, O, P, S, F, Cl, Br,  I записываются как есть, как один символ.
+		\item  Все остальные атомы записываются в квадратных скобках [Pt]
+		\item  Так как атомы водорода обычно не указываются, то “валентность” атомов определятся как наименьшая из ближайших Т.е.  B (3), C (4), N (3,5), O (2), P (3,5), S (2,4,6).
+		\item   “Валентности”, отличные от “нормальных”, указывают в скобках [S], [H+], [Fe+2], [OH-], [Fe++], [OH3+], [NH4+]
+		\end{itemize}
+\end{frame}
+
+%\begin{frame}[fragile]{Описание SMILES: связи}
+%	\begin{verbatim}
+%	\begin{tabular}
+%		\hline
+%	CC & этан \\
+%	C=C & этилен\\
+%	O=C=O &  CO2 \\
+%	C#N & HCN \\
+%	CCO & этанол \\
+%	{[H][H]}  & водород \\
+%		\hline
+%	\end{tabular}
+%\end{verbatim}
+%	Ветвление цепи отображается в скобках () \\
+%	Пример: ССС(СС)СОО
+%\end{frame}
+
+\begin{frame}{Описание SMILES: циклы}
+	\begin{itemize}
+		\item	 C1CСССС1циклогексан
+		\item	 Или более сложный пример:
+			\includegraphics[width=0.6\textwidth]{pic1.png}
+		\item Самый сложный пример: C12C3C4C1C5C4C3C25
+				\includegraphics[width=0.6\textwidth]{pic2.png}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Описание SMILES: ароматика}
+	\begin{itemize}
+		\item SMILES для определения ароматичности использует расширенный алгоритм Хюккеля.
+			\item  с1ссссс1 eq С1=СС=СС=C1 тут все атомы находятся в sp2-гибридизации
+			\item с1сссс1 eq C1=CC=CC1 , последний атом в гибридизации sp3.
+			\item			     Ароматичными могут быть атомы: C, N, O, P, S, As, Se, и * .
+			\item				 Пример: c1cnc[nH]c(=O)1
+\end{itemize}
+\includegraphics{pic3.png}
+\end{frame}
+
+
+\begin{frame}{SMARTS: паттерны для SMILES}
+	 В принципе, SMARTS это SMILES + операторы логики и варианты в позициях.
+	 \textbf{Примеры для атомов: }
+	 \begin{tabular}
+		 \hline
+		 C & алифатический углерод \\
+	  c & ароматический углерод \\
+	  a & любой ароматический атом \\
+   [#6] & любой атом углерода\\
+	   [++] & атом с зарядом +2\\
+		[R] & атом в кольце\\
+	[D3] & атом с тремя связями ( не с водородами)\\
+	[X3] & атом с тремя связями, включая водороды\\
+	[v3] & атом с валентностью 3.\\
+	 \end{tabular}
+\end{frame}
+
+\begin{frame}{SMARTS: логические операторы и примеры}
+	\textbf{Логика:}
+	\begin{tabular}
+		!e1		& not e1\\
+	  e1i\&e2	& a1 and e2\\ 
+	e1,e2	& e1 or e2\\
+	e1;e2	& a1 and e2 \\
+	\end{tabular}
+	\textbf{Примеры:}
+	\begin{tabular}
+		[!C;R] & не алифатический С в кольце\\
+  [n;H1], [n&H1], [nH1] & Н в пирроле\\
+				 [c,n&H1] & С или Н в пирроле\\
+			[X3&H0]& Атом с тремя связями не с Н\\
+ [c,n;H1]& N или С в связи с одним Н1\\
+	\end{tabular}
+\end{frame}
+
+\section{QSAR}
+
+\begin{frame}{Поиск по 3D-базам данным}
+	\begin{itemize}
+		\item			 Поиск в 2D-пространстве хорош для поиска подобных  молекул, но биологически активные молекулы действуют благодаря специфической 3D-структуре.
+		\item			Взаимодействие с биополимером может происходить благодаря нужному расположению в пространстве некоторых  групп. При этом различие в 2D-структуре может быть весьма существенным.
+		\item			   Фармакофор — это набор свойств, которые являются общими для некоторой группы активных молекул.
+		\item			    Пример:  Антигистаминный   3D-фармакофор 
+	\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Проблемы с фармакофорами}
+	\begin{itemize}
+
+\item Если молекулы более или менее подвижны, то это накладывает дополнительные требования на учёт конформационных превращений.
+\item	 Для определения фармакофора надо определить, какой набор групп располагается в биополимере идентично.
+\item	  Надо быть уверенным, что выбранный набор молекул  связывается с белком в одном и том же месте. Однозначное указание на это можно получить только экспериментально.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Систематический поиск}
+	\begin{itemize}
+		\item  Есть проблема:
+			  \setlength{\fboxsep}{10pt}
+			    \fcolorbox{black}{white}{ 
+					\includegraphics[width=0.5\textwidth]{pic6.jpg}
+					\includegraphics[width=0.5\textwidth]{pic7.jpg}
+				}
+		\item	Выбирают точки, которые по мнению исследователей определяют активность. Делают конформационный поиск для всех молекул. Если находят пересечения по геометрии, то на основе этих точек и геометрии пересечения формулируют фармакофор.
+			\end{itemize}
+		\end{frame}
+
+\begin{frame}{Алгоритмы ансамблей геометрических ограничений и МД.}
+	\begin{itemize}
+		\item		 Конформационный поиск можно делать по-разному:
+		\item		 Оптимизировать молекулы, вводя дистанционные ограничения
+		\item		 Проводить молекулярную динамику с дистанционными ограничениями.
+        \item		 Этим алгоритмам, естественно, надо знать, какие точки использовать.
+        \item		 Генетические алгоритмы могут сами искать точки фармакофора.
+		\end{itemize}
+	\end{frame}
+
+\section{Докинг}
+
+\begin{frame}{Докинг белок-лиганд}
+	Компьютерный метод, воспроизводящий связывание 	лиганда с белком
+			  \setlength{\fboxsep}{10pt}
+			    \fcolorbox{black}{white}{ 
+					\includegraphics[width=0.9\textwidth]{pic9.png}
+				}
+В результате мы можем узнать положение лиганда в комплексе с белком и оценить константу связывания
+\end{frame}
+
+\begin{frame}{Положение в сайте связывания}
+	\begin{itemize}
+		\item Сайт связывания — место связывания лиганда
+		\item Геометрия связывания — место связывания, ориентация и конформация лиганда
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Использование докинга}
+	\textbf{Основные цели докинга:}
+	\begin{itemize}
+		\item	Виртуальный поиск лигандов
+		\item	Определение геометрии связывания лиганда
+	\end{itemize}
+	\textbf{Если мы знаем, как связывается лиганд, то:}
+	\begin{itemize}
+		\item	Мы можем узнать, какие части важны для связывания
+		\item	Можно предложить изменения для улучшения константы связывания
+		\item	Можем избежать ошибок
+	\end{itemize}
+	\includegraphics[width=0.2\textwidth]{pic10.jpg}
+\end{frame}
+
+\begin{frame}{Два основных компонента программ для докинга}
+	\begin{itemize}
+
+		\item	Алгоритм поиска
+			\begin{itemize}
+				\item 		Установление места связывания
+				\item		Установление геометрии связывания
+				\end{itemize}
+			\item			Алгоритм расчёта константы связывания областей с низкой энергией.
+			\end{itemize}
+\end{frame}
+
+\begin{frame}{Реализация}
+	\textbf{Сегодня существует много программ для докинга}
+	\begin{itemize}
+		\item AutoDock, DOCK, e-Hits, FlexX, FRED, Glide, GOLD, LigandFit, QXP, Surflex-Dock…и т.д.
+		\item разные алгоритмы оценки аффинности и разные алгоритмы поиска
+		\item Важно не путать лиганд-белок докинг и белок-белок докинг
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Практические аспекты}
+	\begin{itemize}
+		\item Часто PDB-структура содержит молекулы воды, почти всегда их надо убрать.
+		\item Надо добавлять протоны к структуре; His?
+		\item Часто в PDB неточно определена ориентация некоторых групп, что сказывается на паттерне водородных связей.
+		\item Протонирование лиганда и его таутомерные формы. 
+	\end{itemize}
+\end{frame}
+
+
+\begin{frame}{Rigid|Flexible докинг}
+	\begin{itemize}
+		\item Rigid: лиганд не имеет внутренних степеней свободы, т.е. вращение вокруг связей запрещено.
+		\item Flexible: предполагает учёт вращения вокруг связей лиганда.
+		\item Часто белок рассматривается как жёсткое тело
+	\end{itemize}
+\end{frame}
+
+\end{document}
+
+

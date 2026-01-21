@@ -1,0 +1,877 @@
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+\begin{frame}{Минимизация энергии и другие методы исследования поверхности потенциальной энергии}
+\begin{center}
+ \small\begin{tikzpicture} %[xscale=.5,yscale=.5]
+  \begin{axis}[
+    height=7.5cm,width=11cm,
+    xlabel=$r_1$,
+    ylabel=$r_2$,
+    zlabel=$E$,
+    %legend style={cells={anchor=west},legend pos=outer north east, draw=none}
+  ]
+\addplot3[raw gnuplot]
+      gnuplot[mesh]{splot [-3:3] [-3:3] 0.1+x*x*exp(-x**2)*y*y*exp(-y**2)-2*x*x*exp(-x**4)*y*y*exp(-y**4)};
+
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Минимизация энергии}
+    \[\frac{\partial f}  {\partial x_i}=0; \quad  
+      \frac{\partial^2 f}{\partial x^2_i}=0\]
+    \begin{itemize}
+        \item Мы можем минимизировать функцию если мы
+    знаем её вид.
+        \item Функция энергии молекулярных систем как правило
+    сложна и мы её не знаем.
+        \item Переменных как минимум 3, это координаты.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Минимизация энергии}
+Два типа алгоритмов:
+\begin{itemize}
+    \item Алгоритмы с использованием производных
+    \item Алгоритмы без использования производных
+        \vspace{.5cm}
+    \item Использование производных может предоставить
+информацию о форме поверхности.
+    \item Большинство методов минимизации энергии
+способны двигаться только вниз по поверхности.
+        \vspace{.5cm}
+    \item Не все методы одинаково эффективны для
+квантовых и молекулярно-механических систем.
+Суть разницы состоит в количестве частиц.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Алгоритмы без использования производных}
+    \begin{itemize}
+        \item Метод Симплекс
+        \item Метод изменения одной переменной
+    \end{itemize}
+\setlength{\fboxsep}{5pt}%
+\fcolorbox{black}{white}{%
+		\includegraphics[width=0.4\textwidth]{simplex.png} 
+ \begin{tikzpicture} %[xscale=.5,yscale=.5]
+  \begin{axis}[
+    height=5cm,width=6cm,
+    %xmin=1.5,xmax=2.4,
+    %ymin=0,ymax=0.04, 
+    xlabel=$r_1$,
+    ylabel=$r_2$,
+    zlabel=$E$,
+    colormap={bw}{rgb(0cm)=(0,0,1); rgb(1cm)=(1,1,1)}]
+    %legend style={cells={anchor=west},legend pos=outer north east, draw=none}
+  ]
+  \addplot3[samples=30,mesh, shader=flat,domain=-15:15]
+  {x^2 + 2*y^2};
+  %\addplot3[raw gnuplot,mesh]
+  %    gnuplot[mesh]{splot [-15:15] [-15:15] x**2 + 2*y**2};
+\addplot3[->,thick] coordinates {(15,7,500) (-7,7,500)};
+\addplot3[->,thick] coordinates {(-7,7,500) (-7,0,250)};
+
+%\legend{\tiny$\left (1-e^{-20(x-2)}\right)^2$,\tiny$2(x-2)^2$,\tiny$2(x-2)^2(1-4(x-2)-8(x-2)^2)$}
+\end{axis}
+\end{tikzpicture}
+	}
+
+\end{frame}
+
+\begin{frame}{Алгоритмы с использованиемтмы с производных}
+    Представим производную как ряд Тейлора:
+    \[ 
+        U( x )=U ( x_k)+(x −x_k)U'( x_k) +(x −x_k)^2 U''(x_k)/2 \dots
+   \]
+    \begin{itemize}
+      \item где $x_k$ это матрица векторов текущего состояния системы
+      \item Каждый элемент матрицы $U'(x_k )$ это первая производная по одной из переменных (x,y,z) и размерность
+          матрицы $3Nx1$
+    \item Каждый элемент i,j матрицы $U''(x_k)$ это вторая производная по $\partial x_i\partial x_j$. Таким образом размерность матрицы 3Nx3N. 
+      \item Эта матрица называется Гессиан или матрица сил
+      \end{itemize}
+\end{frame}
+
+\begin{frame}{Алгоритмы с использованием производных первого порядка}
+    \textbf{Алгоритм наискорейшего спуска.}\\
+    Суть: движение вдоль общей силы системы.
+    %\[r_{n+1} =  r_n + \frac{F_n}{\max (|{F}_n|)<F8>} h_n\]
+    $ s_k=\frac{F_k}{max|F_k|} $
+    \begin{columns}
+        \begin{column}{.6\textwidth}
+    Варианты:\\
+    \textbf{Поиск линии в одном измерении.}  Ищем сечение
+    поверхности с наименьшим значением минимуму\\
+    \textbf{Изменение шага.}
+    \[ x_{k+1}=x_k + l_k*s_k \]
+    \footnotesize{
+    if($V_{n+1} < V_n$) новые координаты приняты и $h_{n+1} = 1.2
+h_n$. \\
+ if($V_{n+1} \geq V_n$) новые координаты не приняты и $h_n = 0.2 h_n$.
+}
+         \end{column}
+        \begin{column}{.4\textwidth}
+ \begin{tikzpicture} %[xscale=.5,yscale=.5]
+  \begin{axis}[
+    height=5cm,width=5cm,
+    xmin=-15,xmax=15,
+    ymin=-15,ymax=15, 
+    xlabel=$r_1$,
+    ylabel=$r_2$,
+    %zlabel=$E$,
+    colormap={bw}{rgb(0cm)=(0,0,1); rgb(1cm)=(1,1,1)}]
+    %legend style={cells={anchor=west},legend pos=outer north east, draw=none}
+  ]
+  %\addplot3[raw gnuplot,samples=10,mesh]
+  %    gnuplot[mesh/check=false,samples=10]{set isosamples 10,10;splot [-15:15] [-15:15] x**2 + 2*y**2};major]
+  \addplot3[samples=30,mesh,domain=-15:15]
+  {x^2 + 2*y^2};
+   \addplot3[->,thick] coordinates {(15,7,500) (0,7,500)};
+   \addplot3[->,thick] coordinates {(0,7,500) (-7,-5,500)};
+   \addplot3[->,thick] coordinates {(-7,-5,500) (-7,-5,300)};
+
+%\legend{\tiny$\left (1-e^{-20(x-2)}\right)^2$,\tiny$2(x-2)^2$,\tiny$2(x-2)^2(1-4(x-2)-8(x-2)^2)$}
+\end{axis}
+\end{tikzpicture}
+         \end{column}
+         \end{columns}
+\end{frame}
+
+\begin{frame}{Алгоритмы с использованием производных первого порядка}
+    \begin{columns}
+        \begin{column}{.5\textwidth}
+    \textbf{Алгоритм сопряженных градиентов.} \\
+    Суть: Двигаемся в направлении на основе
+    направления из предыдущего шага.
+    \[ v_k=-g_k-\gamma v_{k-1}\]
+    \[ \gamma_k= \frac{g_k\circ g_k}{g_{k-1}\circ g_{k-1}}\]
+        \end{column}
+        \begin{column}{.5\textwidth}
+ \begin{tikzpicture} %[xscale=.5,yscale=.5]
+  \begin{axis}[
+    height=5cm,width=6.5cm,
+    %xmin=1.5,xmax=2.4,
+    %ymin=0,ymax=0.04, 
+    xlabel=$r_1$,
+    ylabel=$r_2$,
+    %zlabel=$E$,
+    colormap={bw}{rgb(0cm)=(0,0,1); rgb(1cm)=(1,1,1)}]
+    %legend style={cells={anchor=west},legend pos=outer north east, draw=none}
+  ]
+  \addplot3[samples=30,surf, shader=flat,domain=-15:15]
+  {x^2 + 2*y^2};
+  %\addplot3[raw gnuplot]
+  %    gnuplot[surf]{splot [-15:15] [-15:15] x**2 + 2*y**2};
+   \addplot3[->,thick] coordinates {(15,7,500) (0,0,500)};
+   \addplot3[->,thick] coordinates {(0,0,500) (-7,-5,300)};
+
+%\legend{\tiny$\left (1-e^{-20(x-2)}\right)^2$,\tiny$2(x-2)^2$,\tiny$2(x-2)^2(1-4(x-2)-8(x-2)^2)$}
+\end{axis}
+\end{tikzpicture}
+         \end{column}
+         \end{columns}
+\end{frame}
+
+\begin{frame}{Алгоритмы с использованием производных второго порядка}
+    \textbf{Метод Ньютона-Рапсона.}
+    Каcательные к функции и её производной:
+    \[ y = U ( x_k) + (x −x_k) U'( x_k) + (x −x_k)^2 U''(x_k)/ 2 \dots\]
+    \[ y'= x U '(x_k) +( x− x_k) U''( x_k )\]
+    где $x_k$ : текущие координаты системы
+    Если функция квадратичная, то:
+    $ U'' ( x)=U''( x_k )$ и в минимуме $U' (m)=0$ \\
+        $    m= x_k −\frac{U ' ( x_k )}{U''  (x_k )}; $
+    $\frac{1}{U ''  (x_k )}$ инвертированный Гессиан истемы
+\end{frame}
+
+\begin{frame}{Алгоритмы с использованием производных второго порядка}
+    \textbf{Квази Ньютоновские методы:}\\
+    Связи со сложностью счёта используют
+    аппроксимации и считают обратный Гессиан только
+    для успешных итераций.\\
+    \textbf{Методы:}
+    \begin{itemize}
+        \item Девидсно-Флетчер-Пауер (DFP)
+        \item Бройден-Флетчер-Голдфарб-Шано (BFGS)
+        \item Муртуаг-Саргент (MS)
+    \end{itemize}
+\end{frame}
+
+
+\section{Переходное состояние}
+\begin{frame}{Минимумы, максимумы и стационарные точки}
+    \begin{itemize}
+        \item Мы обсуждаем системы, в которых $f'(x)=0$
+    необязательно может быть максимумом или
+    минимумом, а также точкой перегиба.
+        \item  В максимуме все собственные значения
+    Гессиана отрицательные.
+        \item В минимуме собственные значения Гессиана
+    либо 0, либо положительные.
+        \item В стационарной точке не менее одного
+    собственного значения должно быть
+    отрицательным
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Переходные состояния}
+    \begin{itemize}
+        \item Разница в энергии между состояниями
+            определяет направление реакции
+        \item Высота барьера активации определяет скорость
+            реакции
+        \end{itemize}
+  \begin{center}
+%\renewcommand\printatom[1]{\textsf{#1}} 
+%\setbondstyle{thick}
+\begin{tikzpicture}[xscale=1.2,yscale=1, [every node/.style={draw,circle, inner sep=1pt, fill=white}]
+  \begin{axis}[
+    height=5cm,width=9cm,
+    %hide x axis, 
+    axis y line = left,
+    axis x line = bottom,
+    xtick=\empty, ytick=\empty,
+    %hide y axis,
+    xlabel={\tiny{Координата реакции}}, ylabel=\tiny{Энергия}, zlabel=$E$,
+    colormap={cool}{rgb255(0cm)=(255,0,255);rgb255(1cm)=(0,128,255);rgb255(2cm)=(255,255,255);},
+    %legend style={cells={anchor=south},at={(0.2,-0.1)},anchor=north, draw=none}
+  ]
+   \addplot+[raw gnuplot, draw=blue, mark=none, smooth,thick] gnuplot[id=m1]{%
+         set xrange [-190:180]; 
+         plot 0.25*(1+cos(3*pi*x/180))+ 0.25*(1+cos(2*pi*x/180)) };
+
+  \addplot[dashed,cyan,->] coordinates {(-70,0.7) (-70,0.1)};
+  \addplot[dashed,cyan,->] coordinates {(70,0.7) (70,.1)};
+
+\end{axis}
+\node at (4,4)
+{\tiny\chemfig[atom sep=22pt]{\textcolor{blue}{Cl}-[,1.5,,,dashed]C(-[2]H)(-[:-100]H)(-[:-70]H)-[,1.5,,,dashed]\textcolor{red}{Br}}};
+\node at (2,3)
+{\tiny\chemfig[atom sep=22pt]{\textcolor{blue}{Cl}-[,2,,,dashed,red,->]C(-[:110]H)(-[:-120]H)(-[:-110]H)-[,1.2,,,]\textcolor{red}{Br}}};
+\node at (6,3)
+{\tiny\chemfig[atom sep=22pt]{\textcolor{blue}{Cl}-[,1.2,,,]C(-[:70]H)(-[:-80]H)(-[:-70]H)-[,2,,,dashed,blue,->]\textcolor{red}{Br}}};
+\end{tikzpicture}
+  \end{center}
+\end{frame}
+
+\begin{frame}{Квадратичная область переходного состояния}
+    \begin{itemize}
+        \item При приближении к переходному
+            состоянию одно из собственных значений
+            Гессиана становится отрицательным
+            \vspace{.5cm}
+        \item Это место называется квадратичной
+            областью переходного состояния
+            \vspace{.5cm}
+        \item Большинство алгоритмов поиска
+            переходного состояния нуждаются в
+            структуре, расположенной в квадратичной
+            области.
+            \vspace{.5cm}
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Квадратичная область переходного состояния}
+    Давайте представим функцию:
+    \begin{columns}[T]
+        \begin{column}{.5\textwidth}
+             \begin{tikzpicture} %[xscale=.5,yscale=.5]
+  \begin{axis}[
+    height=5cm,width=6cm,
+    %ymin=-0.6,ymax=0.6,
+    %xmin=-1,xmax=1, zmax=1,
+    xlabel=$$, ylabel=$$, zlabel=$E$,
+    colormap={cool}{rgb255(0cm)=(255,0,255);rgb255(1cm)=(0,128,255);rgb255(2cm)=(255,255,255); },
+    %colormap={bw}{rgb(0cm)=(0,0,1); rgb(1cm)=(1,0,0)}
+    legend style={cells={anchor=south},at={(0.2,-0.1)},anchor=north, draw=none}
+  ]
+   \addplot3[raw gnuplot] 
+   gnuplot[id=m0,surf]{splot [-1:1] [-.6:.6] x**4 +4*x**2*y**2-2*x**2 +2*y**2};
+
+  \legend{\tiny$x^4 + 4x^2y^2 -2 x^2+2y^2$}
+\end{axis}
+\end{tikzpicture}
+
+        \end{column}
+        \begin{column}{.5\textwidth}
+            Гессиан:
+            \[
+                \begin{pmatrix}
+                    12x^2 + 8y^2 −4 & 16xy \\
+                    16xy &  8x^2+ 4 \\
+                \end{pmatrix}
+            \]
+            И в точке 1,0 а в точке 0,0 \\
+            \[ \begin{pmatrix}
+                8&0\\
+                0&4\\
+            \end{pmatrix} \quad
+            \begin{pmatrix}
+                4&0\\
+                0&-4\\
+        \end{pmatrix} \]
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Методы поиска}
+    \begin{itemize}
+        \item Метод сканирования поверхности энергии:
+            генерируем координаты в округе
+            стартового состояния и считаем энергии.
+            Работает для малых систем.
+            \vspace{.5cm}
+        \item Методы с движением только по одной
+            координате.
+            \vspace{.5cm}
+        \item Методы минимизации энергии с
+            использованием первых производных
+            могут принять переходное состояние за
+            минимум.
+            \vspace{.5cm}
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Вопросы:}
+    \begin{itemize}
+        \item Является ли одна структура отображением
+состояния всех молекул вещества?
+            \vspace{.5cm}
+        \item Будут ли рассчитанные на основе
+структуры свойства соответствовать
+эксперименту?
+            \vspace{.5cm}
+\end{itemize}
+
+Скорее всего нет, нам нужен ансамбль
+конформаций молекул при данной
+температуре и давлении.
+\end{frame}
+
+
+\section{Вопрос времени в моделировании}
+\begin{frame}{Уравнение Шредингера}
+	\[ \left ( -\frac{\hbar^2}{m}( \left [ \frac{\partial^2}{\partial x} + \frac{\partial^2}{\partial y} + \frac{\partial^2}{\partial z} \right ] +V \right )
+		\Psi (r,t) = i\hbar \frac{\partial \Psi(r,t)}{\partial t} 
+	\]
+	Или:
+	\[
+		H\Psi = E\Psi ; \quad H= \frac{-\hbar^2}{m} \nabla^2 - \frac{Ze^2}{4\pi \varepsilon_0 r}
+	\]
+  В молекулярной механике где апроксимируем электронную плотность уравнениями класической физики.
+	\[
+		F= m \frac{\partial^2r}{\partial t^2}
+	\]
+   Осталось придумать как следить за эволюцией системы во времени.
+
+\end{frame}
+
+
+\begin{frame}{Простое уравнение силового поля (СП)}
+
+\begin{center}
+$$ U=\sum_{bonds}{ \frac{k_i}{2} ( l_i - l_0)^2} + \sum_{angles}{ \frac{k_i}{2} ( \phi_i - \phi_0)^2} + \sum_{torsions} { \frac{V_n}{2} (1 + cos(n\omega - \gamma))} + $$
+$$ + \sum_{i=1}^N \sum_{j=i+1}^N  \left (   4 \epsilon_{ij} \left [ \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^{12} - \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^6  \right ] + 
+\frac{q_i q_j}{ 4\pi \epsilon_0 r_{ij}} \right ) $$  
+    \begin{tikzpicture} [xscale=.7,yscale=.6]
+%bond
+        \node (b1) at (4,3) {};
+        \node (b2) at (6,3) {};
+        \node (b3) at (0,0) {Молеклярная динамика};
+        \node (b4) at (10,0) {Монте-Карло};
+        \draw [ color   = red,   thick, ->  ] (b1) -- (b3);
+        \draw [ color   = blue,   thick, ->  ] (b2) -- (b4);
+        \end{tikzpicture}
+
+\end{center}
+
+\tiny{%
+\[ v(t+\frac{\Delta t}{2})=v(t-\frac{\Delta t}{2}) + \frac{F(t)}{m} \Delta t
+    \qquad
+    \qquad
+acc \left (o \to \eta \right)=min \left (1, exp \left \{ -\beta \left [ U(r^{N}) -U(r^{N})
+\right ] \right \}  \right ) 
+\]
+}
+\end{frame}
+
+\section{Молекулярная динамика}
+
+\begin{frame}{Молекулярная динамика}
+\begin{figure}
+\centering
+\begin{tikzpicture}[node distance=1cm, auto]  
+\tikzset{%
+    mynode/.style={rectangle,draw=brown, top color=blue!10,bottom color=blue!10 },
+    myarrow/.style={->, >=latex', shorten >=1pt, thick},
+    mylabel/.style={text width=7em, text centered} 
+}  
+\node (nGray)   [mynode]   at      (0, 3) 
+{%
+    \begin{minipage}{0.4\textwidth}
+        \footnotesize Рассчёт силы действующей на атом  
+        \begin{center}
+        \normalsize
+$ F_i= \sum_j F_{ij} $
+       \end{center}
+    \end{minipage}
+};
+\node (nRed)    [mynode]    at      (5, 0)
+{%
+    \begin{minipage}{0.4\textwidth}
+       \footnotesize Расчёт новых координат  
+        \normalsize
+        \begin{center}
+            $ \frac{\partial^2r_i}{\partial t^2}=\frac{F_i}{m_i} $ \\
+            $ \frac{\partial r_i}{\partial t} =v_i , \frac{\partial
+            v_i}{\partial t} = \frac{F_i}{m_i} $
+       \end{center}
+    \end{minipage}
+};
+\node[mylabel, below of=nGray] (label1) at (-1,2) {%
+    \begin{minipage}{0.1\textwidth}
+           \[ \Delta t \]
+    \end{minipage}
+   };  
+\draw [ color   = red,   ultra thick,  -> ](nGray) |- (nRed);
+\draw [ color   = brown, ultra thick,  -> ](nRed) |- (nGray);
+
+
+
+\end{tikzpicture} 
+\medskip
+\end{figure}
+
+\end{frame}
+
+\begin{frame}{Алгоритмы интегратора}
+    В принципе, угадать будущие координаты не просто. \\
+    Ряд Тейлора:\\
+    \[
+        r(t+\delta t)=r(t) + \delta t v(t) +\frac{1}{2} \delta t^2 a(t) +
+    \frac{1}{6} \delta  t^3 b(t)\dots
+\]
+Алгоритм Верле:\\
+\[ r(t+\delta t)=r(t) + \delta t v(t) +\frac{1}{2} \delta t^2 a(t) \]
+\[ r(t-\delta t)=r(t) - \delta t v(t) +\frac{1}{2} \delta t^2 a(t) \] 
+\[ \downarrow \]
+\[    r(t+\delta t)= 2 r(t) - r(t- \delta t )  + \delta t^2 a(t) \]
+
+\end{frame}
+
+\begin{frame}{Интегратор leap-frog}
+    Leap-frog самый быстрый вариант алгоритма Верле:
+    \[  r(t+\delta t)=  r(t) + \delta t v (t+ \frac {1}{2}\delta t )   \]
+    \[  v(t+\frac {1}{2}\delta t)=   v (t - \frac {1}{2}\delta t )  +\delta t
+    a(t) \]
+    Тогда скорость в момент t:
+    \[ v(t)=\frac{1}{2}\left [ v(t+\frac{1}{2}\delta t)+ v(t-\frac{1}{2}\delta
+    t) \right ]  \]
+    
+\end{frame}
+
+
+
+\begin{frame}{Периодические граничные условия}
+\begin{center}
+
+\begin{tikzpicture}[xscale=.8,yscale=.8]
+
+% water molecule in the initial simulation box
+\path (0.45,3.3) node {\wat{0.2}}
+(1.6,4.4)  node {\wat{0.2}}
+      (0.5,4.45) node {\wat{0.2}}
+      (1.1,3.7)  node {\wat{0.2}};
+
+% edge of the initial simulation box
+\path[draw,ultra thick] (0,3) rectangle (2,5);
+
+% periodic boundaries
+\foreach \x in {5,7,9}{%
+    \foreach \y in {1,3,5}{%
+        % water molecules in images
+        \node at (\x+0.45,\y+0.3) {\wat{0.2}};
+        \node at (\x+1.6 ,\y+1.4) {\wat{0.2}};
+        \node at (\x+0.5 ,\y+1.45){\wat{0.2}};
+        \node at (\x+1.1 ,\y+0.7) {\wat{0.2}};
+        % edge of each box
+        \path[draw,thick] (\x,\y) rectangle (\x+2,\y+2);
+    }
+}
+% central box thicker than other
+\path[draw,ultra thick] (7,3) rectangle (9,5);
+% an arrow
+\path[draw,ultra thick,->] (2.5,4) -- (4.5,4);
+% dashed lines 
+\foreach \x in {5,7,9,11}{%
+    % vertical
+    \path[draw,dashed,thick] (\x,0) -- (\x,1) (\x,7) -- (\x,8);
+    % horizontal
+    \path[draw,dashed,thick] (4,\x-4) -- (5,\x-4) (11,\x-4) -- (12,\x-4);
+}
+\end{tikzpicture}
+
+\end{center}
+\end{frame}
+
+\begin{frame}{Периодические граничные условия}
+\begin{center}
+\includegraphics[height=0.6\textheight]{pbc.eps} \\
+МД поли-аланина показала искусственную  стабилизацию альфа спирали, при
+использовании маленькой ячейки. 
+\end{center}
+\end{frame}
+
+\begin{frame}{PBC и форма ячейки}
+\begin{center}
+    \begin{tikzpicture}[ every node/.style={scale=0.8}, scale=.8]
+\foreach \x in {0,1,2}{%
+    \foreach \y in {0,1,2}{%
+        \node at (\x+0.5*\y,\y) {\paral{green!50!white}{1}};
+    }
+}
+        \node at (1.5,1) {\paral{yellow!50!white}{1}};
+        \node at (-1,0) {\paral{green!50!white}{1}};
+        \node at (4,2) {\paral{green!50!white}{1}};
+    \end{tikzpicture}   
+    \begin{tikzpicture}[ scale=0.4]
+\foreach \x in {0,3,6}{%
+    \foreach \y in {0,1.732,3.464}{%
+        \node at (\x,\y) {\romb{blue!50!white}{0.4}};
+        \node at (\x+1.5,\y+0.866) {\romb{blue!50!white}{0.4}};
+    }
+}
+        \node at (3,1.732) {\romb{red!50!white}{0.4}};
+    \end{tikzpicture}   
+    \\
+    \vspace{1cm}
+       \includegraphics[width=0.8\textwidth]{cells}
+\end{center}
+\end{frame}
+
+
+
+
+\begin{frame}{Сферические граничные условия}
+    Бывают системы, для которых применение периодических граничных  условий
+    неудобно:
+            \vspace{.5cm}
+  \begin{itemize}
+      \item Капли жидкости
+            \vspace{.5cm}
+      \item Ван-дер-Ваальсовы кластеры
+            \vspace{.5cm}
+      \item Гетерогенные системы при неравновесии
+            \vspace{.5cm}
+     \item Моделирование в вакууме
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Список соседей}
+\begin{itemize}
+        \item Основная тяжесть счёта состоит в вычислении нековалентных  взаимодействий.
+            \vspace{.5cm}
+
+        \item Применение обрезания непринципиально меняет скорость счёта, посчитать
+    расстояние — это почти посчитать энергию
+            \vspace{.5cm}
+
+        \item В моделировании жидкостей окружение атома незначительно меняется в течение
+    10-20 шагов.
+            \vspace{.5cm}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Производительность}
+    Система из 80000 атомов, компьютер Core2Quad: \\
+    \vspace{0.5cm}
+    \begin{tabular}{l l}
+        Скорость:    & 24 шага/сек \\
+Время наблюдения за системой:  &  1 мкс \\
+        Число шагов: & 5*10\textsuperscript{8} \\
+         Длина шага: & 2 фс.\\
+   Время симуляции:  & 5*10\textsuperscript{8}/24 сек \\
+                     & 24000 часов \\
+                     & 1000 \\
+                     &  суток\\     
+                     & около 3 лет \\
+    \end{tabular} \\
+    \vspace{0.5cm}
+    Кластер (96 процессоров) примерно 25 дней, можно до 2000 процессоров.
+\end{frame}
+
+\begin{frame}{Ограничения быстрых колебаний}
+    Частота колебаний С-H, N-H,O-H связей ограничивает временной шаг МД в 1 фс.
+    \\
+    \textbf{Shake - алгоритм:}
+    $SHAKE({r}^{'} \rightarrow {r}'';\, {r})$
+\vspace{.5cm}
+    \begin{columns}
+     \begin{column}{0.2\textwidth}
+         \wat{.7}
+\vspace{.5cm}
+\begin{tikzpicture}[xscale=.7,yscale=.7]
+        \draw [ color   = black!50,   thick,   ] (1,2) -- (2,1);
+        \draw [ color   = black!50,   thick,   ] (3,2) -- (2,1);
+        \draw [ color   = black,   thick,   ] (0.3,1.8) -- (2,1);
+        \draw [ color   = black,   thick,   ] (2.7,2.3) -- (2,1);
+        \draw[fill=black!50] (1,2) circle [radius=.3];  
+        \draw[fill=black!50] (3,2) circle [radius=.3];  
+        \draw[fill=white] (0.3,1.8) circle [radius=.3];  
+        \draw[fill=white] (2.7,2.3) circle [radius=.3];  
+        \draw[fill=red!80] (2,1) circle [radius=.3];  
+\end{tikzpicture}
+\vspace{.5cm}
+\begin{tikzpicture}[xscale=.7,yscale=.7]
+        \draw [ color   = black,   thick,   ] (0.7,1.8) -- (2,1);
+        \draw [ color   = black,   thick,   ] (2.7,2.3) -- (2,1);
+        \draw[fill=white] (0.7,1.8) circle [radius=.3];  
+        \draw[fill=white] (2.7,2.3) circle [radius=.3];  
+        \draw[fill=red!80] (2,1) circle [radius=.3];  
+\end{tikzpicture}
+     \end{column}
+     \begin{column}{0.7\textwidth}
+         Начальные координаты\\
+    \vspace{0.7cm}
+         Координаты после одного шага МД\\
+    \vspace{0.7cm}
+         После применения Shake.
+     \end{column}
+     \begin{column}{0.01\textwidth}
+     \end{column}
+ \end{columns}
+ Силы : $ \frac{\partial}{\partial {r}_i} \left( V + \sum_{k=1}^K \lambda_k \sigma_k \right)$
+ \end{frame}
+
+
+
+ \begin{frame}{Увеличение шага интегратора МД}
+     \begin{itemize}
+         \item Можно присвоить атому водорода массу 2 а.е. При этом отняв 1 от тяжелого
+     атома-соседа. 
+          \item Использовать специальные конструкции. Dummies.
+      \end{itemize}
+      Dummies:
+      \[
+      V = V \left ( r_d, r_1,\ldots,{r}_n \right) = V^*({r}_1,\ldots,{r}_n)
+  \]
+    \[
+    \mathbf{F_i} = -\frac{\partial V^*}{\partial {r}_i} 
+             = -\frac{\partial V}{\partial {r}_i} - 
+                \frac{\partial V}{\partial r_d} 
+                \frac{\partial r_d}{\partial {r}_i}
+            = \mathbf{ F}_{i}^{direct} + F'_i   \]
+
+%            \[ \partd{x_s}{x} \]
+    \[
+        F_i = \left [ \begin{array}{ccc}
+                \partd{x_s}{x} & \partd{y_s}{x} & \partd{z_s}{x}\\%      
+                \partd{x_s}{y} & \partd{y_s}{y} & \partd{z_s}{y}\\%      
+                \partd{x_s}{z} & \partd{y_s}{z} & \partd{z_s}{z}
+        \end{array}\right] F_d
+    \]
+  \end{frame}
+
+\begin{frame}{Конструкции атомов-пустышек в GROMACS}
+\begin{center}
+  \setlength{\fboxsep}{3pt}
+   \fcolorbox{black}{white}{%
+       \includegraphics[width=0.9\textwidth]{dummies.eps}
+   }
+   \\
+   \vspace{.5cm}
+   \textcolor{gray}{\raisebox{.25ex}{\rule{.8ex}{.8ex}}} Атомы - пустышки \\
+   \textcolor{black}{\raisebox{.25ex}{\rule{.8ex}{.8ex}}} Реальные атомы, входящие в
+   конструкцию \\
+   \vspace{.5cm}
+   Используя атомы-пустышки, можно увеличить шаг до 5-7 фс.
+\end{center}
+\end{frame}
+
+\section{Температура и давление}
+
+\begin{frame}{Температура}
+    При МД часто происходит релаксация структуры и появляется излишек
+    кинетической энергии.
+    \[
+        E_{NVT}   = \frac{3}{2}Nk_bT
+    \]
+Самый простой способ сохранить температуру — это масштабирование скоростей\\
+\[ \frac{\partial T}{\partial t} = \frac{T_0-T}{\tau} \qquad
+    \lambda = \left[ 1 + \frac{n_\mathrm{TC} \Delta t}{\tau_T}
+    \left\{\frac{T_0}{T(t -  \frac{1}{2} \Delta t)} - 1 \right\} \right]^{1/2}
+\] 
+$n_\mathrm{TC}$ : частота, $\lambda$ : коофицент маштабирования \\
+Кроме масштабирующих термостатов, существуют столкновительные термостаты и
+термостаты с дополнительной степенью свободы.
+\end{frame}
+
+\begin{frame}{Контроль давления в системе}
+    Баростат Берендсена
+    \[ \frac{\partial {\bf P}}{\partial t} = \frac{{\bf P}_0-{\bf P}}{\tau_p} ,
+    \]
+    Баростат Паринелло-Рахмана
+    \[
+        \frac{\partial {\bf b}^2}{\partial t^2}= \bf V {\bf W}^{-1} {b}'^{-1} \left( {P}
+        - {P}_{ref}\right).
+    \]
+    $\bf b$ - матрица веткров ячейки\\
+    $\bf V$ - объём\\
+    $\bf W$ - матрица параметров определяющих силу сопряжения
+
+\end{frame}
+
+\fullFrameMovie[loop&autostart]{../avi/as-m3.mpg}{as-m3}{\copyrightText{Пример контроля давления}}
+
+%\begin{frame}{Пример контроля давления}
+%    \begin{center}
+%         \movie[poster,autostart,width=0.48\linewidth, height=0.36\linewidth,loop]{%
+%             \hspace{1cm}\includegraphics[height=0.4\textheight]{media-playback-start}
+%           }{../avi/as-m3.mpg}
+%     \end{center}                 
+%\end{frame}
+
+
+\setbeamercolor{block title}{fg=black,bg=blue!10}
+\setbeamercolor{block body}{fg=black,bg=blue!10}
+
+
+\begin{frame}{Методология подготовки системы для МД}
+  \begin{center}
+      \setchemfig{arrow angle=-90,arrow coeff=0.5,arrow style={blue, thick}, compound style={draw,line width=0.8pt,semitransparent,text opacity=.9,inner sep=3pt,rounded corners=1mm}}
+\schemestart
+{Построение топологии молекулы на основе координат}\arrow([fill=red]--[fill=blue])[-90]
+{Выбор формы и размера ячейки}\arrow(--[fill=gray])[-90]
+{Минимизация энергии структуры в вакууме методы}\arrow(--[fill=green])[-90]
+{Добавление растворителя и ионов в ячейку}\arrow(--[fill=yellow])[-90]
+{"Утряска" воды и ионов вокруг неподвижной молекулы}%\arrow(--[draw=none])[-90]
+\schemestop
+  \end{center}
+\end{frame}
+
+
+
+\section{Этапы подготовки системы к МД}
+\begin{frame}{Добавление воды в ячейку }
+  \begin{center}
+  \setlength{\fboxsep}{1pt}
+   \fcolorbox{black}{white}{%
+       \includegraphics[width=0.4\textwidth]{w1.png}
+       \includegraphics[width=0.6\textwidth]{w2.png}
+   }
+  \end{center}
+   \end{frame}
+
+\begin{frame}{Молекулярная динамика и неявный растворитель}
+    \begin{itemize}
+        \item Часто явно заданный растворитель, т. е. молекулы воды заменяют
+    потенциалами. 
+\item Методы на основе поверхности доступной растворителю.
+    \[ \Delta G_{solv}=\sum_i \sigma_i ASA_i\]
+\item Метод Пуассона-Больцмана и его производные
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Молекулярная динамика и неявный растворитель}
+
+    Метод Пуассона-Больцмана точен, но технически очень сложен для счёта.\\
+    \[  \vec{\nabla}\cdot\left[\epsilon(\vec{r})\vec{\nabla}\Psi(\vec{r})\right]
+    = -4\pi\rho^{f}(\vec{r}) -
+    4\pi\sum_{i}c_{i}^{\infty}z_{i}q\lambda(\vec{r})e^{\frac{-z_{i}q\Psi(\vec{r})}{kT}}
+    \] \\
+    Generalized Born и GBSA \\
+    \small\[ G_{s} =
+     \frac{1}{8\pi}\left(\frac{1}{\epsilon_{0}}-\frac{1}{\epsilon}\right)\sum_{i,j}^{N}\frac{q_{i}q_{j}}{f_{GB}}
+ \quad f_{GB} = \sqrt{r_{ij}^{2} + a_{ij}^{2}e^{-D}} \quad  \] 
+ \[D = \left(\frac{r_{ij}}{2a_{ij}}\right)^{2}, a_{ij} = \sqrt{a_{i}a_{j}}
+    \]
+\end{frame}
+
+\begin{frame}{Молекулярная динамика и неявный растворитель}
+    \textbf{Основные недостатки неявного растворителя:}
+    \begin{itemize}
+        \item PB и GB учитывают в основном электростатическую составляющую.
+        \item Гидрофобный эффект не учитывается.
+        \item Вязкость как результат столкновений и скоростей не рассчитывается и не
+       учитывается.
+   \item Водородные связи воды с объектом интереса не могут быть учтены.
+   \item Исчезает возможность учёта водных мостиков.
+   \end{itemize}
+\end{frame}
+
+\begin{frame}{Длина траектории МД}
+  \begin{center}
+\begin{tikzpicture}[xscale=1.2,yscale=1.2]
+  \begin{axis}[
+    height=5cm,width=6cm,
+    hide x axis, hide y axis,
+    xlabel=$$, ylabel=$$, zlabel=$E$,
+    colormap={cool}{rgb255(0cm)=(255,0,255);rgb255(1cm)=(0,128,255);rgb255(2cm)=(255,255,255);},
+    %legend style={cells={anchor=south},at={(0.2,-0.1)},anchor=north, draw=none}
+  ]
+   \addplot+[raw gnuplot, draw=blue, mark=none, smooth,thick] gnuplot[id=m]{%
+         set xrange [-190:180]; 
+         plot 1-0.25*(1+cos(3*pi*x/180))- 0.25*(1+cos(2*pi*x/180)) };
+  \addplot[->,thick] coordinates {(-180,0.33) (-150,0.33)};
+  \addplot[->,thick] coordinates {(-180,0.90) (-80,.90)};
+  \addplot[thick] coordinates {(-180,0.90) (-180,.70)};
+  \addplot[thick] coordinates {(-180,0.33) (-180,.52)};
+\end{axis}
+  \draw[thick,red,->] (0.7,2.6) parabola bend (1.5,4)(2.4,2.6);
+  \node at (.5,2.2) {$\Delta G^{++}$};
+  \node at (4,4) {\Large{$\tau=\tau_0e^{\frac{\Delta G^{++}}{k_bT}}$}};
+  \node at (7,2){%
+      \begin{tabular}{l l} 
+          $\Delta G^{++} ,\tau \sim 10^{-12}s $ & $t_{MD}$\\
+          \hline
+                  1 kcal/mol & $\sim$ 1.2 ps\\
+                   5 kcal/mol& $\sim$ 1.5 ns\\
+                  10 kcal/mol&  >1 ms\\
+          \hline
+       \end{tabular}
+   } ;
+\end{tikzpicture}
+  \end{center}
+\end{frame}
+
+\iffalse
+
+
+\section{Особености}
+\begin{frame}{Конформации в молекулярной динамике}
+  \textbf{Обычная молекулярная динамика это тепловое движение молекулы.}
+   \begin{itemize}
+        \item Основной компонент такого движения это высокочастотные гармонические
+     колебания атомов.
+        \item Интерес представляют низкочастотные движения больших частей  молекулы.
+        \item Экстракция таких движений проводят с помощью Фурье преобразований.
+         \item  Низкочастотные колебания молекулы называют основной или существенной
+        динамикой
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Моделирование амфифильных молекул }
+    \textbf{Амфифильные молекулы: фосфолипиды, гликолипиды и т.д. }
+    \begin{itemize}
+        \item Ключевая особенность - образование разных фаз 
+        \item Возможно образование разных жидко-кристаллических фаз с выраженным
+      порядком вдоль плоскости фазы. 
+        \item Параметр порядка 
+        \item Нередко используют контроль площади поверхности через поверхностное
+        натяжение.
+    \item К большим системам применяют крупно-зернистое моделирование.
+        \end{itemize}
+ \end{frame}
+
+ \fi
+
+
+\begin{frame}{Вопросы?}
+\end{frame}
+	
+
+

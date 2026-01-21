@@ -1,0 +1,423 @@
+
+\begin{frame}
+[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}
+{Содержание}
+  \tableofcontents
+  % You might wish to add the option [pausesections]
+\end{frame}
+
+\section{Докинг}
+
+\begin{frame}{Докинг белок-лиганд}
+        Метод поиска способа связывания  лиганда с белком\par
+        \begin{center}
+        \begin{tikzpicture}[node distance=3cm]
+            \node (1) {\includegraphics[width=0.2\textwidth]{d1.png}};
+            \node (2) [right=0.2cm of 1]
+            {\includegraphics[width=0.2\textwidth]{d2.png}};
+            \node (3) [right=0.2cm of 2]
+            {\includegraphics[width=0.1\textwidth]{d3.png}};
+            \node (4) [right=0.2cm of 3]  
+            {\includegraphics[width=0.2\textwidth]{d4.png}};
+            \draw[->] (1.east) -- (2.west);
+            \node (5) [right=0.1cm of 2]   {+};
+            \draw[->] (3.east) -- (4.west);
+        \end{tikzpicture}
+    \end{center}
+                                        \par
+В результате мы можем узнать положение лиганда в комплексе с белком и оценить конста
+нту связывания
+\end{frame}
+
+\begin{frame}{Положение в сайте связывания}
+        \begin{itemize}
+                \item Сайт связывания — место связывания лиганда
+                \item Геометрия связывания — место связывания, ориентация и конформация лиганда
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Использование докинга}
+        \textbf{Основные цели докинга:}
+        \begin{itemize}
+                \item   Виртуальный поиск лигандов
+                \item   Определение геометрии связывания лиганда
+        \end{itemize}
+        \textbf{Если мы знаем, как связывается лиганд, то:}
+        \begin{itemize}
+                \item   Мы можем узнать, какие части важны для связывания
+                \item   Можно предложить изменения для улучшения константы связывания
+                \item   Можем избежать ошибок
+        \end{itemize}
+        ~\hspace{8cm}\includegraphics[width=0.2\textwidth]{pic10.jpg}
+\end{frame}
+
+\begin{frame}{Два основных компонента программ для докинга}
+        \begin{itemize}
+
+                \item   Алгоритм поиска
+                        \begin{itemize}
+                                \item           Установление места связывания
+                                \item           Установление геометрии связывания
+                                \end{itemize}
+                        \item                   Алгоритм расчёта константы связывания областей с низкой энергией.
+                        \end{itemize}
+\end{frame}
+
+\begin{frame}{Реализация}
+        \textbf{Сегодня существует много программ для докинга}
+        \begin{itemize}
+                \item AutoDock, DOCK, e-Hits, FlexX, FRED, Glide, GOLD, LigandFit, QXP, Surflex-Dock…и т.д.
+                \item разные алгоритмы оценки аффинности и разные алгоритмы поиска
+                \item Важно не путать лиганд-белок докинг и белок-белок докинг
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Практические аспекты}
+        \begin{itemize}
+                \item Часто PDB-структура содержит молекулы воды, почти всегда их надо убрать.
+                \item Надо добавлять протоны к структуре; His?
+                \item Часто в PDB неточно определена ориентация некоторых групп, что сказывается на паттерне водородных связей.
+                \item Протонирование лиганда и его таутомерные формы. 
+        \end{itemize}
+\end{frame}
+\begin{frame}{Rigid|Flexible докинг}
+        \begin{itemize}
+                \item Rigid: лиганд не имеет внутренних степеней свободы, т.е. вращение вокруг связей запрещено.
+                \item Flexible: предполагает учёт вращения вокруг связей лиганда.
+                \item Часто белок рассматривается как жёсткое тело
+        \end{itemize}
+\end{frame}
+
+
+
+
+	
+
+
+
+\begin{frame}{Human "Interactome"}
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.7\textwidth]{Human_interactome.jpg}
+           }
+        \end{center}
+\end{frame}
+
+\begin{frame}{Способы предсказания белок-белковых взаимодействий}
+    Взаимодействующие белки возможно ко-эволюционируют.
+    \begin{itemize}
+        \item Филогенетический профайлинг.\\
+            Поиск пар белковых семейств среди широкого ряда видов. Появление и исчезновение пар семейств возможно
+            указывает на взаимодействие.
+
+        \item Предсказание на основе подобия филогенетических деревьев.
+        \item Методы на основе классификации.
+        \item Поиск гомологичных  мест контакта.
+        \item Ассоциативные методы. Это поиск характеристических  последовательностей на основе профилей и мотивов.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Способы предсказания белок-белковых взаимодействий}
+    \vspace{1cm}
+    \begin{itemize}
+        \item Идентификация структурных паттернов на основе известных структурных данных. \\
+            Построение библиотеки и сканирование по ней.
+        \item Методы Байеса для анализа экспериментальных результатов с значимым уровнем шума.
+        \item Методы исключения доменных  пар. 
+        \item Моделирование структуры комплекса на основе известной структуры и оценка его качества.
+        \item Макромолекулярный докинг. 
+    \end{itemize}
+\end{frame}
+
+  \begin{frame}{Базы данных}
+      \begin{itemize}
+          \item \textbf{String} - база данных экспериментальных и предсказанных  взаимодействий; отличная графика;
+              http://string-db.org/
+          \item \textbf{IntAct} - база данных  на основе литературных  данных или прямая информация от авторов.
+              http://www.ebi.ac.uk/intact/
+          \item \textbf{iHOP} - Информация слинкованая с другими белками. Построена на основе литературных  данных.
+              Представление в виде кусочков текста. http://www.ihop-net.org/
+          \item \textbf{BioGRID} - Источники: литература и результаты high-throughput экспериментов; 
+              http://thebiogrid.org/
+          \item \textbf{MIPS}   Mammalian Protein-Protein Interaction Database, не работает :). 
+              http://mips.helmholtz-muenchen.de/proj/ppi
+      \end{itemize}
+  \end{frame}
+
+\section{Макромолекулярный докинг}
+\begin{frame}{Поиск наименьшего $\Delta G$}
+
+    \begin{itemize}
+        \item   Суть метода основывается на поиске соответствия поверхностей для достижения максимальной поверхности контакта.
+        \item После нахождения возможных конфигураций происходит ранжирование.
+            \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.5\textwidth]{d1.eps}
+           } 
+
+            \end{center}
+        \end{itemize}
+  \end{frame}
+
+  \begin{frame}{Белковый докинг с использованием FFT}
+            \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{fft.eps}
+           } 
+
+            \end{center}
+  \end{frame}
+
+  \begin{frame}{Оценка производительности}
+      \begin{itemize}
+          \item Success Rate: для данного количества предсказаний ($N_p$), это процент структур для которых был найден
+              как минимум один удачный результат
+          \item Hit Count: среднее количество хитов при данном значении $N_p$.
+      \end{itemize}
+  \end{frame}
+
+
+  \begin{frame}{Зависимость Success Rate от шага вращения}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{step.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+
+  \begin{frame}{Зависимость Hint count от шага вращения}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{hc.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+  \begin{frame}{Решеточная комплементарность поверхности}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{gsc.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+
+  \begin{frame}{Парная комплементарность поверхности}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{psc.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+
+
+  \begin{frame}{ PSC vs. GSC и  Success Rate}
+      \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{psc_vs_gsc.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+
+  \begin{frame}{Почему так? }
+      \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{reason.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+  \begin{frame}{Функция оценки энергии связывания}
+
+      \[ \Delta G = \Delta E_{VdW} + \Delta E_{el.}+ \Delta G_{desol} +\Delta G_{const} \]
+
+      \begin{itemize}
+          \item $\Delta E_{VdW}$ - это комплементарность поверхности
+          \item $\Delta G_{desol}$ - это гидрофобика
+          \item $\Delta E_{el.}$ - это электростатика
+          \item $\Delta G_{const}$ - это изменение вращательной и прочих энтропий.
+          \end{itemize}
+
+          \[  \Delta G_{desol}= \sum_i \sum_j N_{ij}\Delta G_{ij} \]
+      \end{frame}
+
+      \begin{frame}{Влияние на Succes rate}
+      \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{desol_el.eps}
+%           } 
+
+            \end{center}
+
+      \end{frame}
+      \begin{frame}{Влияние на Hit Count}
+      \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{hc_desol_el.eps}
+%           } 
+
+            \end{center}
+
+      \end{frame}
+
+
+      
+      \section{Rosetta}
+      \begin{frame}{Rosettadock Алгоритм}
+          \begin{tikzpicture}
+              \node (1)    [draw,ultra thick, fill=red!50!white]    {Случайное расположение};
+              \node (2)    [draw, fill=green!50!white,below = of 1 ]    {Докинг с низким разрешением};
+              \node (3)    [draw, fill=blue!50!white,below = of 2]    {Докинг с высоким разрешением};
+              \node (4) [draw, fill=black!50!white,below = of 3] {$10^5$};
+              \node (5) [draw, fill=cyan!50!white,right= of 4 ] {Кластеризация};
+              \node (6) [draw, fill=magenta!50!white,right= of 5] {Результат};
+              \node (7) [draw, fill=yellow!50!white,right= of 2] {Фильтры};
+              \draw[-] (1) -> (2.north);
+              \draw[-] (2) |- (3.north);
+              \draw[-] (3) |- (4.north);
+              \draw[-] (4) |- (5);
+              \draw[-] (5) |- (6);
+              \draw[-] (2) |- (7);
+              \draw[-] (7.south) |- (3.east);
+              \draw[-] (7.north) |- (1.east);
+
+          \end{tikzpicture}    
+      \end{frame}
+
+
+
+      \begin{frame}{Rosettadock Алгоритм}
+          \begin{tikzpicture}
+              \node (1)    [draw, fill=red!50!white]    {Случайное расположение};
+              \node (2)    [draw,ultra thick, fill=green!50!white,below = of 1 ]    {Докинг с низким разрешением};
+              \node (3)    [draw, fill=blue!50!white,below = of 2]    {Докинг с высоким разрешением};
+              \node (4) [draw, fill=black!50!white,below = of 3] {$10^5$};
+              \node (5) [draw, fill=cyan!50!white,right= of 4 ] {Кластеризация};
+              \node (6) [draw, fill=magenta!50!white,right= of 5] {Результат};
+              \node (7) [draw, fill=yellow!50!white,right= of 2] {Фильтры};
+              \draw[-] (1) -> (2.north);
+              \draw[-] (2) |- (3.north);
+              \draw[-] (3) |- (4.north);
+              \draw[-] (4) |- (5);
+              \draw[-] (5) |- (6);
+              \draw[-] (2) |- (7);
+              \draw[-] (7.south) |- (3.east);
+              \draw[-] (7.north) |- (1.east);
+
+          \end{tikzpicture}    
+      \end{frame}
+
+\begin{frame}{Поиск с низким разрешением}
+          Особенности метода:
+          \begin{itemize}
+              \item Поиск методом Монте-Карло.
+              \item Вращение и смещение белка как жесткого тела.
+              \item Остаток белка представляется как атомы остова и средний
+                  центроид представляет боковой радикал.
+              \item Процедура старается воспроизвести физическую диффузию.
+          \end{itemize}
+  \centering       
+  \begin{tikzpicture}%
+   \node (2) at (4,2) {%
+     \footnotesize
+     %\setatomsep{1.7em}\setcrambond{0.2em}{}{}%
+     \chemfig[atom sep=1.7em, cram width=0.2em]{H{_2}N-[1](-[2]-[1]-[3](=[4]O)-[1]O{^-})-[7]C(=[6]O)-[1]N
+         (-[2]H)-[7](-[6](-[7])-[5])-[1]C(=[2]O)-[7]N(-[6]H)
+          -[1](-[2]-[1]**6(------))-[7]C(=[6]O)-[1]OH}};
+     \node (d1) at (3,3) {\ddisk{orange}{2}};   
+     \node (d2) at (3.85,0.5) {\ddisk{orange}{2}};   
+     \node (d3) at (5,2.5) {\ddisk{orange}{2}};   
+  \end{tikzpicture}
+\end{frame}
+      
+      \begin{frame}{Rosettadock Алгоритм}
+          \begin{tikzpicture}
+              \node (1)    [draw, fill=red!50!white]    {Случайное расположение};
+              \node (2)    [draw, fill=green!50!white,below = of 1 ]    {Докинг с низким разрешением};
+              \node (3)    [draw, ultra thick, fill=blue!50!white,below = of 2]    {Докинг с высоким разрешением};
+              \node (4) [draw,fill=black!50!white,below = of 3] {$10^5$};
+              \node (5) [draw, fill=cyan!50!white,right= of 4 ] {Кластеризация};
+              \node (6) [draw, fill=magenta!50!white,right= of 5] {Результат};
+              \node (7) [draw, fill=yellow!50!white,right= of 2] {Фильтры};
+              \draw[-] (1) -> (2.north);
+              \draw[-] (2) |- (3.north);
+              \draw[-] (3) |- (4.north);
+              \draw[-] (4) |- (5);
+              \draw[-] (5) |- (6);
+              \draw[-] (2) |- (7);
+              \draw[-] (7.south) |- (3.east);
+              \draw[-] (7.north) |- (1.east);
+
+          \end{tikzpicture}    
+      \end{frame}
+
+      \begin{frame}{Уточнение с высоким разрешением} 
+          \begin{itemize}
+              \item Из библиотеки ротамеров добавляются полноатомные боковые цепи
+              \item Используется полноценная оценка энергии (ММ)
+              \item Монте-Карло + оптимизация геометрии
+              \item Циклическое использование оптимизации положения как твердого
+                  тела и полноатомная оптимизация положения боковых радикалов
+          \end{itemize}
+      \end{frame}
+
+
+      \begin{frame}{Rosettadock Алгоритм}
+          \begin{tikzpicture}
+              \node (1)    [draw, fill=red!50!white]    {Случайное расположение};
+              \node (2)    [draw, fill=green!50!white,below = of 1 ]    {Докинг с низким разрешением};
+              \node (3)    [draw, fill=blue!50!white,below = of 2]    {Докинг с высоким разрешением};
+              \node (4) [draw,fill=black!50!white,below = of 3] {$10^5$};
+              \node (5) [draw, fill=cyan!50!white,right= of 4 ] {Кластеризация};
+              \node (6) [draw, fill=magenta!50!white,right= of 5] {Результат};
+              \node (7) [draw, ultra thick, fill=yellow!50!white,right= of 2] {Фильтры};
+              \draw[-] (1) -> (2.north);
+              \draw[-] (2) |- (3.north);
+              \draw[-] (3) |- (4.north);
+              \draw[-] (4) |- (5);
+              \draw[-] (5) |- (6);
+              \draw[-] (2) |- (7);
+              \draw[-] (7.south) |- (3.east);
+              \draw[-] (7.north) |- (1.east);
+
+          \end{tikzpicture}    
+      \end{frame}
+
+      \begin{frame}{Пример докинга лигнада}
+          \includegraphics[width=\textwidth]{reosetta-dock}
+      \end{frame}
+
+      \begin{frame}{HADDOCK}
+          \includegraphics[width=\textwidth]{haddock}
+      \end{frame}
+      \begin{frame}{Beware!}
+          \includegraphics[height=\textheight]{beware}
+      \end{frame}
+
+	
+
+

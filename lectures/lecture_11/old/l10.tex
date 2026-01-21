@@ -1,0 +1,572 @@
+% $Header$
+%\RequirePackage{flashmovie}
+
+%\documentclass[xelatex]{beamer}
+\documentclass[professionalfont,xcolor=svgnames]{beamer}
+\pdfpageattr {/Group << /S /Transparency /I true /CS /DeviceRGB>>}
+
+
+    \usepackage[T1,T2A]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage[english,russian]{babel}
+
+	\usepackage[cm-default]{fontspec}
+	\usepackage{xunicode}
+	\usepackage{xltxtra}
+
+%	\usepackage{fourier}
+%\usepackage{cmbright}
+%\usepackage{concrete}
+	\usepackage{media9}
+
+   
+\mode<presentation>
+{
+\usetheme{Malmoe} % Warsaw,Hannover,boxes
+\usecolortheme[RGB={50,100,150}]{structure} 
+%\usecolortheme[named=DimGray]{structure} 
+%\usecolortheme{beaver} % orchid,lily,dolphin,beetle,crane
+\usebackgroundtemplate{\includegraphics[width=\paperwidth]{quadr-90.png}}
+\setbeamertemplate{navigation symbols}{} 
+\useoutertheme{infolines} 
+%\setbeamerfont{structure}{series=\bfseries} 
+\setbeamertemplate{items}[circle] 
+\setsansfont{Ubuntu}
+}
+
+%% svg import 
+\newcommand{\includesvg}[1]%
+{\write18{inkscape -z -D --file=#1.svg --export-pdf=#1.pdf --export-latex >& /dev/null}%
+\input{#1.pdf_tex}%
+}
+
+\hypersetup{
+	unicode=true,
+	bookmarks=false
+}
+
+
+\title []%[Термостаты и Баростаты] % (optional, use only with long paper titles)
+{Лекция 10. Моделирование структуры белков}
+
+\subtitle
+{Курс: Молекулярное моделирование в применении к биомолекулам}
+
+\author[Головин А.В.] % (optional, use only with lots of authors)
+{Головин ~А.В. \inst{1} }
+
+\institute[МГУ] % (optional, but mostly needed)
+{
+  \inst{1}%
+  МГУ им М.В. Ломоносова, Факультет Биоинженерии и Биоинформатики 
+   }
+
+% - Use the \inst command only if there are several affiliations.
+% - Keep it simple, no one is interested in your street address.
+
+\date[Весна, 2012] % (optional, should be abbreviation of conference name)
+{Москва, 2012}
+\subject{Моделирование структуры белков}
+% This is only inserted into the PDF information catalog. Can be left
+% out. 
+
+
+ \pgfdeclareimage[height=0.5cm]{university-logo}{msu-logo.png}
+ \logo{\pgfuseimage{university-logo}}
+
+% Delete this, if you do not want the table of contents to pop up at
+% the beginning of each subsection:
+\AtBeginSubsection[]
+{
+  \begin{frame}<beamer>{Содержание}
+    \tableofcontents[currentsection,currentsubsection]
+  \end{frame}
+}
+
+
+% If you wish to uncover everything in a step-wise fashion, uncomment
+% the following command: 
+
+%\beamerdefaultoverlayspecification{<+->}
+
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Содержание}
+  \tableofcontents
+  % You might wish to add the option [pausesections]
+\end{frame}
+
+
+\section{Введение}
+\begin{frame}{Основные проблемы:}{}
+ \begin{itemize}
+  \item
+	  Монте-Карло: 100 а.к. 3\textsuperscript{N} степеней свободы, получаем 10\textsuperscript{48} конформаций.
+\vspace{0.2cm}
+  \item
+	  \textbf{Парадокс Левинталя:} "Промежуток времени, за который полипептид приходит к своему скрученному состоянию, на много порядков меньше, чем если бы полипептид просто перебирал все возможные конфигурации".
+\vspace{0.2cm}
+  \item
+Для решения разумно использовать накопленные знания для моделирования.
+ \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Последовательность-структура}{}
+	\textbf{Причины парадокса Левинталя:}
+ \begin{itemize}
+\item
+Теоретические модели, не соответствуют тому, что природа старается оптимизировать;	  
+\vspace{0.2cm}
+\item
+В ходе эволюции были отобраны только те белки, которые легко сворачиваются;	  
+\vspace{0.2cm}
+\item
+белки могут сворачиваться разными путями, не обязательно следуя глобально оптимальному пути.
+	\vspace{.5cm}
+\item
+Считается, что структура определяется последовательностью, но иногда нужны другие факторы.
+\item
+Структура более консервативна чем последовательность
+ \end{itemize}
+\end{frame}
+
+\begin{frame}{Сравнительное моделирование}{}
+ \begin{itemize}
+  \item
+	  Зачем искать конформации если можно представить, что при подобии последовательностей подобны и структуры.
+\vspace{0.2cm}
+  \item
+	  Надо оценить насколько вероятно, что отличие в последовательности может привести изменению способа укладки цепи.
+\vspace{0.2cm}
+  \item
+	  Надо отфильтровать ошибки полученные при определении структуры.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Известные структуры и последовательности}{}
+ \begin{itemize}
+  \item
+	  Сейчас известно порядка 10\textsuperscript{5} структур. Примерно 10\% это уникальные белки. 
+\vspace{0.2cm}
+  \item
+	  Только 30\% из первого пункта имеют разрешение лучше  3.0 ангстрем.
+\vspace{0.2cm}
+  \item
+	   Примерно 25\% известных  последовательностей можно использовать для сравнительного моделирования. 
+\vspace{0.2cm}
+  \item
+	  Для 50\% последовательностей можно предсказать способ укладки.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Степень идентичности и сравнительное моделирование}{}
+	\begin{columns}
+		\begin{column}{0.3\textwidth}
+			\footnotesize{Sali,A. \& Kuriyan,J. Trends Biochem. Sci. 22, M20–M24 (1999)}
+		\end{column}
+		\begin{column}{0.7\textwidth}
+			\includegraphics[width=0.9\textwidth]{scale1.png} 
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\section{Сравнительное моделирование}
+\begin{frame}{Как это реализовать?}
+	\begin{itemize}
+\item
+Надо найти белок заготовку с известной структурой.
+\item
+Построить первичное выравнивание.
+\item
+Улучшить выравнивание. 
+\item
+Построить ход основной цепи.
+\item
+Моделирование петель
+\item
+Достроить/моделировать положение боковых радикалов
+\item
+Проверка модели
+   \end{itemize}
+\end{frame}
+
+\begin{frame}{Поиск белка заготовки}
+	\begin{itemize}
+		\item 
+Поиск по PDB с помощью:
+\begin{itemize}
+	\item
+Blast
+    \item 
+Psi-Blast
+    \item
+Методов распознавания упаковки
+\end{itemize}
+\item
+Используя биологическую информацию.
+\item
+Функциональное аннотирование в базах данных.
+\item
+Используя информацию об активных  сайтах, или мотивы.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Улучшение выравнивания}
+	\small{
+\begin{verbatim}
+ 1   2   3   4   5   6   7   8   9   10  11  12  13  14
+\end{verbatim}
+\vspace{-0.5cm}\color{green}\begin{verbatim}
+PHE ASP ILE CYS ARG LEU PRO GLY SER ALA GLU ALA VAL CYS \end{verbatim}
+\vspace{-0.5cm}\color{red}\begin{verbatim}
+PHE ASN VAL CYS ARG THR PRO --- --- --- GLU ALA ILE CYS \end{verbatim}
+\vspace{-0.5cm}\color{blue}\begin{verbatim}
+PHE ASN VAL CYS ARG --- --- --- THR PRO GLU ALA ILE CYS \end{verbatim}
+}
+
+\begin{center}
+	\setlength{\fboxsep}{1pt}
+	\fcolorbox{black}{white}{ 
+		\includegraphics[width=0.5\textwidth]{ali.png} } \\
+	\tiny{
+		Из книги ”Professional Gambling” от Gert Vriend 
+	}
+\end{center}
+\end{frame}
+
+\begin{frame}{Качество белка заготовки}
+	\begin{itemize}
+		 \item 
+			 Выбор качественного белка заготовки очень важен.
+		 \item
+			 Лучший вариант не обязательно обладает лучшей степенью идентичности.
+			 \begin{itemize}
+		        \item
+			  Белок 1: ID 93\%, 3.5 ангстрема разрешение. Хуже.
+		        \item
+			  Белок 2: ID 90\%, 1.5 ангстрема разрешение. Лучше!
+		     \end{itemize}
+	\end{itemize}
+    \setlength{\fboxsep}{1pt}
+     \fcolorbox{black}{white}{ 
+		 \begin{columns}
+		\begin{column}{0.5\textwidth}
+			\begin{figure}
+				\def\svgwidth{0.69\textheight}
+				\includesvg{ali_ident}
+			\end{figure}
+		\end{column}
+		\begin{column}{0.2\textwidth}
+			\includegraphics[width=0.25\textheight]{1a.png}\\
+			\includegraphics[width=0.25\textheight]{2a.png}\\
+			\includegraphics[width=0.25\textheight]{3a.png}\\
+		\end{column}
+	\end{columns}
+		}			
+\end{frame}
+
+\begin{frame}{Если структура белка заготовки получена ЯМР}
+	\begin{itemize}
+		\item
+			 Определимся какие области определены лучше. 
+		 \item
+			  Соотнесём с выравниванием.
+		  \item
+			   Если низкая гомология выпадает на “подвижные” области, то структура подходит.
+	\end{itemize}
+	\begin{center}
+	\includegraphics[width=0.9\textheight]{nmr.png}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Качество заготовки, Рамачандран}
+    \setlength{\fboxsep}{1pt}
+     \fcolorbox{black}{white}{ 
+		 \begin{columns}
+		\begin{column}{0.5\textwidth}
+			\begin{center}
+			\includegraphics[width=0.6\textheight]{ram1.png}\\
+			РСА, хорошая структура.
+			\end{center}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\begin{center}
+			\includegraphics[width=0.6\textheight]{ram2.png}\\
+           ЯМР, сомнительные данные.
+			\end{center}
+		  \end{column}
+		 \end{columns}
+	 }
+\end{frame}
+
+\begin{frame}{Построение остова}
+\begin{itemize}
+	\item
+Генерируем координаты остова моделируемого белка для остатков из выравненных областей.
+\item
+Не обязательно использовать координаты, могут подойти дистанционные ограничения и любые другие подходящие ограничения.
+\item
+Большинство исследователей предпочитают Modeller. Modeller использует дистанционные ограничения. 	   
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Моделирование петель}
+	\begin{itemize}
+		\item
+			Эмпирическое моделирование:
+			\begin{itemize}
+				\item
+					Поиск подходящего фрагмента по PDB 
+				\item
+					Использовать базы данных (LIP, etc..)
+			\end{itemize}
+ 		         \item
+					 Молекулярная механика.
+				 \item
+					 Монте-Карло.
+				 \item
+					 Rosseta:
+					 \begin{itemize}
+						 \item
+			 Поиск фрагментов близких по последовательности и предполагаемой вторичной структуре.
+						 \item
+			 Комбинирование результатов поиска с помощью Монте-Карло.
+					 \end{itemize}
+					 \vspace{1.0cm}
+		  Комбинации выше перечисленных.
+	\end{itemize}
+\end{frame}
+							  
+\begin{frame}{Моделирование боковых радикалов}
+	\begin{itemize}
+		\item
+			 Если идентичность последовательностей высока то можно ожидать высокую консервативность третичных контактов. 
+		 \item
+			  Если анализ показывает, что важные контакты консервативны то:
+	\end{itemize}
+	\vspace{.1cm}
+	\textbf{
+		Лучше оставить конформацию боковых радикалов  из заготовки чем моделировать.}
+\end{frame}
+
+\begin{frame}{Моделирование боковых радикалов}
+	\begin{itemize}
+		\item
+			 Конформация боковых радикалов зависит от конформации основной цепи.
+		 \item
+			 Существуют базы данных  ротамеров.
+		 \item
+			 Некоторые исследователи считают, что SCWRL метод самый удачный. 
+	\end{itemize}
+	\hspace{2.0cm}Это эмпирический метод  на основе теории графов. \\
+	\hspace{2.0cm}\color{blue}http://dunbrack.fccc.edu/SCWRL3.php
+	\color{black}
+\end{frame}
+
+\begin{frame}{Точность моделирования боковых радикалов}
+	\begin{itemize}
+		\item
+			 Высокая точность моделирования достигается для боковых радикалов внутри глобулы.
+			 \begin{itemize}
+		 \item
+			 Причина: в экспериментах остатки на поверхности более подвижны.
+		 \item
+			 Вычислительное проще упаковать гидрофобные остатки, чем учесть полярные контакты и водородные связи с водой или с участием воды.
+			 \end{itemize}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Улучшение модели}
+	\begin{itemize}
+		\item
+			 Методы минимизации энергии.
+		 \item
+			 Моделирование молекулярной динамики (оптимизация гидрофобики)
+		 \item
+			 Моделирование Монте-Карло.
+		 \item
+			 Любой известный подход для оптимизации структуры.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Ошибки}
+	\begin{itemize}
+		\item
+			Обычно  ошибки не исправляются на последующих этапах моделирования.
+			\begin{itemize}
+		\item
+			Хорошее выравнивание не исправит плохой выбор белка заготовки.
+		\item
+			Хорошее моделирование петель не исправит плохое выравнивание.
+			\end{itemize}
+		\item
+			При обнаружении ошибки необходимо повторять некоторые этапы.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Проверка}
+	\begin{itemize}
+		\item
+			 Большинство программ для моделирования по гомологии выдают правильные значения для связей и валентных  углов.
+		 \item
+			  Карта Рамачандрана в большинстве случаев для модели выглядит также, как для белка заготовки
+		  \item
+			   Проверка на ориентацию или положение заряженных остатков может быть полезна.
+		   \item
+			    Использование любых экспериментальных данных:
+				\begin{itemize}
+			\item
+				Остатки активного центра.
+			\item
+				Места модификаций.
+			\item
+				Места контактов.
+				\end{itemize}
+	\end{itemize}
+	\vspace{0.5cm}	
+				ProQ сервер оптимизирован на поиск правильной модели а не нативной структуры.
+\end{frame}
+	
+\begin{frame}{Ресурсы для гомологичного моделирования}
+	\begin{itemize}
+		\item
+			 Modeller
+		 \item	 
+			 SwissModel
+		 \item
+			 Eva-CM
+		 \item
+			 Nest
+			 И т.д.
+	\end{itemize}
+\end{frame}
+
+\section{Моделирование \protect\textit{Ab initio}}
+\begin{frame}{Предсказание структуры белка \textit{Ab initio} }
+	\begin{itemize}
+		\item
+			 Теоретически можно использовать молекулярную динамику.
+		 \item
+			 Моделирование отжига, как в МД так и в Монте-Карло. 
+		 \item
+			 На основе фрагментов, Rosseta
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{ \textit{Ab initio}, Rosseta}
+	\begin{itemize}
+		\item
+			Метод использует информацию о предсказании вторичной структуры 
+		\item 
+			Сравниваем фрагменты от 3 до 9 остатков с библиотекой известных структур. Строим эти фрагменты.
+		\item 
+			Соединяем эти фрагменты и используем Монте-Карло для оптимизации третичной структуры. 
+	\end{itemize}
+			\begin{figure}
+				\def\svgwidth{0.9\textheight}
+				\includesvg{rossetta}
+			\end{figure}
+\end{frame}
+
+\begin{frame}{Ab initio, Rosseta}	 
+	\begin{itemize}
+		\item
+			 Для определения хорошей конформации использую специальные потенциалы, которые делают модель похожей на нативную
+		 \item 
+			  Что можно использовать:
+			  \begin{itemize}
+			  \item
+			  Потенциалы для третичных  контактов
+ 		      \item 
+			  Гидрофобные потенциалы
+		      \item
+			  Потенциал для уменьшения радиуса вращения молекулы
+		  \item
+			  Водородные связи и т.д.
+	  \end{itemize}
+			   Можно добавить знание об дисульфидных мостиках, местах связывания катионов металлов и т.д.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Threading — протягивание нити}
+	\begin{itemize}
+		\item
+			 Сравниваем последовательность со всеми известными способами укладки.
+		 \item
+			 Используем потенциалы для определения тенденций в известных  способах укладки.
+			 \begin{itemize}
+				 \item
+			 Каждую аминокислоту из модели помещаем в позиции белков разных укладок
+		 \item
+			 Определяем как хорошо эта аминокислота подходит белку заготовке на основе парных взаимодействий
+		 \item
+			 Но основе суммарного результата определяем белок заготовку.
+			 \end{itemize}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Threading — недостаки}
+	\begin{itemize}
+		\item
+			 Взаимодействия в белке не всегда описываются парными контактами.
+		 \item
+			 Потенциалы часто основываются на профилях последовательностей.
+	\end{itemize}
+	\vspace{1.0cm}
+	Есть гибридные методы Rosseta/Threading: I-Tasser
+\end{frame}
+
+\section{Мета серверы}
+\begin{frame}{Мета серверы}
+	\begin{itemize}
+		\item 
+			 Сравнение разных  методов.
+		 \item
+			 Большинство методов предсказывают правильную укладку в первых 10-20 результатах.
+			 \vspace{1.0cm}
+		 \item
+			 Удаление структур с высоким значением параметров модели, но  с единственной укладкой.
+		 \item
+			 Суперпозиция результатов, взвешивание.
+		 \item
+			 Часто выдают только позиции атомов остова.
+	\end{itemize}
+\end{frame}
+
+\section{Заключение}
+
+\begin{frame}{Заключение}
+	\begin{itemize}
+		\item
+			 Суть современного моделирования белков - эмпирическая
+		 \item
+			 Чем больше известной информации используется при моделировании тем точнее модель.
+		 \item
+			 Каждый метод имеет недостатки.
+		 \item
+			 Критический анализ модели позволяет выявить ошибки и улучшить модель.
+	\end{itemize}
+\end{frame}
+			
+\begin{frame}{Функция не сдачи праков:}
+	\begin{center}
+%		\input{/tmp/jopa.tex}
+    \setlength{\fboxsep}{1pt}
+     \fcolorbox{black}{white}{ 
+		 \includegraphics[width=1.0\textheight]{/tmp/jopa.png}
+	 }
+	\end{center}
+\end{frame}
+
+
+			 
+	
+\end{document}
+
+

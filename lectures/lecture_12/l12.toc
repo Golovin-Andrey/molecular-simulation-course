@@ -1,0 +1,9 @@
+\babel@toc {russian}{}\relax 
+\beamer@sectionintoc {1}{Введение}{2}{0}{1}
+\beamer@sectionintoc {2}{Термодинамическая пертурбация}{5}{0}{2}
+\beamer@sectionintoc {3}{Термодинамическое интегрирование}{10}{0}{3}
+\beamer@sectionintoc {4}{Термодинамические циклы}{12}{0}{4}
+\beamer@sectionintoc {5}{Расчёт изменения энтальпии и энтропии}{14}{0}{5}
+\beamer@sectionintoc {6}{Подводные камни и особенности}{16}{0}{6}
+\beamer@sectionintoc {7}{Потенциал средней силы}{18}{0}{7}
+\beamer@sectionintoc {8}{Другие методы}{22}{0}{8}

@@ -1,0 +1,86 @@
+; we'll use the sd integrator (an accurate and efficient leap-frog stochastic dynamics integrator)
+integrator               = md
+nsteps                   = 7000000 ; equilivate to 100000 step for 7 lambda points
+dt                       = 0.002
+nstenergy                = 1000
+nstcalcenergy            = 50 ; should be a divisor of nstdhdl 
+nstlog                   = 5000
+; cut-offs at 1.0nm
+rlist                    = 1.1
+rvdw                     = 1.1
+; Coulomb interactions
+coulombtype              = pme
+rcoulomb                 = 1.1
+fourierspacing           = 0.13
+; Constraints
+constraints              = h-bonds
+; set temperature to 300K
+tcoupl                   = v-rescale
+tc-grps                  = system
+tau-t                    = 2.0
+ref-t                    = 300
+; set pressure to 1 bar with a thermostat that gives a correct
+; thermodynamic ensemble
+pcoupl                   = C-rescale
+ref-p                    = 1.0
+compressibility          = 4.5e-5
+tau-p                    = 5.0
+
+
+pull                    = yes
+pull_ngroups            = 7
+pull_ncoords            = 2
+pull_group1_name        = a_1
+pull_group2_name        = a_5
+pull_group3_name        = a_11
+pull_group4_name        = a_12
+pull_group5_name        = a_13
+pull_group6_name        = a_15
+pull_group7_name        = a_17
+
+; pull coordinates
+pull-coord1-geometry        = dihedral
+pull-coord1-groups          = 1 2 2 3 3 4  
+pull-coord1-type                = external-potential
+pull-coord1-potential-provider  = awh
+
+
+pull-coord2-geometry        = dihedral
+pull-coord2-groups          = 3 5 5 6 6 7
+pull-coord2-type                = external-potential
+pull-coord2-potential-provider  = awh
+
+
+
+;
+awh                      = yes
+awh-potential            = convolved
+;awh-share-multisim       = yes
+awh-nbias                = 1
+awh-nstout               = 50000
+awh1-ndim                    = 2
+awh1-equilibrate-histogram   = yes
+awh1-target                  = constant
+awh1-share-group             = 1
+awh1-dim1-coord-index        = 1
+awh1-dim1-coord-provider = pull
+awh1-dim1-start          = -180
+awh1-dim1-end            = 180
+awh1-dim1-diffusion      = 0.1
+awh1-dim1-force-constant  = 50
+
+;awh1-ndim                    = 1
+;awh2-equilibrate-histogram   = yes
+;awh2-dim1-coord-provider = pull
+;awh2-target                  = constant
+;awh2-share-group             = 1
+awh1-dim2-coord-provider   = pull
+awh1-dim2-coord-index        = 2
+awh1-dim2-start          = -180
+awh1-dim2-end            = 180
+awh1-dim2-diffusion      = 0.1
+awh1-dim2-force-constant  = 50
+
+
+;
+; awh setting

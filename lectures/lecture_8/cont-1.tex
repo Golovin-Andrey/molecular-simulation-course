@@ -1,0 +1,636 @@
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Содержание:}
+\vspace{1cm}
+  \tableofcontents
+  % You might wish to add the option [pausesections]
+\end{frame}
+
+
+\section{Введение}
+\begin{frame}{Нуклеиновые кислоты.}{}
+
+	{\bf Нуклеиновые кислоты (НК)} – это высокомолекулярные линейные полярные биополимеры, {\bf полинуклеотиды}, которые построены из {\bf нуклеотидных остатков.} \\
+	\vspace{1.0cm}
+	{\bf 2 типа нуклеиновых кислот:}
+	\begin{itemize}
+		\item дезоксирибонуклеиновая кислота – ДНК
+		\item \hspace{1.5cm}рибонуклеиновая кислота – РНК
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{ДНК}
+	Расшифровка аббревиатуры ДНК:
+	\vspace{1.0cm}
+	\begin{itemize}
+		\item	Д\textbf{Н}К – открытие и выделение \textbf{"нуклеина"} из ядер (нуклеус) лейкоцитов Ф. Мишером 1869 г.
+		\item ДН\textbf{К} – линейный сополимер на основе ортофосфорной \textbf{кислоты}.
+		\item \textbf{Д}НК – линейный сополимер ортофосфорной кислоты и \textbf{дезоксирибозы}
+	\end{itemize}
+\end{frame}	
+
+
+\section{Химическое строение НК}
+
+\begin{frame}{Дезоксирибоза и ортофосфорная кислота}
+  \begin{center}
+%    \setatomsep{1.5em}\setcrambond{0.2em}{}{}%
+    2X
+  %  \schemedebug{true}
+    \schemestart[][west]
+    \small\chemfig[atom sep=1.5em,cram width=2pt]{%
+        -[0]O-[0]^{5}-[6]^{4}?[c2]<[7]^{3}(-[,,,,line
+        width=0.2em]^{2}>[1]^{1}(-[2]OH)-[:160,1.3]O?[c2])-[6]O-[6]
+    }\hspace{1cm}
+    \arrow{-U>[
+    \chemfig[atom sep=1.5em,cram width=2pt]{\chemabove{O}{\hspace{1em}-}-P(=[2]O)(-[:-90]\chemabove{O}{\hspace{1em}-})-\chemabove{O}{\hspace{1em}-}}
+    ]}[0] 
+        \chemfig[atom sep=1.5em,cram width=2pt]{-[0]O-[0]-[6]?<[7](-[,,,,line
+        width=0.2em]>[1](-[2]OH)-[:160,1.3]O?)-[6]O
+        -[6]P(=[:-90]O)(-[4]\chemabove{O}{\hspace{1em}-})
+        -[0]O-[0]-[6]?[c2]<[7](-[,,,,line
+        width=0.2em]>[1](-[2]OH)-[:160,1.3]O?[c2])-[6]O-[6]
+    }
+ \schemestop
+ \\
+  %    \includegraphics[width=0.3\textwidth]{1.eps}
+
+    \end{center}
+\end{frame}
+
+\begin{frame}{Основания}
+  %  \setatomsep{1.6em}%
+	\begin{center}
+      \footnotesize \begin{tabular}{c c c c}
+          \chemfig[atom sep=1.5em,cram width=2pt]{*6((-[5,0.5,,,draw=none]\color{blue}2)=N(-[6,0.5,,,draw=none]\color{blue}3)-(-[6,0.5,,,draw=none]\color{blue}4)*6(
+            -\chembelow{N}{H}(-[6,1.0,,,draw=none]\color{blue}9)-(-[7,0.5,,,draw=none]\color{blue}8)=N?(-[1,0.5,,,draw=none]\color{blue}7))
+        =?(-[2,0.5,,,draw=none]\color{blue}5)-(-[2,0.5,,,draw=none]\color{blue}6)=N(-[3,0.5,,,draw=none]\color{blue}1)-[,,1])} &
+
+            \chemfig[atom sep=1.5em,cram width=2pt]{*6((-[:-130]H_2N)=N-*6(-\chembelow{N}{H}-=N?)=?-(=[2]O)-HN-[,,2])}&
+            \chemfig[atom sep=1.5em,cram width=2pt]{*6(=N-*6(-\chembelow{N}{H}-=N?)=?-(-[2]NH_2)=N-[,,1])}&~\\[1.0cm]
+            Пурин&Гуанин&Аденин& \\[.2cm]
+             \hline\\[.2cm]
+             \chemfig[atom sep=1.5em,cram width=2pt]{*6((-[5,0.5,,,draw=none]\color{blue}2)=N(-[6,0.5,,,draw=none]\color{blue}1)-(-[7,0.5,,,draw=none]\color{blue}6)
+             =(-[1,0.5,,,draw=none]\color{blue}5)-(-[2,0.5,,,draw=none]\color{blue}4)=N(-[3,0.6,,,draw=none]\color{blue}3)-)} &
+            \chemfig[atom sep=1.5em,cram width=2pt]{*6((=[5]O)-\chembelow{N}{H}-=-(-[2]NH_2)=N-)} &
+            \chemfig[atom sep=1.5em,cram width=2pt]{*6((=[5]O)-\chembelow{N}{H}-=-(=[2]O)-HN-[,,2])} &
+            \chemfig[atom sep=1.5em,cram width=2pt]{*6((=[5]O)-\chembelow{N}{H}-=(-[1])-(=[2]O)-HN-[,,2])} 
+              \\[1.0cm]
+            Пиримидин&Цитозин&Урацил&Тимин\\[.2cm]
+             \hline
+
+        \end{tabular}
+
+%		\includegraphics[width=0.9\textwidth]{2.eps}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Основания и остов}
+	\begin{center}
+    \begin{tikzpicture}[help lines/.style={thin,draw=black!50}]
+   %   \draw[help lines] (0,0) grid (8,4);    
+      \node (2) at (6,5) {N-гликозидная связь};
+        \node (1) at (2,2) {%
+              %
+    \schemestart[][west]
+%    \setatomsep{1.7em}\setcrambond{0.2em}{}{}%
+     \small\chemfig[atom sep=1.6em,cram width=2pt]{-[0]O-[0]-[6]?<[7](-[,,,,line
+        width=0.2em]>[1](-[2]OH)-[:160,1.3]O?)-[6]O
+        -[6]P(=[:-90]O)(-[4]\chemabove{O}{\hspace{1em}-})
+        -[0]O-[0]-[6]?[c2]<[7](-[,,,,line
+        width=0.2em]>[1](-[2]OH)-[:160,1.3]O?[c2])-[6]O-[6]
+    }
+    \arrow{-U>[ 2B ]}[0] 
+%    \setatomsep{1.7em}\setcrambond{0.2em}{}{}%
+      \small\chemfig[atom sep=1.6em,cram width=2pt]{-[0]O-[0]-[6]?<[7](-[,,,,line
+        width=0.2em]>[1](-[2]B)-[:160,1.3]O?)-[6]O
+        -[6]P(=[:-90]O)(-[4]\chemabove{O}{\hspace{1em}-})
+        -[0]O-[0]-[6]?[c2]<[7](-[,,,,line
+        width=0.2em]>[1](-[2]B)-[:160,1.3]O?[c2])-[6]O-[6]
+    }
+\schemestop};
+\draw [orange,thick](2.south east) -- (2.south);
+\draw [->,orange,thick] (2.south east) -- (6,3.8);
+\end{tikzpicture}
+	\end{center}
+\end{frame}
+
+
+\begin{frame}{Нуклеотид ДНК}
+	\begin{center}
+  \begin{tikzpicture}[help lines/.style={thin,draw=black!50}]
+ % \draw[help lines] (0,0) grid (8,4);    
+  \node (2) at (6,1.5) {N-гликозидная связь};
+  \node (1) at (2,2) {%
+%    \setatomsep{1.7em}\setcrambond{0.2em}{}{}%
+  %  \schemedebug{true}
+    \small
+        \chemfig[atom sep=1.6em,cram width=2pt]{-[6]O
+        -[6]P(=[:-90]O)(-[4]\chemabove{O}{\hspace{-1em}-})
+        -[0]O-[0](-[2,0.5,,,draw=none]\color{red}5')-[6]?[c2](-[5,0.5,,,draw=none]\color{red}4')
+        <[7](-[5,0.5,,,draw=none]\color{red}3')(-[,,,,line width=0.2em]
+        (-[2,0.5,,,draw=none]\color{red}2')>[1](-[6,0.5,,,draw=none]\color{red}1')(
+        -[2,1.5]N*6((-[2,0.5,,,draw=none]\color{blue}1)
+        -(-[7,0.5,,,draw=none]\color{blue}6)
+        =(-[1,0.5,,,draw=none]\color{blue}5)
+        -(-[6,0.5,,,draw=none]\color{blue}4)(-[2]NH_2) 
+        =N(-[:90,0.5,,,draw=none]\color{blue}3)
+        -(-[1,0.5,,,draw=none]\color{blue}2)(=[5]O)
+        -
+        ))
+        -[:160,1.3]O?[c2])-[6]O-[6]
+    }
+};
+\draw [orange,thick](2.south) -- (2.south west);
+\draw [->,orange,thick] (2.south west) -- (3.5,1.5);
+\node (3) at (6,2.9) {Основание};
+\draw [orange,thick,->](3.south) -- (3.south west) -- (4,3);
+\node (4) at (0,4.5) {Ортофосфат};
+\draw [orange,thick,->](4.south) -- (4.south east) -- (1,3);
+\end{tikzpicture}
+%		\includegraphics[width=0.7\textwidth]{4.eps}
+	\end{center}
+\end{frame}
+%	\begin{center}
+%		\includegraphics[width=0.7\textwidth]{4.eps}
+%	\end{center}
+
+\begin{frame}{Нуклеотид РНК}
+	\begin{center}
+  \begin{tikzpicture}[help lines/.style={thin,draw=black!50}]
+ % \draw[help lines] (0,0) grid (8,4);    
+  \node (2) at (6,1.5) {N-гликозидная связь};
+  \node (1) at (2,2) {%
+%    \setatomsep{1.7em}\setcrambond{0.2em}{}{}%
+  %  \schemedebug{true}
+    \small
+        \chemfig[atom sep=1.6em,cram width=2pt]{-[6]O
+        -[6]P(=[:-90]O)(-[4]\chemabove{O}{\hspace{-1em}-})
+        -[0]O-[0](-[2,0.5,,,draw=none]\color{red}5')-[6]?[c2](-[5,0.5,,,draw=none]\color{red}4')
+        <[7](-[5,0.5,,,draw=none]\color{red}3')(-[,,,,line width=0.2em]
+        (-[2,0.5,,,draw=none]\color{red}2')(-[6]OH)>[1](-[6,0.5,,,draw=none]\color{red}1')(
+        -[2,1.5]N*6((-[2,0.5,,,draw=none]\color{blue}1)
+        -(-[7,0.5,,,draw=none]\color{blue}6)
+        =(-[1,0.5,,,draw=none]\color{blue}5)
+        -(-[6,0.5,,,draw=none]\color{blue}4)(=[2]O) 
+        -HN(-[:90,0.5,,,draw=none]\color{blue}3)
+        -[,,2](-[1,0.5,,,draw=none]\color{blue}2)(=[5]O)
+        -
+        ))
+        -[:160,1.3]O?[c2])-[6]O-[6]
+    }
+};
+\node (2) at (6,1.5) {N-гликозидная связь};
+\draw [orange,thick,->](2.south) -- (2.south west) -- (3.5,1.5);
+\node (3) at (6,2.9) {Основание};
+\draw [orange,thick,->](3.south) -- (3.south west) -- (4,3);
+\node (4) at (0,4.5) {Ортофосфат};
+\draw [orange,thick,->](4.south) -- (4.south east) -- (1,3);
+\end{tikzpicture}
+%		\includegraphics[width=0.7\textwidth]{5.eps}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Псевдоуридин}
+	\begin{center}
+  \begin{tikzpicture}[help lines/.style={thin,draw=black!50}]
+ % \draw[help lines] (0,0) grid (8,4);    
+  \node (2) at (6,1.5) {гликозидная связь};
+  \node (1) at (2,2) {%
+  %  \setatomsep{1.7em}\setcrambond{0.2em}{}{}%
+  %  \schemedebug{true}
+    \small
+        \chemfig[atom sep=1.6em,cram width=2pt]{-[6]O
+        -[6]P(=[:-90]O)(-[4]\chemabove{O}{\hspace{-1em}-})
+        -[0]O-[0](-[2,0.5,,,draw=none]\color{red}5')-[6]?[c2](-[5,0.5,,,draw=none]\color{red}4')
+        <[7](-[5,0.5,,,draw=none]\color{red}3')(-[,,,,line width=0.2em]
+        (-[2,0.5,,,draw=none]\color{red}2')(-[6]OH)>[1](-[6,0.5,,,draw=none]\color{red}1')(
+        -[2,1.5]*6((-[2,0.5,,,draw=none]\color{blue}5)
+        =(-[7,0.5,,,draw=none]\color{blue}6)
+        -HN(-[1,0.5,,,draw=none]\color{blue}1)
+        -[,,1](-[6,0.5,,,draw=none]\color{blue}2)(=[2]O) 
+        -HN(-[2,0.5,,,draw=none]\color{blue}3)
+        -[,,2](-[1,0.5,,,draw=none]\color{blue}4)(=[5]O)
+        -
+        ))
+        -[:160,1.3]O?[c2])-[6]O-[6]
+    }
+};
+\draw [orange,thick](2.south) -- (2.south west);
+\draw [->,orange,thick] (2.south west) -- (3.5,1.5);
+\end{tikzpicture}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Цепь ДНК}
+	\begin{center}
+		\includegraphics[width=0.5\textwidth]{7-eps-converted-to.pdf}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Двойная цепь ДНК}
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{8-eps-converted-to.pdf}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Канонические взаимодействия}
+	\begin{center}
+  \begin{tikzpicture}[help lines/.style={thin,draw=black!50}]
+  %\draw[help lines] (0,0) grid (8,4);    
+  \node (1) at (4,2) {
+%    \setatomsep{1.9em}\setcrambond{0.2em}{}{}%
+    \chemfig[atom sep=1.6em,cram width=2pt]{*6(-N(-[6])-(=[7]O)-NH?[n]-[,,1](=[2]O(
+        -[1,1.75,,,dashed]H_2N-[7]
+        *6(=N?[n,1,dashed]-=N-*5(-N(-[7])-=N-)=-[,,1])
+        )
+        )-(-[3])=)
+         } 
+         \chemfig[atom sep=1.6em,cram width=2pt]{*6(-N(-[6])-(=[7]O?[o])-N?[n]=[,,1](-[2,1]NH_2(
+        -[:30,2,,,dashed]O=[7]
+        *6(-H?[n,1,dashed]N-[,,2](-[6]H_2?[o,1,dashed]N)=N-*5(-N(-[7])-=N-)=-[,,1])
+        )
+        )-=)
+         }
+     };
+     \node (A) at  (2.25,1.5)  {\color{red}A};
+     \node (T) at  (0.,0)   {\color{red}T};
+     \node (C) at  (5,0)   {\color{red}C};
+     \node (G) at  (8,1.5) {\color{red}G};
+     \end{tikzpicture}
+	\end{center}
+\end{frame}
+\begin{frame}{Неканонические взаимодействия}
+	\begin{center}
+  \begin{tikzpicture}[help lines/.style={thin,draw=black!50}]
+  %\draw[help lines] (0,0) grid (8,4);    
+  \node (1) at (1,2) {
+%    \setatomsep{1.9em}\setcrambond{0.2em}{}{}%
+    %\schemestart[][west]
+    \chemfig[atom sep=1.6em,cram width=2pt]{*6(-N(-[6])-(=[7]O)-NH?[n]-[,,1](=[2]O
+        -[:30,1.75,,,dashed]HN*6(-(=[6]O?[n,1,dashed])-=-N(-[2])-[,,1](=[3]O)-)
+        %)
+        )-(-[3])=)
+    }
+    %\vspace{-8cm} 
+};
+\node (2) at (6,1) {
+   % \setatomsep{1.9em}\setcrambond{0.2em}{}{}%
+    \chemfig[atom sep=1.6em,cram width=2pt]{
+        NH_2(-[6]*6(-*5(-N=-N(-[6])-)=-N=-N?[n,1,dashed]=-[,,1]))
+        -[:30,2,,,dashed]O=[7]
+        *6(-H?[n,1,dashed]N-[,,2](-[6]H_2?[o,1,dashed]N)=N-*5(-N(-[7])-=N-)=-[,,1])
+         }
+     };
+    % \node (A) at  (2.5,2.5)  {\color{red}A};
+    % \node (T) at  (0.25,1)   {\color{red}T};
+    % \node (C) at  (4.75,1)   {\color{red}C};
+    % \node (G) at  (7.5,2.25) {\color{red}G};
+     \end{tikzpicture}
+
+
+		%\includegraphics[width=0.7\textwidth]{9.eps}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Неканонические взаимодействия}
+	\begin{center}
+  \begin{tikzpicture}[help lines/.style={thin,draw=black!50},
+          every node/.style={scale=0.6}]
+  %\draw[help lines] (0,0) grid (8,4);    
+\node (2) at (6,1) {%
+   % \schemedebug{true}
+    \schemestart[][south west]
+     \gua{1}{-72}
+    \arrow[-24,0.05,draw=none]
+     \gua{2}{-162}
+    \arrow[-112.8,0.1,draw=none]
+   % \hspace{-3cm}
+     \gua{3}{-252}
+    \arrow[-204,0.0,draw=none]
+     \gua{4}{-342}
+%  \chemmove[dashed]{%
+%          \draw[shorten <=2pt,shorten >=2pt](o1) -- (n4);
+%          \draw[shorten <=2pt,shorten >=2pt](o2) -- (n1);
+%          \draw[shorten <=2pt,shorten >=2pt](o3) -- (n2);
+%          \draw[shorten <=2pt,shorten >=2pt](o4) -- (n3);
+%          \draw[shorten <=2pt,shorten >=2pt](n21) -- (n72);
+%          \draw[shorten <=2pt,shorten >=2pt](n22) -- (n73);
+%          \draw[shorten <=2pt,shorten >=2pt](n23) -- (n74);
+%          \draw[shorten <=2pt,shorten >=2pt](n24) -- (n71);
+%  }
+  %  \chemmove[draw=purple,fill opacity=.2 ]{%
+  %    \draw[fill=purple] (o1) rectangle (o3) ;
+  %}
+     \schemestop    
+     };
+     \end{tikzpicture}
+		%\includegraphics[width=0.7\textwidth]{9.eps}
+	\end{center}
+\end{frame}
+
+
+\fullFrameMovie[loop&autostart]{../img/dna-rot.avi}{../img/dna-rot.png}{\copyrightText{3D Структура ДНК}}
+
+
+
+\begin{frame}{Структура ДНК}
+Структура ДНК впервые была предложена Watson и Crick в 1953 на основе результатов РСА низкого разрешения\\
+	\vspace{1cm}
+Основные свойства:
+	\begin{itemize}
+		\item Две антипараллельные цепи
+		\item ДНК это двойная спираль
+		\item Имеет две оси симметрии
+	\end{itemize}
+	\end{frame}
+
+\begin{frame}{Взаимодействия в ДНК}
+	Два типа взаимодействий гетероциклических оснований в ДНК. 
+	\vspace{1cm}
+	\begin{itemize}
+		\item Копланарные взаимодействия (в одной плоскости). В основном реализуются как водородные связи.   
+		\item Стопочные взаимодействия основаны на Ван-дер-Ваальсовых взаимодействиях.
+		\end{itemize}
+	\end{frame}
+
+\begin{frame}{Спираль ДНК}
+	\begin{center}
+		\includegraphics[height=0.95\textheight]{b-dna-1}
+	\end{center}
+\end{frame}
+
+
+\begin{frame}{Атомы принадлежащие большой и малой бороздкам}
+	\begin{center}
+    \begin{tabular}{ c|c|c }
+        ~& Большая бороздка & Малая бороздка \\ 
+        \hline
+  Adenine& C6, N6, C5, N7 & C2, N3, C4, N9 \\
+  Guanine& C6, O6, C5, N7, C8 & C2, N2, N3, C 4, N9\\
+ Cytosine& C6, C5, C4, N4 &  O2, N1, C2 \\
+  Thymine& C6, C5, C4, O4, C5M &  O2, C2, N1, C6\\
+      \end{tabular}    
+      \\
+      \vspace{.7cm}
+  \begin{tikzpicture}[help lines/.style={thin,draw=black!50},every
+      node/.style={scale=0.8}]
+  %\draw[help lines] (0,0) grid (8,4);    
+  \node (1) at (4,2) {
+    %\setatomsep{1.9em}\setcrambond{0.2em}{}{}%
+    \chemfig[atom sep=2em,cram width=2pt]{*6(-N(-[6,,,,blue])-[,,,,blue](=[7,,,,blue]O)-NH?[n]-[,,1](=[2,,,,red]O(
+        -[1,1.75,,,dashed]H_2N-[7,,,,red]
+        *6(=N?[n,1,dashed]-=[,,,,blue]N-[,,,,blue]*5(-[,,,,blue]N(-[7,,,,blue])-=[,,,,red]N-[,,,,red])=-[,,1,,red])
+        )
+        )-[,,,,red](-[3,,,,red])=)
+         } 
+         \chemfig[atom sep=2em,cram width=2pt]{*6(-N(-[6,,,,blue])-[,,,,blue](=[7,,,,blue]O?[o])-N?[n]=[,,1](-[2,1,,,red]NH_2(
+        -[:30,2,,,dashed]O=[7,,,,red]
+        *6(-H?[n,1,dashed]N-[,,2](-[6,,,,blue]H_2?[o,1,dashed]N)=[,,,,blue]N-[,,,,blue]*5(-[,,,,blue]N(-[7])-[,,,,blue]=[,,,,red]N-[,,,,red])=-[,,1,,red])
+        )
+        )-[,,,,red]=[,,,,red])
+         }
+     };
+     %\node (A) at  (1.north)  {\color{red}A};
+     %\node (T) at  (1.west)   {\color{red}T};
+     %\node (C) at  (5,0)   {\color{red}C};
+     %\node (G) at  (8,1.5) {\color{red}G};
+     \end{tikzpicture}
+	\end{center}
+\end{frame}
+		
+\begin{frame}{Регулярные формы спирали ДНК}
+	\begin{center}
+        \includegraphics[height=.7\textheight]{ab-dna}
+	\end{center}
+\end{frame}
+\begin{frame}{Регулярные формы спирали ДНК}
+	\begin{center}
+        B-DNA\hspace{5cm}A-DNA\\
+        \includegraphics[height=.7\textheight]{ab-dna-1}
+	\end{center}
+\end{frame}
+		
+
+\begin{frame}{Торсионные углы НК}
+	\begin{center}
+   % \setatomsep{2.5em}\setcrambond{2pt}{}{}%
+    \chemfig[atom sep=2.5em,cram width=2pt]{(-[@{alp}0]O-[@{bet}0]-[@{gam}6])?<[@{del}7,](-[@{eps}6,]O-[@{zet}6,])-[,,,,line width=2pt]%
+    >[1](-[@{chi}2]N?[b]-[@{a1}:18]([:30]*6(-N=-N=(-[,0.5]NH_2)-=))-[:90]-[:162]N=^[:-126]?[b])-[:160,1.3]O?}
+ \chemmove{%
+     \draw[-stealth,thin,red]
+     (chi).. controls +(0:5mm) and +(120:5mm).. node[right] {$\boldsymbol{\chi}$}(chi);
+%     \draw[-stealth,thin,dash pattern= off 2pt off 2pt,red]
+%     (chi).. controls +(0:5mm) and +(120:5mm).. node[right] {$\chi$} (chi);
+%     \draw[-stealth,thin,dash pattern= on 2pt off 2pt,red]
+     \draw[-stealth,thin,red]
+     (alp).. controls +(-90:5mm) and +(120:5mm).. node[below]{$\boldsymbol\alpha$}(alp);
+%     \draw[-stealth,thin,dash pattern= on 2pt off 2pt,red]
+     \draw[-stealth,thin,red]
+     (bet).. controls +(-90:5mm) and +(120:5mm).. node[below]{$\boldsymbol\beta$}(bet);
+ %    \draw[-stealth,thin,dash pattern= on 2pt off 2pt,red]
+     \draw[-stealth,thin,red]
+     (gam).. controls +(0:5mm) and +(120:5mm).. node[right] {$\boldsymbol\gamma$}(gam);
+ %    \draw[-stealth,thin,dash pattern= on 2pt off 2pt,red]
+     \draw[-stealth,thin,red]
+     (del).. controls +(-90:5mm) and +(60:5mm).. node[right]{$\boldsymbol\delta$}(del);
+ %    \draw[-stealth,thin,dash pattern= on 2pt off 2pt,red]
+     \draw[-stealth,thin,red]
+     (eps).. controls +(0:5mm) and +(120:5mm).. node[above,right]{$\boldsymbol\epsilon$}(eps);
+ %    \draw[-stealth,thin,dash pattern= on 2pt off 2pt,red]
+     \draw[-stealth,thin,red]
+     (zet).. controls +(0:5mm) and +(120:5mm).. node[right]{$\boldsymbol\zeta$}(zet);
+%\draw[-stealth,thin,dash pattern= on 2pt off 2pt,red] (chi).. controls +(0:9mm) and +(120:9mm) .. node[sloped,above] {$\chi$} (chi);
+}\\
+\small\begin{tabular}{c c c c c c c c}
+      Форма & $\alpha$ & $\beta$ & $\gamma$ & $\delta$ & $\epsilon$ & $\zeta$ & $\chi$ \\
+    \hline \hline
+      A-ДНК & 62 & 173 & 52 & 88/3 & 178 & -50 & -160 \\
+      B-ДНК & 63 & 171 & 54 & 123/131 & 155 & -90 & -117 \\
+    \hline
+\end{tabular}
+\end{center}
+%		\includegraphics[width=0.9\textheight]{s5.eps}
+\end{frame}
+
+\begin{frame}{Конформация дезоксирибозы}
+	\begin{center}
+        \begin{tikzpicture}
+        \node{
+		\includegraphics[width=0.45\textwidth]{nucl-b-form.png}
+		\includegraphics[width=0.45\textwidth]{nucl-a-form.png}
+    };
+    \draw [->] (-3,2.5) -- (-3,0.5); 
+    \draw [->] (2.4,-2.5) -- (2.4,-1.5); 
+    \node (1) at (-3,3){C2'-endo};
+    \node (2) at (2.4,-3){C2'-exo};
+    \node (3) at (-3,3.5){\bf{B-DNA}};
+    \node (4) at (2.4,3.5){\bf{A-DNA}};
+\end{tikzpicture}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Условия существования различных форм}
+	 Разные формы ДНК переходят друг в друга при изменении условий внешней среды:\\
+		\vspace{.5cm}
+	\begin{itemize}
+		\item В-форма стабильна при нормальных физиологических условиях
+		\item Дегидратация, понижение относительной влажности до 0.75 инициирует переход B=>A
+		\end{itemize}
+		\vspace{.5cm}
+			Пример: смеси вода-этанол(метанол) при росте доли спирта > 0.75 , переход B=>A\end{frame}
+
+
+\fullFrameMovie[loop&autostart]{../avi/dnaA2B_1.avi}{../img/dnaA2B_1.png}{\copyrightText{Переход ДНК из А в В форму в солевом растворе}}
+
+\fullFrameMovie[loop&autostart]{../avi/dnaA2B_2.avi}{../img/dnaA2B_2.png}{\copyrightText{Переход ДНК из А в В форму в солевом растворе}}
+
+\fullFrameMovie[loop&autostart]{../avi/rib_3.avi}{../img/rib_3.png}{\copyrightText{Переход ДНК из А в В форму в солевом растворе}}
+
+\begin{frame}{Структура РНК}
+	Основные свойства.\\
+	\vspace{.5cm}
+	\begin{itemize}
+		\item Одно-цепочечная  молекула
+		\item В клетке найдено множество видов РНК и каждый из них имеет специфичную функцию. 
+		\end{itemize}
+	\vspace{.5cm}
+Основные типы: рРНК, мРНК, тРНК.
+	\end{frame}
+
+\begin{frame}{РНК и ДНК}
+	\begin{center}
+		\includegraphics[height=0.8\textheight]{rna-pse-knot.png}
+		\includegraphics[height=0.8\textheight]{b-dna-1.png}
+		\end{center}
+    \end{frame}
+	
+\begin{frame}{Почему важна структура РНК?}
+	Структура РНК определяет её функцию:
+	\begin{itemize}
+		\item Регуляторная
+		\item Структурная
+		\item Каталитическая (рибозимы)
+		\end{itemize}
+		\vspace{1cm}
+Некоторые вирусы имеют РНК геном (HIV,грипп).
+\end{frame}
+
+\section{Вторичная  структура РНК}
+\begin{frame}{Вторичная  структура РНК}
+	\begin{center}
+	\includegraphics[width=0.25\textwidth]{big-rna.png}
+	\includegraphics[width=0.6\textwidth]{ss-big-rna-eps-converted-to.pdf}
+	%\includegraphics[width=0.95\textwidth]{s7.eps}
+    \end{center}
+\end{frame}
+
+\begin{frame}{Вторичная  структура РНК}
+	\begin{center}
+        \footnotesize
+     \begin{tikzpicture}
+         \node {
+           \includegraphics[width=0.7\textwidth]{example-ss-eps-converted-to.pdf}
+       };
+       \node (1) at (-6,0){Стебель (Stem)};
+       \node (2) at (-6,0.5){Внутреняя петля};
+       \node (3) at (-6,1){Петля (loop)};
+       \node (4) at (-6,-.7){Мультипетля (Junction)};
+       \draw[->] (1.east) -- ([xshift=1cm]1.east);
+       \draw[->] (2.east) -- ([xshift=0.5cm]2.east);
+       \draw[->] (3.east) -- ([xshift=0.5cm]3.east);
+       \draw[->] (4.east) -- ([xshift=1cm]4.east);
+       \node (5) at (-0.4,2.5){Выпетливание (bulge)};
+       \node (6) at (3,1){Псевдоузел };
+       \node (7) at (3,0.5){(Pseudoknot)};
+       \draw[->] (5.south) -- ([yshift=-1.5cm]5.south);
+%       \draw[->] (7.south) -- ([yshift=-1.5cm]5.south);
+     \end{tikzpicture}
+%\includegraphics[width=0.9\textwidth]{s8.png}
+	
+    \end{center}
+\end{frame}
+
+\begin{frame}{Возможность предсказания вторичной структуры}
+	\begin{center}
+        \footnotesize
+        \begin{tikzpicture}
+            \node at (2,5) {\textbf{GGCGACUGGUGAGUACGCC} };    
+            \node at (2,2) {\includegraphics[width=0.3\textwidth]{mfold-dotplot}};
+      %\directlua{tex.print(printtable("GGCGACUGGUGAGUACGCC"))} 
+      \node at (6,3){
+          \includegraphics[width=0.2\textwidth]{small-ss-eps-converted-to.pdf}};
+      \draw[->] (2,4.5) --(2,4);
+      \draw[->] (4,2.5) --(5.5,2.5);
+  \end{tikzpicture}
+    \end{center}
+\end{frame}
+
+
+\begin{frame}[fragile]{Вторичная  структура РНК}
+	\begin{center}
+           \includegraphics[width=0.6\textwidth]{example-ss-eps-converted-to.pdf}\\
+           \includegraphics[width=0.6\textwidth]{example-linear-eps-converted-to.pdf}\\
+           \tiny 
+           \begin{verbatim}
+           UUGGGUUGAUUGGUUUUCCAUAUCUGAUCGGUUUUCCUUGAUCUCCCUUUUUUUUGGGGUUUCCCCCCCUUUUGGGU
+           --(((--(((-((----))--)))-((((((----))--))))-)))--------((((---[[[))))----]]]-
+       \end{verbatim}
+           *VARNA: Visualization Applet for RNA secondary structure
+    \end{center}
+\end{frame}
+\begin{frame}{Расчёт энергии структуры по алгоритму Зукера}
+	\begin{center}
+        \small
+      \begin{tikzpicture}     
+       \node {	\includegraphics[width=0.3\textwidth]{zucker-eps-converted-to.pdf}};
+       \node (1) at (-6,2) {Стэкинг+Пара \bf{–2*2.9} Ккал/моль};
+       \node (2) at (-6,.8){Выпетливание \bf{+3.3} Ккал/моль};
+       \node (3) at (-6,3){Петля \bf{+5.9} Ккал/моль};
+       \node (4a) at (-7,0){Стекинг+Пара};
+       \node[anchor=west] (4) at (4a.east){\bf{–1.8} Ккал/моль};
+       \node (5) at (4.south){\bf{–0.9} Ккал/моль};
+       \node (6) at (5.south){\bf{–1.8} Ккал/моль};
+       \node (7) at (6.south){\bf{–2.1} Ккал/моль};
+       \node[text width=5cm] (10) at (-6,-2.5){Неструктурированный 5` конец
+           \bf{0} Ккал/моль};
+       \draw[->] (1.east) -- ([xshift=1.5cm]1.east);
+       \draw[->] (2.east) -- ([xshift=1.5cm]2.east);
+       \draw[->] (3.east) -- ([xshift=2.5cm]3.east);
+       \draw[->] (4.east) -- ([xshift=1cm]4.east);
+       \draw[->] (10.east) -- ([xshift=1cm]10.east);
+   \end{tikzpicture}
+   
+   $ \Delta G $ = 3.2 Ккал/моль
+    \end{center}
+\end{frame}
+
+\begin{frame}{РНК, которые трудно предсказать алгоритмом Зукера}
+     \begin{itemize}
+        \item РНК связанная с белками.  
+        \item Длинные РНК.
+		\item Псевдоузлы.
+		\end{itemize}
+	\end{frame}
+
+
+\begin{frame}{Моделирование структуры}
+	\begin{center}
+		\includegraphics[height=0.7\textheight]{rnam1.png}
+		\includegraphics[height=0.7\textheight]{rnam2.png}
+		\end{center}
+    \end{frame}
+
+
+
+
+
+
+
+%%===========================
+	
+
+

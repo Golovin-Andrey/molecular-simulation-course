@@ -1,0 +1,12 @@
+\begin{frame}{Использование СV для влияния на МД, steered MD}
+    Позволяет добавлять временно зависимый гармонический потенциал на одну или
+    несколько переменных. 
+    \[ 
+        V(\vec{s},t) = \frac{1}{2} \kappa(t) ( \vec{s} - \vec{s}_0(t) )^2
+\]
+или 
+
+    \begin{eqnarray*} H_\lambda(X,t)&=&H(X)+U_\lambda(X,t)\\ &=&H(X)+\frac{k(t)}{2}(s(X)-\lambda(t))^2\\ &=&H(X)+\frac{k(t)}{2}(s(X)-s_0-vt)^2. \end{eqnarray*}
+
+    Jarzynski $\Delta F=-\beta^{-1}\ln \langle \exp^{-\beta W} \rangle $
+\end{frame} 

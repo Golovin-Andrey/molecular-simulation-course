@@ -1,0 +1,10 @@
+\beamer@endinputifotherversion {3.16pt}
+\select@language {russian}
+\beamer@sectionintoc {1}{Введение}{3}{0}{1}
+\beamer@sectionintoc {2}{Термодинамическая пертурбация}{6}{0}{2}
+\beamer@sectionintoc {3}{Термодинамическое интегрирование}{11}{0}{3}
+\beamer@sectionintoc {4}{Термодинамические циклы}{13}{0}{4}
+\beamer@sectionintoc {5}{Расчёт изменения энтальпии и энтропии}{15}{0}{5}
+\beamer@sectionintoc {6}{Подводные камни и особенности}{17}{0}{6}
+\beamer@sectionintoc {7}{Потенциал средней силы}{19}{0}{7}
+\beamer@sectionintoc {8}{Другие методы}{23}{0}{8}

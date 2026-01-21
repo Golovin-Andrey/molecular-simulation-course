@@ -1,0 +1,5 @@
+\babel@toc {russian}{}\relax 
+\beamer@sectionintoc {1}{QM/MM}{5}{0}{1}
+\beamer@sectionintoc {2}{AdResS}{14}{0}{2}
+\beamer@sectionintoc {3}{REMD}{16}{0}{3}
+\beamer@sectionintoc {4}{Метадинамика}{21}{0}{4}

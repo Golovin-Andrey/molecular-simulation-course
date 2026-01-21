@@ -1,0 +1,2984 @@
+This is XeTeX, Version 3.141592653-2.6-0.999993 (TeX Live 2022/dev/Debian) (preloaded format=xelatex 2023.1.19)  5 MAY 2023 11:28
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex
+(/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-01-21> (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamer.cls
+Document Class: beamer 2022/01/21 v3.65 A class for typesetting presentations
+(/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasemodes.sty (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count181
+)
+\beamer@tempbox=\box50
+\beamer@tempcount=\count182
+\c@beamerpauses=\count183
+ (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasedecode.sty
+\beamer@slideinframe=\count184
+\beamer@minimum=\count185
+\beamer@decode@box=\box51
+)
+\beamer@commentbox=\box52
+\beamer@modecount=\count186
+) (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2020/03/06 v1.0d TeX engine tests
+))
+\headdp=\dimen138
+\footheight=\dimen139
+\sidebarheight=\dimen140
+\beamer@tempdim=\dimen141
+\beamer@finalheight=\dimen142
+\beamer@animht=\dimen143
+\beamer@animdp=\dimen144
+\beamer@animwd=\dimen145
+\beamer@leftmargin=\dimen146
+\beamer@rightmargin=\dimen147
+\beamer@leftsidebar=\dimen148
+\beamer@rightsidebar=\dimen149
+\beamer@boxsize=\dimen150
+\beamer@vboxoffset=\dimen151
+\beamer@descdefault=\dimen152
+\beamer@descriptionwidth=\dimen153
+\beamer@lastskip=\skip47
+\beamer@areabox=\box53
+\beamer@animcurrent=\box54
+\beamer@animshowbox=\box55
+\beamer@sectionbox=\box56
+\beamer@logobox=\box57
+\beamer@linebox=\box58
+\beamer@sectioncount=\count187
+\beamer@subsubsectionmax=\count188
+\beamer@subsectionmax=\count189
+\beamer@sectionmax=\count190
+\beamer@totalheads=\count191
+\beamer@headcounter=\count192
+\beamer@partstartpage=\count193
+\beamer@sectionstartpage=\count194
+\beamer@subsectionstartpage=\count195
+\beamer@animationtempa=\count196
+\beamer@animationtempb=\count197
+\beamer@xpos=\count198
+\beamer@ypos=\count199
+\beamer@ypos@offset=\count266
+\beamer@showpartnumber=\count267
+\beamer@currentsubsection=\count268
+\beamer@coveringdepth=\count269
+\beamer@sectionadjust=\count270
+\beamer@toclastsection=\count271
+\beamer@tocsectionnumber=\count272
+ (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseoptions.sty (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks16
+))
+\beamer@paperwidth=\skip48
+\beamer@paperheight=\skip49
+ (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count273
+\Gm@cntv=\count274
+\c@Gm@tempcnt=\count275
+\Gm@bindingoffset=\dimen154
+\Gm@wd@mp=\dimen155
+\Gm@odd@mp=\dimen156
+\Gm@even@mp=\dimen157
+\Gm@layoutwidth=\dimen158
+\Gm@layoutheight=\dimen159
+\Gm@layouthoffset=\dimen160
+\Gm@layoutvoffset=\dimen161
+\Gm@dimlist=\toks17
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 107.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/xetex.def
+File: xetex.def 2021/03/18 v5.0k Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen162
+\Gin@req@width=\dimen163
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks18
+\pgfutil@tempdima=\dimen164
+\pgfutil@tempdimb=\dimen165
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common-lists.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box59
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks19
+\pgfkeys@temptoks=\toks20
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeysfiltered.code.tex
+\pgfkeys@tmptoks=\toks21
+))
+\pgf@x=\dimen166
+\pgf@y=\dimen167
+\pgf@xa=\dimen168
+\pgf@ya=\dimen169
+\pgf@xb=\dimen170
+\pgf@yb=\dimen171
+\pgf@xc=\dimen172
+\pgf@yc=\dimen173
+\pgf@xd=\dimen174
+\pgf@yd=\dimen175
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count276
+\c@pgf@countb=\count277
+\c@pgf@countc=\count278
+\c@pgf@countd=\count279
+\t@pgf@toka=\toks22
+\t@pgf@tokb=\toks23
+\t@pgf@tokc=\toks24
+\pgf@sys@id@count=\count280
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
+)
+Driver file for pgf: pgfsys-xetex.def
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.def
+File: pgfsys-xetex.def 2021/05/15 v3.1.9a (3.1.9a)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvipdfmx.def
+File: pgfsys-dvipdfmx.def 2021/05/15 v3.1.9a (3.1.9a)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
+)
+\pgfsys@objnum=\count281
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfsyssoftpath@smallbuffer@items=\count282
+\pgfsyssoftpath@bigbuffer@items=\count283
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2021/10/31 v2.13 LaTeX color extensions (UK)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 227.
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1352.
+Package xcolor Info: Model `RGB' extended on input line 1368.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1370.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1372.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1373.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1374.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1375.
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen176
+\pgfmath@count=\count284
+\pgfmath@box=\box60
+\pgfmath@toks=\toks25
+\pgfmath@stack@operand=\toks26
+\pgfmath@stack@operation=\toks27
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count285
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@picminx=\dimen177
+\pgf@picmaxx=\dimen178
+\pgf@picminy=\dimen179
+\pgf@picmaxy=\dimen180
+\pgf@pathminx=\dimen181
+\pgf@pathmaxx=\dimen182
+\pgf@pathminy=\dimen183
+\pgf@pathmaxy=\dimen184
+\pgf@xx=\dimen185
+\pgf@xy=\dimen186
+\pgf@yx=\dimen187
+\pgf@yy=\dimen188
+\pgf@zx=\dimen189
+\pgf@zy=\dimen190
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@path@lastx=\dimen191
+\pgf@path@lasty=\dimen192
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@shorten@end@additional=\dimen193
+\pgf@shorten@start@additional=\dimen194
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfpic=\box61
+\pgf@hbox=\box62
+\pgf@layerbox@main=\box63
+\pgf@picture@serial@count=\count286
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgflinewidth=\dimen195
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@pt@x=\dimen196
+\pgf@pt@y=\dimen197
+\pgf@pt@temp=\dimen198
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfarrowsep=\dimen199
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@max=\dimen256
+\pgf@sys@shading@range@num=\count287
+\pgf@shadingcount=\count288
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfexternal@startupbox=\box64
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)))
+
+Class beamer Warning: ``professionalfont'' option is obsolete. Use font theme ``professionalfonts'' instead on input line 357.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/xxcolor.sty
+Package: xxcolor 2003/10/24 ver 0.1
+\XC@nummixins=\count289
+\XC@countmixins=\count290
+) (/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2021-06-07 v7.00m Hypertext links for LaTeX
+ (/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+) (/usr/share/texlive/texmf-dist/tex/generic/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
+)
+\@linkdim=\dimen257
+\Hy@linkcounter=\count291
+\Hy@pagecounter=\count292
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2021-06-07 v7.00m Hyperref: PDFDocEncoding definition (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref-langpatches.def
+File: hyperref-langpatches.def 2021-06-07 v7.00m Hyperref: patches for babel languages
+) (/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count293
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2021-06-07 v7.00m Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Option `bookmarks' set `true' on input line 4073.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 4073.
+Package hyperref Info: Option `implicit' set `false' on input line 4073.
+Package hyperref Info: Hyper figures OFF on input line 4192.
+Package hyperref Info: Link nesting OFF on input line 4197.
+Package hyperref Info: Hyper index ON on input line 4200.
+Package hyperref Info: Plain pages OFF on input line 4207.
+Package hyperref Info: Backreferencing OFF on input line 4212.
+Package hyperref Info: Implicit mode OFF; no redefinition of LaTeX internals.
+Package hyperref Info: Bookmarks ON on input line 4445.
+\c@Hy@tempcnt=\count294
+ (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4804.
+\XeTeXLinkMargin=\dimen258
+ (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count295
+\Field@Width=\dimen259
+\Fld@charsize=\dimen260
+Package hyperref Info: Hyper figures OFF on input line 6076.
+Package hyperref Info: Link nesting OFF on input line 6081.
+Package hyperref Info: Hyper index ON on input line 6084.
+Package hyperref Info: backreferencing OFF on input line 6091.
+Package hyperref Info: Link coloring OFF on input line 6096.
+Package hyperref Info: Link coloring with OCG OFF on input line 6101.
+Package hyperref Info: PDF/A mode OFF on input line 6106.
+LaTeX Info: Redefining \ref on input line 6146.
+LaTeX Info: Redefining \pageref on input line 6150.
+\Hy@abspage=\count296
+
+
+Package hyperref Message: Stopped early.
+
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hxetex.def
+File: hxetex.def 2021-06-07 v7.00m Hyperref driver for XeTeX
+ (/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\pdfm@box=\box65
+\c@Hy@AnnotLevel=\count297
+\HyField@AnnotCount=\count298
+\Fld@listcount=\count299
+\c@bookmark@seq@number=\count300
+ (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+ (/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend package
+with kernel methods
+) (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 286.
+)) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaserequires.sty (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasecompatibility.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasefont.sty (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks28
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (/usr/share/texlive/texmf-dist/tex/latex/sansmathaccent/sansmathaccent.sty
+Package: sansmathaccent 2020/01/31
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+Package: scrlfile 2021/11/13 v3.35 KOMA-Script package (file load hooks)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+Package: scrlfile-hook 2021/11/13 v3.35 KOMA-Script package (using LaTeX hooks)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty
+Package: scrlogo 2021/11/13 v3.35 KOMA-Script package (logo)
+))))) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasetranslator.sty (/usr/share/texlive/texmf-dist/tex/latex/translator/translator.sty
+Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
+)) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasemisc.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasetwoscreens.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseoverlay.sty
+\beamer@argscount=\count301
+\beamer@lastskipcover=\skip50
+\beamer@trivlistdepth=\count302
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasetitle.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasesection.sty
+\c@lecture=\count303
+\c@part=\count304
+\c@section=\count305
+\c@subsection=\count306
+\c@subsubsection=\count307
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseframe.sty
+\beamer@framebox=\box66
+\beamer@frametitlebox=\box67
+\beamer@zoombox=\box68
+\beamer@zoomcount=\count308
+\beamer@zoomframecount=\count309
+\beamer@frametextheight=\dimen261
+\c@subsectionslide=\count310
+\beamer@frametopskip=\skip51
+\beamer@framebottomskip=\skip52
+\beamer@frametopskipautobreak=\skip53
+\beamer@framebottomskipautobreak=\skip54
+\beamer@envbody=\toks29
+\framewidth=\dimen262
+\c@framenumber=\count311
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseverbatim.sty
+\beamer@verbatimfileout=\write4
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseframesize.sty
+\beamer@splitbox=\box69
+\beamer@autobreakcount=\count312
+\beamer@autobreaklastheight=\dimen263
+\beamer@frametitletoks=\toks30
+\beamer@framesubtitletoks=\toks31
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseframecomponents.sty
+\beamer@footins=\box70
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasecolor.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasenotes.sty
+\beamer@frameboxcopy=\box71
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasetoc.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasetemplates.sty
+\beamer@sbttoks=\toks32
+ (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseauxtemplates.sty (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaseboxes.sty
+\bmb@box=\box72
+\bmb@colorbox=\box73
+\bmb@boxwidth=\dimen264
+\bmb@boxheight=\dimen265
+\bmb@prevheight=\dimen266
+\bmb@temp=\dimen267
+\bmb@dima=\dimen268
+\bmb@dimb=\dimen269
+\bmb@prevheight=\dimen270
+)
+\beamer@blockheadheight=\dimen271
+)) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbaselocalstructure.sty (/usr/share/texlive/texmf-dist/tex/latex/tools/enumerate.sty
+Package: enumerate 2015/07/23 v3.00 enumerate extensions (DPC)
+\@enLab=\toks33
+)
+\beamer@bibiconwidth=\skip55
+\c@figure=\count313
+\c@table=\count314
+\abovecaptionskip=\skip56
+\belowcaptionskip=\skip57
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasenavigation.sty
+\beamer@section@min@dim=\dimen272
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasetheorems.sty (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2021/10/15 v2.17l AMS math features
+\@mathmargin=\skip58
+
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+ (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks34
+\ex@=\dimen273
+)) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen274
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2021/08/26 v2.02 operator names
+)
+\inf@bad=\count315
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count316
+\leftroot@=\count317
+LaTeX Info: Redefining \overline on input line 399.
+\classnum@=\count318
+\DOTSCASE@=\count319
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box74
+\strutbox@=\box75
+\big@size=\dimen275
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count320
+\c@MaxMatrixCols=\count321
+\dotsspace@=\muskip17
+\c@parentequation=\count322
+\dspbrk@lvl=\count323
+\tag@help=\toks35
+\row@=\count324
+\column@=\count325
+\maxfields@=\count326
+\andhelp@=\toks36
+\eqnshift@=\dimen276
+\alignsep@=\dimen277
+\tagshift@=\dimen278
+\tagwidth@=\dimen279
+\totwidth@=\dimen280
+\lineht@=\dimen281
+\@envbody=\toks37
+\multlinegap=\skip59
+\multlinetaggap=\skip60
+\mathdisplay@stack=\toks38
+LaTeX Info: Redefining \[ on input line 2938.
+LaTeX Info: Redefining \] on input line 2939.
+) (/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks39
+\thm@bodyfont=\toks40
+\thm@headfont=\toks41
+\thm@notefont=\toks42
+\thm@headpunct=\toks43
+\thm@preskip=\skip61
+\thm@postskip=\skip62
+\thm@headsep=\skip63
+\dth@everypar=\toks44
+)
+\c@theorem=\count327
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerbasethemes.sty)) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerthemedefault.sty (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerfontthemedefault.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamercolorthemedefault.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerinnerthemedefault.sty
+\beamer@dima=\dimen282
+\beamer@dimb=\dimen283
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerouterthemedefault.sty))) (/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+ (/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+File: t2aenc.def 2005/09/27 v1.0i Cyrillic encoding definition file
+)
+LaTeX Font Info:    Trying to load font information for T2A+lmss on input line 112.
+LaTeX Font Info:    No file T2Almss.fd. on input line 112.
+LaTeX Font Info:    Trying to load font information for T2A+cmr on input line 112.
+ (/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd
+File: t2acmr.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
+)
+
+LaTeX Font Warning: Font shape `T2A/lmss/m/n' undefined
+(Font)              using `T2A/cmr/m/n' instead on input line 112.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks45
+\inpenc@posthook=\toks46
+
+
+Package inputenc Warning: inputenc package ignored with utf8 based engines.
+
+) (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2022/01/26 3.70 The Babel package
+\babel@savecnt=\count328
+\U@D=\dimen284
+\l@unhyphenated=\language44
+ (/usr/share/texlive/texmf-dist/tex/generic/babel/xebabel.def (/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def))
+\bbl@readstream=\read3
+LaTeX Info: Redefining \textlatin on input line 3967.
+\bbl@dirlevel=\count329
+ (/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'british' set to \l@english
+(babel)             (\language0). Reported on input line 82.
+Package babel Info: Hyphen rules for 'UKenglish' set to \l@english
+(babel)             (\language0). Reported on input line 83.
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@english
+(babel)             (\language0). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@english
+(babel)             (\language0). Reported on input line 108.
+) (/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf
+File: russianb.ldf 2021/01/10 1.3m Russian support for the Babel system
+Language: russian 2020/09/09 1.3k Russian support for the Babel system
+Package babel Info: Making " an active character on input line 124.
+Package babel Info: Default for \cyrdash is provided on input line 163.
+)) (/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.sty (/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty (/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2022-01-21 L3 programming layer (loader) 
+ (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
+File: l3backend-xetex.def 2022-01-12 L3 backend support: XeTeX
+ (|extractbb --version)
+\c__kernel_sys_dvipdfmx_version_int=\count330
+\l__color_backend_stack_int=\count331
+\g__color_backend_stack_int=\count332
+\g__graphics_track_int=\count333
+\l__pdf_internal_box=\box76
+\g__pdf_backend_object_int=\count334
+\g__pdf_backend_annotation_int=\count335
+\g__pdf_backend_link_int=\count336
+))
+Package: xparse 2022-01-12 L3 Experimental document command parser
+)
+Package: fontspec 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTeX
+ (/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTeX
+\l__fontspec_script_int=\count337
+\l__fontspec_language_int=\count338
+\l__fontspec_strnum_int=\count339
+\l__fontspec_tmp_int=\count340
+\l__fontspec_tmpa_int=\count341
+\l__fontspec_tmpb_int=\count342
+\l__fontspec_tmpc_int=\count343
+\l__fontspec_em_int=\count344
+\l__fontspec_emdef_int=\count345
+\l__fontspec_strong_int=\count346
+\l__fontspec_strongdef_int=\count347
+\l__fontspec_tmpa_dim=\dimen285
+\l__fontspec_tmpb_dim=\dimen286
+\l__fontspec_tmpc_dim=\dimen287
+
+
+Package fontspec Warning: The "cm-default" package option is obsolete.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+) (/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.cfg))) (/usr/share/texlive/texmf-dist/tex/xelatex/xunicode/xunicode.sty
+File: xunicode.sty 2011/09/09 v0.981 provides access to latin accents and many other characters in Unicode lower plane
+
+*** you should *not* be loading the inputenc package
+*** XeTeX expects the source to be in UTF8 encoding
+*** some features of other encodings may conflict, resulting in poor output.
+(/usr/share/texmf/tex/latex/tipa/t3enc.def
+File: t3enc.def 2001/12/31 T3 encoding
+LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <10.95> not available
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 316.
+)
+\tipaTiiicode=\count348
+\tipasavetokens=\toks47
+\tipachecktokens=\toks48
+) (/usr/share/texlive/texmf-dist/tex/xelatex/xltxtra/xltxtra.sty
+Package: xltxtra 2018/12/31 v0.7 Improvements for the "XeLaTeX" format
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+) (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+) (/usr/share/texlive/texmf-dist/tex/latex/realscripts/realscripts.sty
+Package: realscripts 2016/02/13 v0.3d Access OpenType subscripts and superscripts
+\subsupersep=\dimen288
+) (/usr/share/texlive/texmf-dist/tex/latex/metalogo/metalogo.sty
+Package: metalogo 2010/05/29 v0.12 Extended TeX logo macros
+\xl@everylogo=\toks49
+\xl@@everylogo=\toks50
+LaTeX Info: Redefining \TeX on input line 193.
+LaTeX Info: Redefining \LaTeX on input line 202.
+LaTeX Info: Redefining \LaTeXe on input line 219.
+)
+\l__xetex_show_hyphens_wrapping_box=\box77
+\l__xetex_show_hyphens_temp_box=\box78
+\l__xetex_show_hyphens_final_box=\box79
+\g__xetex_show_hyphens_word_box=\box80
+) (/usr/share/texlive/texmf-dist/tex/latex/media9/media9.sty (/usr/share/texlive/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
+Package: l3keys2e 2022-01-12 LaTeX2e option processing using LaTeX3 keys
+)
+Package: media9 2021/10/18 v1.23 acrobat-9/X compatible media
+\g_mix_pkgresizeflag_int=\count349
+ (/usr/share/texlive/texmf-dist/tex/latex/media9/pdfbase.sty
+Package: pdfbase 2021/09/12 v0.53 driver independent access to low-level PDF features
+\g_pbs_page_int=\count350
+\g_pbs_obj_int=\count351
+\g_pbs_oc_int=\count352
+) (/usr/share/texlive/texmf-dist/tex/latex/ocgx2/ocgbase.sty
+Package: ocgbase 2021/06/11 v0.20 support package for ocgx2.sty
+\g_ocgbase_nd_int=\count353
+)
+\l_mix_poster_box=\box81
+\g_mix_wd_dim=\dimen289
+\g_mix_ht_dim=\dimen290
+\g_mix_dp_dim=\dimen291
+\g_mix_rmcnt_int=\count354
+\l_mix_viewcnt_int=\count355
+\g@mix@page@int=\count356
+\g_mix_resizeflag_int=\count357
+\l_mix_lineno_int=\count358
+\l_mix_pbtn_box=\box82
+\g_mix_mbtncnt_int=\count359
+\mix@btn@dim=\dimen292
+) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerthemeMalmoe.sty (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerouterthemesplit.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamercolorthemewhale.sty)) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamercolorthemestructure.sty) (/usr/share/texlive/texmf-dist/tex/latex/beamer/beamerouterthemeinfolines.sty)
+
+Package fontspec Info: Font family 'Ubuntu(0)' created for font 'Ubuntu' with
+(fontspec)             options [Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"Ubuntu/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"Ubuntu/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"Ubuntu/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"Ubuntu/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+
+Package hyperref Info: Option `unicode' set `true' on input line 46.
+
+
+Package hyperref Warning: Option `bookmarks' has already been used,
+(hyperref)                setting the option has no effect on input line 46.
+
+(./l12.aux)
+\openout1 = `l12.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 93.
+LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 93.
+ (/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
+File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
+)
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 93.
+LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for T3/cmr/m/n on input line 93.
+LaTeX Font Info:    Trying to load font information for T3+cmr on input line 93.
+ (/usr/share/texmf/tex/latex/tipa/t3cmr.fd
+File: t3cmr.fd 2001/12/31 TIPA font definitions
+)
+LaTeX Font Info:    ... okay on input line 93.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: includehead includefoot 
+* h-part:(L,W,R)=(10.95pt, 433.34409pt, 10.95pt)
+* v-part:(T,H,B)=(0.0pt, 256.0748pt, 0.0pt)
+* \paperwidth=455.24408pt
+* \paperheight=256.0748pt
+* \textwidth=433.34409pt
+* \textheight=227.62207pt
+* \oddsidemargin=-61.31999pt
+* \evensidemargin=-61.31999pt
+* \topmargin=-72.26999pt
+* \headheight=14.22636pt
+* \headsep=0.0pt
+* \topskip=11.0pt
+* \footskip=14.22636pt
+* \marginparwidth=4.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package hyperref Info: Link coloring OFF on input line 93.
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
+ (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count360
+)
+LaTeX Info: Redefining \ref on input line 93.
+LaTeX Info: Redefining \pageref on input line 93.
+LaTeX Info: Redefining \nameref on input line 93.
+\@outlinefile=\write5
+\openout5 = `l12.out'.
+
+
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(/usr/share/texlive/texmf-dist/tex/latex/translator/translator-basic-dictionary-English.dict
+Dictionary: translator-basic-dictionary, Language: English 
+) (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-bibliography-dictionary-English.dict
+Dictionary: translator-bibliography-dictionary, Language: English 
+) (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-environment-dictionary-English.dict
+Dictionary: translator-environment-dictionary, Language: English 
+) (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-months-dictionary-English.dict
+Dictionary: translator-months-dictionary, Language: English 
+) (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-numbers-dictionary-English.dict
+Dictionary: translator-numbers-dictionary, Language: English 
+) (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-theorem-dictionary-English.dict
+Dictionary: translator-theorem-dictionary, Language: English 
+)
+LaTeX Info: Redefining \th on input line 93.
+
+Package fontspec Info: Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 93.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 93.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 93.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 93.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 93.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 93.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 93.
+LaTeX Font Info:    Redeclaring math accent \check on input line 93.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 93.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 93.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 93.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 93.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 93.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 93.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 93.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 93.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 93.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 93.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 93.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 93.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/Ubuntu(0)/m/n on input line 93.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 93.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 93.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 93.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/Ubuntu(0)/b/n on input line 93.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 93.
+
+*** you should *not* be loading the inputenc package
+*** XeTeX expects the source to be in UTF8 encoding
+*** some features of other encodings may conflict, resulting in poor output.
+No file l12.nav.
+
+Package fontspec Info: Font family 'Ubuntu(1)' created for font 'Ubuntu' with
+(fontspec)             options [Ligatures=TeX,VerticalPosition=Superior].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"Ubuntu/OT:script=latn;language=dflt;+sups;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"Ubuntu/B/OT:script=latn;language=dflt;+sups;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"Ubuntu/I/OT:script=latn;language=dflt;+sups;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"Ubuntu/BI/OT:script=latn;language=dflt;+sups;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+[1
+
+]
+No file l12.toc.
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[2
+
+]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 115.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 115.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [3
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [4
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [5
+
+]
+\openout4 = `l12.vrb'.
+
+ (./l12.vrb)
+Overfull \vbox (4.25072pt too high) detected at line 158
+ []
+
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[6
+
+]
+\openout4 = `l12.vrb'.
+
+ (./l12.vrb
+
+./l12.vrb:17: LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.17 \begin{verbatim}
+                     
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+./l12.vrb:17: LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.17 \begin{verbatim}
+                     
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+./l12.vrb:17: LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.17 \begin{verbatim}
+                     
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+./l12.vrb:17: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.17 \begin{verbatim}
+                     
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+./l12.vrb:17: Missing } inserted.
+<inserted text> 
+                }
+l.17 \begin{verbatim}
+                     
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+./l12.vrb:17: Missing } inserted.
+<inserted text> 
+                }
+l.17 \begin{verbatim}
+                     
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+./l12.vrb:17: Missing \cr inserted.
+<inserted text> 
+                \cr 
+l.17 \begin{verbatim}
+                     
+I'm guessing that you meant to end an alignment here.
+
+./l12.vrb:17: Missing { inserted.
+<inserted text> 
+                {
+l.17 \begin{verbatim}
+                     
+I've put in what seems to be necessary to fix
+the current column of the current alignment.
+Try to go on, since this might almost work.
+
+Missing character: There is no р (U+0440) in font [lmmono10-regular]:!
+Missing character: There is no е (U+0435) in font [lmmono10-regular]:!
+Missing character: There is no а (U+0430) in font [lmmono10-regular]:!
+Missing character: There is no к (U+043A) in font [lmmono10-regular]:!
+Missing character: There is no ц (U+0446) in font [lmmono10-regular]:!
+Missing character: There is no и (U+0438) in font [lmmono10-regular]:!
+Missing character: There is no я (U+044F) in font [lmmono10-regular]:!
+Missing character: There is no з (U+0437) in font [lmmono10-regular]:!
+Missing character: There is no а (U+0430) in font [lmmono10-regular]:!
+Missing character: There is no м (U+043C) in font [lmmono10-regular]:!
+Missing character: There is no е (U+0435) in font [lmmono10-regular]:!
+Missing character: There is no щ (U+0449) in font [lmmono10-regular]:!
+Missing character: There is no е (U+0435) in font [lmmono10-regular]:!
+Missing character: There is no н (U+043D) in font [lmmono10-regular]:!
+Missing character: There is no и (U+0438) in font [lmmono10-regular]:!
+Missing character: There is no я (U+044F) in font [lmmono10-regular]:!
+Missing character: There is no о (U+043E) in font [lmmono10-regular]:!
+Missing character: There is no б (U+0431) in font [lmmono10-regular]:!
+Missing character: There is no р (U+0440) in font [lmmono10-regular]:!
+Missing character: There is no а (U+0430) in font [lmmono10-regular]:!
+Missing character: There is no з (U+0437) in font [lmmono10-regular]:!
+Missing character: There is no о (U+043E) in font [lmmono10-regular]:!
+Missing character: There is no в (U+0432) in font [lmmono10-regular]:!
+Missing character: There is no а (U+0430) in font [lmmono10-regular]:!
+Missing character: There is no н (U+043D) in font [lmmono10-regular]:!
+Missing character: There is no и (U+0438) in font [lmmono10-regular]:!
+Missing character: There is no е (U+0435) in font [lmmono10-regular]:!
+Missing character: There is no с (U+0441) in font [lmmono10-regular]:!
+Missing character: There is no л (U+043B) in font [lmmono10-regular]:!
+Missing character: There is no о (U+043E) in font [lmmono10-regular]:!
+Missing character: There is no ж (U+0436) in font [lmmono10-regular]:!
+Missing character: There is no н (U+043D) in font [lmmono10-regular]:!
+Missing character: There is no о (U+043E) in font [lmmono10-regular]:!
+Missing character: There is no г (U+0433) in font [lmmono10-regular]:!
+Missing character: There is no о (U+043E) in font [lmmono10-regular]:!
+Missing character: There is no э (U+044D) in font [lmmono10-regular]:!
+Missing character: There is no ф (U+0444) in font [lmmono10-regular]:!
+Missing character: There is no и (U+0438) in font [lmmono10-regular]:!
+Missing character: There is no р (U+0440) in font [lmmono10-regular]:!
+Missing character: There is no а (U+0430) in font [lmmono10-regular]:!
+
+./l12.vrb:20: LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.20 \end{verbatim}
+                   
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+./l12.vrb:20: LaTeX Error: \begin{tabular} on input line 4 ended by \end{verbatim}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.20 \end{verbatim}
+                   
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+./l12.vrb:20: Missing } inserted.
+<inserted text> 
+                }
+l.20 \end{verbatim}
+                   
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+./l12.vrb:20: Missing $ inserted.
+<inserted text> 
+                $
+l.20 \end{verbatim}
+                   
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+./l12.vrb:20: Missing } inserted.
+<inserted text> 
+                }
+l.20 \end{verbatim}
+                   
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+)
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [7
+
+]
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Use of \@array doesn't match its definition.
+\hline ...lewidth \futurelet \reserved@a \@xhline 
+                                                  
+l.202 \end{frame}
+                 
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Use of \@array doesn't match its definition.
+<argument> \edef \reserved@a {
+                              \reserved@a x}\advance \@tempcnta \m@ne 
+l.202 \end{frame}
+                 
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Use of \@array doesn't match its definition.
+<argument> \edef \reserved@a {\reserved@a x
+                                           }\advance \@tempcnta \m@ne 
+l.202 \end{frame}
+                 
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+Runaway argument?
+\noalign {\hrule height\arrayrulewidth \futurelet }\@tempcnta 0\relax \ETC.
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Paragraph ended before \reserved@b was complete.
+<to be read again> 
+                   \par 
+l.202 \end{frame}
+                 
+I suspect you've forgotten a `}', causing me to apply this
+control sequence to too much text. How can we recover?
+My plan is to forget the whole thing and hope for the best.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced alignment tab character &.
+\beamer@doifinframe ...ular} \hline Input SMILES &
+                                                   Unique SMILES \\ \hline O...
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \noalign.
+\hline ->\noalign 
+                  {\ifnum 0=`}\fi \hrule \@height \arrayrulewidth \futurelet...
+l.202 \end{frame}
+                 
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced alignment tab character &.
+\beamer@doifinframe ...ique SMILES \\ \hline OCC &
+                                                   CCO \\ C-C-O & CCO\\ C(O)...
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced alignment tab character &.
+\beamer@doifinframe ...\hline OCC & CCO \\ C-C-O &
+                                                   CCO\\ C(O)C & CCO\\ OC(=O...
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced alignment tab character &.
+\beamer@doifinframe ...CO \\ C-C-O & CCO\\ C(O)C &
+                                                   CCO\\ OC(=O)C(Br)(Cl)N & ...
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced alignment tab character &.
+\beamer@doifinframe ... & CCO\\ OC(=O)C(Br)(Cl)N &
+                                                   NC(Cl)(Br)C(=O)O\\ ClC(Br...
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced alignment tab character &.
+\beamer@doifinframe ...C(=O)O\\ ClC(Br)(N)C(=O)O &
+                                                   NC(Cl)(Br)C(=O)O\\ O=C(O)...
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced alignment tab character &.
+\beamer@doifinframe ...C(=O)O\\ O=C(O)C(N)(Br)Cl &
+                                                   NC(Cl)(Br)C(=O)O\\ \hline...
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \noalign.
+\hline ->\noalign 
+                  {\ifnum 0=`}\fi \hrule \@height \arrayrulewidth \futurelet...
+l.202 \end{frame}
+                 
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Misplaced \crcr.
+\endtabular ->\crcr 
+                    \egroup \egroup $\egroup 
+l.202 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:202: Extra }, or forgotten $.
+\endtabular ->\crcr \egroup \egroup 
+                                    $\egroup 
+l.202 \end{frame}
+                 
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[8
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [9
+
+]
+
+LaTeX Warning: File `pic1.png' not found on input line 238.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:238: Unable to load picture or PDF file 'pic1.png'.
+<to be read again> 
+                   }
+l.238 \end{frame}
+                 
+The requested image couldn't be read because
+it was not a recognized image format.
+
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:238: Package graphics Error: Division by 0.
+
+See the graphics package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.238 \end{frame}
+                 
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+File: pic1.png Graphic file (type bmp)
+<pic1.png>
+
+LaTeX Warning: File `pic2.png' not found on input line 238.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:238: Unable to load picture or PDF file 'pic2.png'.
+<to be read again> 
+                   }
+l.238 \end{frame}
+                 
+The requested image couldn't be read because
+it was not a recognized image format.
+
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:238: Package graphics Error: Division by 0.
+
+See the graphics package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.238 \end{frame}
+                 
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+File: pic2.png Graphic file (type bmp)
+<pic2.png>
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[10
+
+]
+
+LaTeX Warning: File `pic3.png' not found on input line 249.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:249: Unable to load picture or PDF file 'pic3.png'.
+<to be read again> 
+                   }
+l.249 \end{frame}
+                 
+The requested image couldn't be read because
+it was not a recognized image format.
+
+File: pic3.png Graphic file (type bmp)
+<pic3.png>
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[11
+
+]
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal parameter number in definition of \iterate.
+<to be read again> 
+                   6
+l.267 \end{frame}
+                 
+You meant to type ## instead of #, right?
+Or maybe a } was forgotten somewhere earlier, and things
+are all screwed up? I'm going to assume that you meant ##.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal parameter number in definition of \iterate.
+<to be read again> 
+                   6
+l.267 \end{frame}
+                 
+You meant to type ## instead of #, right?
+Or maybe a } was forgotten somewhere earlier, and things
+are all screwed up? I'm going to assume that you meant ##.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal parameter number in definition of \beamer@doifinframe.
+<to be read again> 
+                   6
+l.267 \end{frame}
+                 
+You meant to type ## instead of #, right?
+Or maybe a } was forgotten somewhere earlier, and things
+are all screwed up? I'm going to assume that you meant ##.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Use of \@array doesn't match its definition.
+\hline ...lewidth \futurelet \reserved@a \@xhline 
+                                                  
+l.267 \end{frame}
+                 
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Use of \@array doesn't match its definition.
+<argument> \edef \reserved@a {
+                              \reserved@a x}\advance \@tempcnta \m@ne 
+l.267 \end{frame}
+                 
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Use of \@array doesn't match its definition.
+<argument> \edef \reserved@a {\reserved@a x
+                                           }\advance \@tempcnta \m@ne 
+l.267 \end{frame}
+                 
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+Runaway argument?
+\noalign {\hrule height\arrayrulewidth \futurelet }\@tempcnta 0\relax \ETC.
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Paragraph ended before \reserved@b was complete.
+<to be read again> 
+                   \par 
+l.267 \end{frame}
+                 
+I suspect you've forgotten a `}', causing me to apply this
+control sequence to too much text. How can we recover?
+My plan is to forget the whole thing and hope for the best.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...\begin {tabular} \hline C &
+                                                   алифатический углерод \\ ...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...лифатический углерод \\ c &
+                                                   ароматический углерод \\ ...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...роматический углерод \\ a &
+                                                   любой ароматический атом ...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   ##
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   ##
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing = inserted for \ifdim.
+<to be read again> 
+                   ##
+l.267 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   ##
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   ##
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: You can't use `macro parameter character #' in horizontal mode.
+<recently read> ##
+                  
+l.267 \end{frame}
+                 
+Sorry, but I'm not programmed to handle this case;
+I'll just pretend that you didn't ask for it.
+If you're in the wrong mode, you might be able to
+return to the right one by typing `I}' or `I$' or `I\par'.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   ##
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   ##
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: You can't use `macro parameter character #' in horizontal mode.
+<recently read> ##
+                  
+l.267 \end{frame}
+                 
+Sorry, but I'm not programmed to handle this case;
+I'll just pretend that you didn't ask for it.
+If you're in the wrong mode, you might be able to
+return to the right one by typing `I}' or `I$' or `I\par'.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+<recently read> \cr 
+                    
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...оматический атом \\ [##6] &
+                                                   любой атом углерода\\ [++...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   >
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   >
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+\@yargarraycr #1->\cr 
+                      \noalign {\@vspace@calcify {#1}}
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \noalign.
+\@yargarraycr #1->\cr \noalign 
+                               {\@vspace@calcify {#1}}
+l.267 \end{frame}
+                 
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   \relax 
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \relax 
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...юбой атом углерода\\ [++] &
+                                                   атом с зарядом +2\\ [R] &...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   R
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   R
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing = inserted for \ifdim.
+<to be read again> 
+                   R
+l.267 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   R
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   R
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   R
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   R
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+<recently read> \cr 
+                    
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...& атом с зарядом +2\\ [R] &
+                                                   атом в кольце\\ [D3] & ат...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   D
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   D
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing = inserted for \ifdim.
+<to be read again> 
+                   D
+l.267 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   D
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   D
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   D
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   D
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+<recently read> \cr 
+                    
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...R] & атом в кольце\\ [D3] &
+                                                   атом с тремя связями ( не...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   X
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   X
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing = inserted for \ifdim.
+<to be read again> 
+                   X
+l.267 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   X
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   X
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   X
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   X
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+<recently read> \cr 
+                    
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ...( не с водородами)\\ [X3] &
+                                                   атом с тремя связями, вкл...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   v
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   v
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing = inserted for \ifdim.
+<to be read again> 
+                   v
+l.267 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   v
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   v
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Missing number, treated as zero.
+<to be read again> 
+                   v
+l.267 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   v
+l.267 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+<recently read> \cr 
+                    
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced alignment tab character &.
+\beamer@doifinframe ..., включая водороды\\ [v3] &
+                                                   атом с валентностью 3.\\ ...
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \cr.
+\reserved@c ->\ifnum 0=`{\fi }\cr 
+                                  
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Misplaced \crcr.
+\endtabular ->\crcr 
+                    \egroup \egroup $\egroup 
+l.267 \end{frame}
+                 
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:267: Extra }, or forgotten $.
+\endtabular ->\crcr \egroup \egroup 
+                                    $\egroup 
+l.267 \end{frame}
+                 
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[12
+
+]
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: LaTeX Error: Illegal character in array arg.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.285 \end{frame}
+                 
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: LaTeX Error: Illegal character in array arg.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.285 \end{frame}
+                 
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   n
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   n
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing = inserted for \ifdim.
+<to be read again> 
+                   n
+l.285 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   n
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   n
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   n
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   n
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing = inserted for \ifdim.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   X
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   X
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing = inserted for \ifdim.
+<to be read again> 
+                   X
+l.285 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   X
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   X
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   X
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   X
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing = inserted for \ifdim.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+I was expecting to see `<', `=', or `>'. Didn't.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \unskip 
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Missing number, treated as zero.
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   c
+l.285 \end{frame}
+                 
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:285: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.285 \end{frame}
+                 
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
+
+
+Overfull \vbox (495.3001pt too high) detected at line 285
+ []
+
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[13
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [14
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [15
+
+]
+
+LaTeX Warning: File `pic6.jpg' not found on input line 318.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:318: Unable to load picture or PDF file 'pic6.jpg'.
+<to be read again> 
+                   }
+l.318 ^^I^^I\end{frame}
+                       
+The requested image couldn't be read because
+it was not a recognized image format.
+
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:318: Package graphics Error: Division by 0.
+
+See the graphics package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.318 ^^I^^I\end{frame}
+                       
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+File: pic6.jpg Graphic file (type bmp)
+<pic6.jpg>
+
+LaTeX Warning: File `pic7.jpg' not found on input line 318.
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:318: Unable to load picture or PDF file 'pic7.jpg'.
+<to be read again> 
+                   }
+l.318 ^^I^^I\end{frame}
+                       
+The requested image couldn't be read because
+it was not a recognized image format.
+
+
+/home/domain/anur/Dropbox/docs/latex/mm-course-lectures/lecture_13/l12.tex:318: Package graphics Error: Division by 0.
+
+See the graphics package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.318 ^^I^^I\end{frame}
+                       
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+File: pic7.jpg Graphic file (type bmp)
+<pic7.jpg>
+
+Overfull \hbox (50.28833pt too wide) in paragraph at lines 318--318
+[][][]  
+ []
+
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[16
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [17
+
+]
+File: pic9.png Graphic file (type bmp)
+<pic9.png>
+
+Overfull \vbox (40.65607pt too high) detected at line 339
+ []
+
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+[18
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [19
+
+]
+File: pic10.jpg Graphic file (type bmp)
+<pic10.jpg>
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [20
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [21
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [22
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [23
+
+]
+File: ../quadr-95.png Graphic file (type bmp)
+<../quadr-95.png>
+File: ../msu-logo.png Graphic file (type bmp)
+<../msu-logo.png>
+ [24
+
+]
+\tf@nav=\write6
+\openout6 = `l12.nav'.
+
+\tf@toc=\write7
+\openout7 = `l12.toc'.
+
+\tf@snm=\write8
+\openout8 = `l12.snm'.
+
+ (./l12.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+
+Package rerunfilecheck Warning: File `l12.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `l12.out':
+(rerunfilecheck)             Before: <no file>
+(rerunfilecheck)             After:  A30425E4E7450830FCCBEACD7DC4C693;496.
+ ) 
+Here is how much of TeX's memory you used:
+ 29787 strings out of 476859
+ 614478 string characters out of 5830866
+ 926748 words of memory out of 5000000
+ 49829 multiletter control sequences out of 15000+600000
+ 477022 words of font info for 87 fonts, out of 8000000 for 9000
+ 1018 hyphenation exceptions out of 8191
+ 128i,15n,122p,491b,544s stack positions out of 5000i,500n,10000p,200000b,80000s
+
+Output written on l12.xdv (24 pages, 167116 bytes).

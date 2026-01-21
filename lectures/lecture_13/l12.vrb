@@ -1,0 +1,20 @@
+\frametitle{Линейное представление молекул, SMILES}
+Молекула представляется в виде диаграммы и каждый атом проходится только один раз
+%^^I \begin{verbatim}
+^^I \begin{tabular}{|c|c|}
+%^^I^^I \hline
+%^^I^^I CC ethane & {[OH3+]} hydronium ion \\
+%^^I   O=C=O carbon dioxide & [[2H]]O[[2H]] deuterium oxide \\
+%^^I^^IC\#Nhydrogen cyanide & [[235U]] uranium-235 \\
+%CCN(CC)CC triethylamine& F/C=C/F E-difluoroethene \\
+%^^ICC(=O)Oacetic acid & F/C=C\slash F Z-difluoroethene \\
+%  C1CCCCC1 cyclohexane & N[[C@@H]](C)C(=O)O L-alanine \\
+%^^I^^I c1ccccc1 benzene & N[[C@H]](C)C(=O)O D-alanine \\
+%^^I^^I \hline
+%^^I \end{tabular}
+% \end{verbatim}
+Реакции в виде SMILES
+\begin{verbatim}
+[I-].[Na+].C=CCBr>>[Na+].[Br-].C=CCI    реакция замещения
+(C(=O)O).(OCC)>>(C(=O)OCC).(O)          образование сложного эфира
+\end{verbatim}

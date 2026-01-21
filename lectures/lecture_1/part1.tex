@@ -1,0 +1,224 @@
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Содержание}
+  \tableofcontents
+  % You might wish to add the option [pausesections]
+\end{frame}
+
+\section{Общие рассуждения}
+\begin{frame}{Как устроено вещество?}
+    \begin{itemize}
+     \item Первые шаги к пониманию того, что вещество состоит из маленьких элементов сделал Лукреций, давно. 
+    \vspace{0.2cm}
+     \item Первые эксперименты по установлению структуры  были проведены только в начале 20 века
+    \vspace{0.2cm}
+     \item Появились специальные молекулярные наборы из шариков и палочек
+    \vspace{0.2cm}
+     \item Правильное использование химической информации позволило строить первые модели,
+         очень похожие на результаты РСА.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Как это работает?}
+    \centering
+    \includegraphics[height=0.9\textheight]{bicycle}
+\end{frame}
+
+\begin{frame}{Для чего нужны модели?}
+  \begin{itemize}
+   \item
+Упрощение сложного объекта до анализа только той части которая предполагаемо является объектом интереса.\\
+    \vspace{0.5cm}
+   \item
+Модель является иллюстрацией для дедуктивного анализа очень сложных или многочисленных явлений.\\
+    \vspace{0.5cm}
+   \item
+Часто модели отражают  реальность не полностью, но моделируемой точности бывает достаточно для понимания рассматриваемой системы.
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}{Финальный этап: Дизайн}
+    Моделирование структуры, определение свойств это шаги к самому важному этапу : \\
+    \vspace{0.5cm}
+    \textbf{
+    дизайну или проектированию нового с заданными свойствами.}
+\end{frame}
+
+\begin{frame}{Маcштабы в моделировании}
+    %      \includegraphics[width=0.9\textwidth]{scope}
+    \centering
+    \begin{tikzpicture}[every node/.style={scale=0.9}]
+    \begin{axis}
+        [
+        ,width=0.8\textwidth
+        ,height=0.8\textheight
+        ,xlabel={Размер}
+        ,ylabel={Время}
+        %,xtick=data,
+        ,xtick={0,1,...,4}
+        ,xticklabels={'',A,нм,мкм,мм,м}
+        ,yticklabels={'',фс,пс,нс,мкс,мс,с,часы, годы}
+        ]
+        %\addplot+[sharp plot] coordinates   {(0,18.26) (1,21.47) (2,24.58) (3,24.95)};
+    \end{axis}
+    \draw[draw=black,fill=red!10!white] (0,0) rectangle ++(2.5,1) node[pos=.5] {Электроны};
+    \draw[draw=black,fill=yellow!10!white] (1.5,0.8) rectangle ++(2.5,1) node[pos=.5] {Атомы};
+    \draw[draw=black,fill=green!10!white] (3,1.6) rectangle ++(3,2) node[pos=.5] {Группы атомов};
+    \draw[draw=black,fill=blue!10!white] (5.5,3.4) rectangle ++(4,3) node[pos=.5] {Cплошные среды};
+%\draw (0,0) rectangle (2,1) node[pos=.5] {КМ};
+%\draw (1.5,1) rectangle (2,1) node[pos=.5] {MМ};
+\end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Компьютер}
+    \begin{itemize}
+     \item Формально для решения задач моделирования компьютер не является обязательным элементом
+    \vspace{0.2cm}
+     \item Быстрый компьютер значительно увеличивает точность и широту исследования, и следовательно достоверность моделирования.
+    \vspace{0.2cm}
+     \item Количество вычислений отражает степень исследования конформационного
+         пространства
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Компьютер и программы}
+    Those programs \textbf{always provide a result}, the evaluation of which is at liberty of the user. The programs 
+    \textbf{tend stubbornly} to calculate \textbf{every absurd application} and present a result-not only a number, but also a graph and
+    represent a further instrument of seduction for the uncritical use of algorithms. 
+\end{frame}
+
+\begin{frame}[plain]
+\includegraphicsfs{sim-pubmed}
+\end{frame}
+
+\section{Лекции}
+
+\begin{frame}{Содержание курса, лекции}
+    \begin{itemize}
+        \item    Поиск новых био-активных молекул и химоинформатика
+        \item    Введение в квантовую механику.
+        \item    Молекулярная механика
+        \item    Оптимизация геометрии
+        \item    Переходные состояния
+        \item    Молекулярная динамика
+        \item    Мультимаштабное моделирование   
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Содержание курса, лекции}
+    \begin{itemize}
+        \item    Модификации молекулярной динамики: Метадинамика и прочее 
+        \item   Моделирование структуры белков по аналогии
+        \item   Введение в методы Монте-Карло
+        \item   Докинг 
+        \item   Дизайн белков
+    \end{itemize}
+\end{frame}
+
+\section{Практикум}
+\begin{frame}{Практические навыки}
+    \textbf{Pymol}
+    \vspace{0.5cm}
+    \begin{itemize}
+    \item Анимация 
+    \item Редактирование
+    \item Моделирование
+    \item Генерация структур
+    \item Скриптование PyMol + Python
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Практические навыки}
+    \textbf{Software: Gamess, ORCA, MOPAC, DFTb-plus}
+    \vspace{0.5cm}
+          \begin{itemize}
+  \item Описание  электронной структуры \textit{ab initio}
+  \item Рассчитывать электронные свойства системы
+  \item  Быстрый расчёт электронной структуры молекул полуэмпирическими методами для моделирования реакций
+    \end{itemize}
+    \centering
+          \includegraphics[width=0.8\textwidth]{abinitio.png}
+\end{frame}
+
+
+\begin{frame}{Практические навыки}
+    \textbf{Software: Gromacs, ACEMD, OpenMM}
+    \vspace{0.5cm}
+    \begin{itemize}
+     \item Проводить моделирование молекулярной динамики
+     \item Параметризовать новые соединения
+     \item Моделировать само сборку бислоя
+     \item Моделировать конформационные  переходы в ДНК
+    \end{itemize}
+
+\end{frame}
+\fullFrameMovie[loop&autostart]{../../avi/as-m3.mpg}{../img/as-m3.png}{\copyrightText{MD}}
+
+\begin{frame}{Дополнительные навыки}
+    \textbf{Software: Gromacs + DFTb}
+    \vspace{0.5cm}
+    \begin{itemize}
+     \item Моделировать взаимодействия ионов с биополимерами методами MM/QM
+    \vspace{0.2cm}
+     \item Моделировать химические реакции в белках
+    \end{itemize}
+	\centering
+   \includegraphics[width=0.7\textwidth]{qmmm-exmpl}
+\end{frame}
+    
+
+\begin{frame}{Практические навыки}
+    \textbf{Software: Modeller + Rosseta}
+    \vspace{0.5cm}
+    \begin{itemize}
+     \item Строить структуру белка или РНК по гомологии
+    \vspace{0.2cm}
+     \item Строить структуру комплексов  белков с различными молекулами
+    \vspace{0.2cm}
+     \item Вносить мутации в белок и моделировать сборку белка
+
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Практические навыки}
+    \textbf{Software: Autodock vina + ZDOCk}
+    \vspace{0.5cm}
+    \begin{itemize}
+     \item Находить полости в структуре биополимера 
+     \item Проводить докинг низкомолекулярных  лигандов в найденные полости
+     \item Проводить компьютерный скрининг баз данных низкомолекулярных веществ на связывание с белком
+     \item Делать белок-белок докинг
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Практические навыки}
+    \textbf{Software: OpenBabel, RDkit }
+    \vspace{0.3cm}
+    \begin{itemize}
+     \item Использовать химоинформатические базы данных 
+     \item Использовать SMILEs, SMARTs
+     \item Строить структуру лиганда на основе структуры белка (??)
+    \end{itemize}
+    \vspace{0.2cm}
+    \begin{center}
+          \includegraphics[width=0.7\textwidth]{smiles.png}
+           \\
+           \tiny{O=C1c2c3cc4c5c6c3c3c(cc7c8c3c(ccc8c3nc8ccc(cc8n3c7=O)\\
+           N(C)C)c6ccc5c3nc5ccc(cc5n3c4=O)N(C)C)c2C(=O)N1}
+     \end{center}      
+\end{frame}
+
+\begin{frame}{Перерыв}
+\end{frame}
+
+
+	
+
+

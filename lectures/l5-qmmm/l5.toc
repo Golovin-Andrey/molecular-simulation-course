@@ -1,0 +1,2 @@
+\beamer@sectionintoc {1}{QM/MM}{5}{0}{1}
+\beamer@sectionintoc {2}{AdResS}{21}{0}{2}

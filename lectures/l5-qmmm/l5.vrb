@@ -1,0 +1,30 @@
+\frametitle{Реализация QM/MM в Gromacs}
+
+     \begin{itemize}
+         \item Добавляем атомы "заглушки":
+
+\begin{verbatim}
+[ virtual_sites2 ]
+LA QMatom MMatom 1 0.65
+\end{verbatim}
+
+а связь описывается:
+
+\begin{verbatim}
+[ constraints ]
+QMatom MMatom 2 0.153
+\end{verbatim}
+
+
+         \item Для атомов в QM системе надо поправить описание ковалентных
+             связей:
+
+
+\begin{verbatim}
+[ bonds ]
+QMatom1 QMatom2 5
+QMatom2 QMatom3 5
+\end{verbatim}
+
+         \item В mdp файле описываем параметры для QM системы.
+    \end{itemize}

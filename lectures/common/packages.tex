@@ -1,0 +1,94 @@
+%%% Поля и разметка страницы %%%
+\usepackage{lscape}		% Для включения альбомных страниц
+\usepackage{geometry}	% Для последующего задания полей
+%\usepackage[a4paper, mag=1000,left=2.5cm, right=1cm, top=2cm, bottom=2cm, headsep=0.7cm, footskip=1cm ]{geometry}
+
+%%% Кодировки и шрифты %%%
+%\usepackage{cmap}						% Улучшенный поиск русских слов в полученном pdf-файле
+%\usepackage[T2A]{fontenc}				% Поддержка русских букв
+%\usepackage[utf8]{inputenc}				% Кодировка utf8
+\usepackage{xltxtra}
+%\usepackage{fixltx2e}  %%% subscript
+%\usepackage{textcomp}
+%\usepackage[russian,english]{babel}	% Языки: русский, английский
+%\usepackage[14pt]{extsizes}
+
+%\usepackage{xunicode}
+\usepackage{color}
+\usepackage{colortbl}
+
+%%%%%%%%%
+ \usepackage{tikz}
+ \usepackage{pgf,pgfarrows,pgfnodes,pgfplots}
+ \usepackage{pgfplots}
+ \makeatletter
+ \pgfplotsset{compat=newest}
+ \makeatother
+\usepgfplotslibrary{external,patchplots}
+\usetikzlibrary{%
+  arrows,%
+  shapes.misc,% wg. rounded rectangle
+  shapes.arrows,%
+  chains,%
+  matrix,%
+  positioning,% wg. " of "
+  scopes,%
+  decorations.pathmorphing,% /pgf/decoration/random steps | erste Graphik
+  shadows%
+}
+
+\usepackage{listings}
+\usepackage{verbatim}
+
+
+%\usepackage{pscyr}						% Красивые русские шрифты
+
+%%% Математические пакеты %%%
+\usepackage{amsfonts,amssymb,amscd} % Математические дополнения от AMS
+
+%%% Оформление абзацев %%%
+\usepackage{indentfirst} % Красная строка
+
+%%% Цвета %%%
+%\usepackage[usenames]{color}
+%\usepackage{color}
+
+%%% Таблицы %%%
+\usepackage{tabularx}
+\usepackage{longtable}					% Длинные таблицы
+\usepackage{multirow,makecell,array}	% Улучшенное форматирование таблиц
+
+%%% Общее форматирование
+\usepackage[singlelinecheck=off,center]{caption}	% Многострочные подписи
+\usepackage{soul}									% Поддержка переносоустойчивых подчёркиваний и зачёркиваний
+
+%%% Библиография %%%
+%\usepackage{cite} % Красивые ссылки на литературу
+
+%%% Гиперссылки %%%
+%\usepackage[linktocpage=true,plainpages=false,pdfpagelabels=false]{hyperref}
+
+%%% Изображения %%%
+\usepackage{graphicx} % Подключаем пакет работы с графикой
+
+%%% Оглавление %%%
+%\usepackage[subfigure]{tocloft}
+\usepackage{pdftexcmds}
+%\usepackage{svg}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{sidecap}
+
+\usepackage{chemfig}
+\usepackage{multimedia}
+
+
+\usepackage{arydshln}
+
+%%%% Notes
+\usepackage{pgfpages}
+%\setbeameroption{show notes on second screen}
+%%%% EndNotes
+%\usepackage{subfigure}
+
+\usepackage{../common/pdfpc-commands}

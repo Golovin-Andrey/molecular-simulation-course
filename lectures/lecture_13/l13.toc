@@ -1,0 +1,6 @@
+\babel@toc {russian}{}\relax 
+\beamer@sectionintoc {1}{Свойства лигандов}{3}{0}{1}
+\beamer@sectionintoc {2}{QSAR}{14}{0}{2}
+\beamer@sectionintoc {3}{ML в хемоинформатике}{20}{0}{3}
+\beamer@sectionintoc {4}{Генеративные подходы}{34}{0}{4}
+\beamer@sectionintoc {5}{Frameworks}{39}{0}{5}

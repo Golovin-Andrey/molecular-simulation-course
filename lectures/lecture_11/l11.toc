@@ -1,0 +1,6 @@
+\babel@toc {english}{}
+\beamer@sectionintoc {1}{Введение}{3}{0}{1}
+\beamer@sectionintoc {2}{Сравнительное моделирование}{8}{0}{2}
+\beamer@sectionintoc {3}{Моделирование \textit {Ab initio}}{23}{0}{3}
+\beamer@sectionintoc {4}{Мета серверы}{28}{0}{4}
+\beamer@sectionintoc {5}{Заключение}{29}{0}{5}

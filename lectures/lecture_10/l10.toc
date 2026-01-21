@@ -1,0 +1,4 @@
+\babel@toc {russian}{}
+\beamer@sectionintoc {1}{Докинг}{3}{0}{1}
+\beamer@sectionintoc {2}{Макромолекулярный докинг}{14}{0}{2}
+\beamer@sectionintoc {3}{Rosetta}{26}{0}{3}

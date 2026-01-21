@@ -1,0 +1,21 @@
+\frametitle{Улучшение выравнивания}
+\small{
+\begin{verbatim}
+ 1   2   3   4   5   6   7   8   9   10  11  12  13  14
+\end{verbatim}
+\vspace{-0.5cm}\color{green}\begin{verbatim}
+PHE ASP ILE CYS ARG LEU PRO GLY SER ALA GLU ALA VAL CYS \end{verbatim}
+\vspace{-0.5cm}\color{red}\begin{verbatim}
+PHE ASN VAL CYS ARG THR PRO --- --- --- GLU ALA ILE CYS \end{verbatim}
+\vspace{-0.5cm}\color{blue}\begin{verbatim}
+PHE ASN VAL CYS ARG --- --- --- THR PRO GLU ALA ILE CYS \end{verbatim}
+}
+
+\begin{center}
+\setlength{\fboxsep}{1pt}
+\fcolorbox{black}{white}{
+\includegraphics[width=0.5\textwidth]{ali.png} } \\
+\tiny{
+Из книги ”Professional Gambling” от Gert Vriend
+}
+\end{center}

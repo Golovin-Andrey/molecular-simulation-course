@@ -1,0 +1,361 @@
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Уравнение Шредингера}
+	\[ \left ( -\frac{\hbar^2}{m}( \left [ \frac{\partial^2}{\partial x} + \frac{\partial^2}{\partial y} + \frac{\partial^2}{\partial z} \right ] +V \right )
+		\Psi (r,t) = i\hbar \frac{\partial \Psi(r,t)}{\partial t} 
+	\]
+	Или:
+	\[
+		H\Psi = E\Psi ; \quad H= \frac{-\hbar^2}{m} \nabla^2 - \frac{Ze^2}{4\pi \varepsilon_0 r}
+	\]
+  В молекулярной механике где апроксимируем электронную плотность уравнениями класической физики.
+	\[
+		F= m \frac{\partial^2r}{\partial t^2}
+	\]
+   Осталось придумать как следить за эволюцией системы во времени.
+
+\end{frame}
+
+
+\begin{frame}{Простое уравнение силового поля (СП)}
+
+\begin{center}
+$$ U=\sum_{bonds}{ \frac{k_i}{2} ( l_i - l_0)^2} + \sum_{angles}{ \frac{k_i}{2} ( \phi_i - \phi_0)^2} + \sum_{torsions} { \frac{V_n}{2} (1 + cos(n\omega - \gamma))} + $$
+$$ + \sum_{i=1}^N \sum_{j=i+1}^N  \left (   4 \epsilon_{ij} \left [ \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^{12} - \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^6  \right ] + 
+\frac{q_i q_j}{ 4\pi \epsilon_0 r_{ij}} \right ) $$  
+    \begin{tikzpicture} [xscale=.7,yscale=.6]
+%bond
+        \node (b1) at (4,3) {};
+        \node (b2) at (6,3) {};
+        \node (b3) at (0,0) {Молеклярная динамика};
+        \node (b4) at (10,0) {Монте-Карло};
+        \draw [ color   = red,   thick, ->  ] (b1) -- (b3);
+        \draw [ color   = blue,   thick, ->  ] (b2) -- (b4);
+        \end{tikzpicture}
+
+\end{center}
+
+\tiny{%
+\[ v(t+\frac{\Delta t}{2})=v(t-\frac{\Delta t}{2}) + \frac{F(t)}{m} \Delta t
+    \qquad
+    \qquad
+acc \left (o \to \eta \right)=min \left (1, exp \left \{ -\beta \left [ U(r^{N}) -U(r^{N})
+\right ] \right \}  \right ) 
+\]
+}
+\end{frame}
+
+\begin{frame}{Молекулярная динамика}
+\begin{figure}
+\centering
+\begin{tikzpicture}[node distance=1cm, auto]  
+\tikzset{%
+    mynode/.style={rectangle,draw=brown, top color=blue!10,bottom color=blue!10 },
+    myarrow/.style={->, >=latex', shorten >=1pt, thick},
+    mylabel/.style={text width=7em, text centered} 
+}  
+\node (nGray)   [mynode]   at      (0, 3) 
+{%
+    \begin{minipage}{0.4\textwidth}
+        \footnotesize Рассчёт силы действующей на атом  
+        \begin{center}
+        \normalsize
+$ F_i= \sum_j F_{ij} $
+       \end{center}
+    \end{minipage}
+};
+\node (nRed)    [mynode]    at      (5, 0)
+{%
+    \begin{minipage}{0.4\textwidth}
+       \footnotesize Расчёт новых координат  
+        \normalsize
+        \begin{center}
+            $ \frac{\partial^2r_i}{\partial t^2}=\frac{F_i}{m_i} $ \\
+            $ \frac{\partial r_i}{\partial t} =v_i , \frac{\partial
+            v_i}{\partial t} = \frac{F_i}{m_i} $
+       \end{center}
+    \end{minipage}
+};
+\node[mylabel, below of=nGray] (label1) at (-1,2) {%
+    \begin{minipage}{0.1\textwidth}
+           \[ \Delta t \]
+    \end{minipage}
+   };  
+\draw [ color   = red,   ultra thick,  -> ](nGray) |- (nRed);
+\draw [ color   = brown, ultra thick,  -> ](nRed) |- (nGray);
+
+
+
+\end{tikzpicture} 
+\medskip
+\end{figure}
+
+\end{frame}
+
+\section{QM/MM}
+\begin{frame}{Гибридное QM/ММ моделирование}
+    \begin{itemize}
+        \item  Основная идея: разделить большую систему на квантовую и молекулярную
+      части.
+        \item Электростатическое окружение из ММ части чувствуется QM частью.
+        \item ММ часть принимает силы из QM части и соответственно адаптируется.
+        \end{itemize}
+ \begin{center}
+ \begin{tikzpicture}[xscale=.5,yscale=.5]
+     \draw[thick, fill=green!20] (3,3) to [out=90,in=-90](6,5) to [out=90,in=0] (4,6) to [out=180,in=90] (0,3)
+     to [out=-90,in=180] (3,0) to [out=0,in=-90] (6,1) to [out=90,in=-90] (3,3);
+     \draw[draw,fill=cyan!20,fill opacity=.5] (4,3) circle [radius=1.5];
+     \draw[draw,fill=blue!50] (4,3) circle [radius=.5];
+     \draw[draw,->] (8,3) -- (4.5,3);
+     \draw[draw,->] (8,4) -- (5.2,4);
+     \node at (11,3) {Лиганд};
+     \node at (3.5,1) {Белок ММ};
+     \node at (12,4) {Белок+Лиганд QM};
+ \end{tikzpicture}
+ \end{center}
+
+ \end{frame}
+
+ \begin{frame}{Гибридное QM/ММ моделирование}
+     Простейший Гамильтониан для QM/MM системы:
+     \small\[
+         H= -\frac{1}{2} \sum _i^{elect} \nabla^2 +
+         \sum_i^{nucl}\sum_j^{elect}\frac {1}{r_{ij}} +
+         \sum_i^{nucl}\sum_j^{nucl}\frac{Z_iZ_j}{R_{ij}} -
+             \sum_i^{elect}\sum_j^{MM_q}\frac{Q_j}{R_{ij}}+
+             \sum_i^{nucl}\sum_j^{MM_q}\frac{Z_iQ_j}{R_{ij}}
+ \]
+     К QM/MM части можно добавить и VdW  составляющую:
+     \small\[
+    H_{QM/MM}= - \sum_i^{elect}\sum_j^{MM_q}\frac{Q_j}{R_{ij}} +
+\sum_i^{nucl}\sum_j^{MM_q}\frac{Z_iQ_j}{R_{ij}}+ \]
+\[\sum_i^{nucl}\sum_j^{MM_{atoms}} 
+   4 \epsilon_{ij} \left [ \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^{12} - \left ( \frac{\sigma_{ij}}{r_{ij}} \right )^6  \right ]  
+ \]
+
+ \end{frame}
+
+\begin{frame}{Enzyme simulations}
+    %\footnotesize изображения из http://depo.msu.ru\\
+    \centering
+    \begin{tikzpicture}
+        \node (1) {
+    \includegraphics[height=0.4\textheight]{enzyme_structure}
+    \includegraphics[height=0.4\textheight]{qmmm-fig}
+};
+        \node (2) [below of=1,yshift=-1.5cm] {
+            \Large
+    $ E = \frac{k}{2}(b_0 - b)^2 $ \hspace{2cm}   $ H\Psi=E\Psi $
+};
+    \end{tikzpicture}
+    \Large
+    \footnotesize https://en.wikipedia.org\\
+%    \normalsize
+ %   Несколько позиций определяют функцию?
+\end{frame}
+
+\begin{frame}{Реализации описания QM/MM, substractive}
+     \textbf{ONIOM}\\
+     \begin{itemize}
+         \item Расчитываем энергию и градиент для QM системы с желаемым уровнем
+             теории.
+         \item Расчитываем энергию и градиент для MM системы c учетом ранее
+             рассчитаных данных для QM системы.
+         \item Рассчитываем ММ энергию и градиенты для QM  системы и вычитаем.
+         \item Надо уметь описать QM систему в терминах  MM
+	 \item Теряется влияние электростатики на QM плотность
+    \end{itemize}
+    \[ E_{tot} = E_{I}^{QM} +E_{I+II}^{MM}-E_{I}^{MM} \]
+
+    Этот подход можно использовать не только для двух уровней теории, но и
+    больше.
+\end{frame}
+
+\begin{frame}{Additive schemes}
+    \[ E_{tot} = E_{I}^{QM} +E_{II}^{MM}+E_{I-II}^{MM-QM} \]
+     \begin{itemize}
+         \item Расчитываем энергию и градиент для QM системы с желаемым уровнем
+             теории.
+         \item Расчитываем энергию и градиент для MM системы
+         \item Рассчитываем энергию ММ-QM  взаимодействия  и градиенты.
+	 \item Взаимодействия внутри области ММ описываются на уровне силового поля. 
+	 \item Взаимодействие между двумя подсистемами рассматривается явно и взаимодействия могут быть описаны с различной
+степени сложности.
+    \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Additive schemes}
+	\centering
+    \includegraphics[height=0.8\textheight]{qmmm-scheme-link.png}
+\end{frame}
+
+ \begin{frame}{Реализации описания QM/MM}
+     \textbf{Встраивание электронов}\\
+    \[ H^{QM/MM} =
+H^{QM}_e-\sum_i^n\sum_J^M\frac{e^2Q_J}{4\pi\epsilon_0r_{iJ}}+\sum_A^N\sum_J^M\frac{e^2Z_AQ_J}{e\pi\epsilon_0R_{AJ}}
+    \]
+    \begin{itemize}
+        \item Ковалентные взаимодействия между QM и MM системами описываются соответсвующими параметрами из ММ
+        \item Для QM системы в месте разрыва связи добавляют протон для
+            восстановления системы до полного состояния.
+        \item
+            Сила действующая на этот протон "заглушку"  в QM системе
+            распределяется между атомами между которыми происходит раздел QM и
+            ММ системами
+            
+    \end{itemize}
+ \end{frame}
+
+
+ \begin{frame}{Реализации описания QM/MM}
+       \includegraphics[width=0.9\textwidth]{qmmm-link-orb.png}
+ \end{frame}
+
+
+\begin{frame}{Реализация распределения зарядов на границе}
+    \begin{minipage}{0.4\textwidth}
+       \includegraphics[width=0.9\textwidth]{qmm-charge-schemes.png}
+    \end{minipage}
+	\footnotesize
+    \begin{minipage}{0.4\textwidth}
+	    \begin{itemize}
+		    \item Cхема в Amber QM/MM. Заряд атома MM1 равномерно распределяется по всем атомам MM.
+		    \item Перераспределенный заряд (RC). Псевдоатомы добавляются в середину MM1-MM2
+		    \item Схема с перераспределенным зарядом и диполем (RCD). 
+		    \item Cхема смещения заряда (CS) схема. Заряды на атомах второй оболочки ММ изменяются, и 
+заряженные псевдоатомы 
+	    \end{itemize}
+    \end{minipage}
+\end{frame}
+
+
+ \begin{frame}{Реализации разрывов в пептидной связи}
+	 \centering
+       \includegraphics[width=0.7\textwidth]{qmmm-zlobin-pep.png}
+ \end{frame}
+
+ \begin{frame}{QML/MM интерфейс}
+	 \centering
+       \includegraphics[width=0.9\textwidth]{qmmm-ml-embeding.jpg}
+ \end{frame}
+
+\begin{frame}[fragile]{Реализация QM/MM в Gromacs}
+
+     \begin{itemize}
+         \item Добавляем атомы "заглушки":  
+
+\begin{verbatim}
+[ virtual_sites2 ]
+LA QMatom MMatom 1 0.65
+\end{verbatim}
+
+а связь описывается:
+
+\begin{verbatim}
+[ constraints ]
+QMatom MMatom 2 0.153
+\end{verbatim}
+
+
+         \item Для атомов в QM системе надо поправить описание ковалентных
+             связей:
+ 
+
+\begin{verbatim}
+[ bonds ]
+QMatom1 QMatom2 5
+QMatom2 QMatom3 5
+\end{verbatim}
+
+         \item В mdp файле описываем параметры для QM системы.
+    \end{itemize}
+\end{frame}
+
+
+ \begin{frame}{Гибридное QM/ММ моделирование}
+     \begin{itemize}
+         \item Атомы связки
+         \item Специальные орбитали
+         \end{itemize}
+         \vspace{.5cm}
+  \setlength{\fboxsep}{0pt}
+   \fcolorbox{brown}{white}{%
+       \includegraphics[width=0.33\textwidth]{qmmm1.png}
+       \includegraphics[width=0.33\textwidth]{qmmm2.png}
+       \includegraphics[width=0.33\textwidth]{qmmm3.png}
+   }
+   \end{frame}
+
+   \fullFrameMovie[loop&autostart]{../avi/qm-states.avi}{qm-states.png}{\copyrightText{Пример динамики QM части}}
+
+   \fullFrameMovie[loop&autostart]{../avi/ab-react.avi}{ab-react.png}{\copyrightText{Вариант для публикации: 10.1126/sciadv.1501695 }}
+
+
+\begin{frame}[plain]
+    \centering
+       \includegraphics[height=1\textheight]{pnas_qmmm.pdf}
+\end{frame}
+
+\section{AdResS}
+\begin{frame}{Adaptive resolution scheme}
+    \textbf{Описание взамиодействия между полноатомным  и
+        крупнозернистым описаниями системы}
+    \begin{itemize}
+        \item В отличие от QM/MM уровень описания молекул системы может меняться
+            "на лету"
+    \end{itemize}        
+    \begin{center}
+       \includegraphics[trim=0cm 2cm 0cm 2cm,clip,width=0.33\textwidth]{adress.png}
+    \end{center}
+\end{frame}
+
+\begin{frame}{Реализация AdResS}
+    \[
+\vec{F}_{\alpha\beta}=w_\alpha w_\beta \vec{F}^\mathrm{ex,mol}_{\alpha\beta} + \left
+[1-w_\alpha w_\beta\right] \vec{F}^\mathrm{cg,mol}_{\alpha\beta}~,
+\]
+\begin{center}
+\begin{tikzpicture}
+    \node at (2.5,0.5) {
+        \begin{tikzpicture}[rotate=0, xscale=1]
+            \begin{axis}
+                [ height=4cm,width=9cm,hide x axis,ylabel=$w(x)$ ]
+            \end{axis}
+        \end{tikzpicture}    
+    };
+    \node at (3,0.5) {
+        \begin{tikzpicture}[rotate=100, xscale=0.5]
+            \begin{axis}
+                [ hide x axis, hide y axis, line width = 4pt ]
+                \addplot[red!20,]{x*x*x};
+            \end{axis}
+        \end{tikzpicture}    
+    };
+    \node at (1,1)  {\wat{.3}};
+    \node at (0.5,0)  {\wat{.3}};
+    \node at (1.5,0)  {\wat{.3}};
+    
+    \draw[fill=blue!20] (3,0) circle [radius=.35];
+    \node at (3,0)  {\wat{.3}};
+    \draw[fill=blue!20] (2.5,1) circle [radius=.35];
+    \node at (2.5,1)  {\wat{.3}};
+    \draw[fill=blue!20] (3.5,1) circle [radius=.35];
+    \node at (3.5,1)  {\wat{.3}};
+
+    \draw[fill=blue!20] (5,1) circle [radius=.35];
+    \draw[fill=blue!20] (4.5,0) circle [radius=.35];
+    \draw[fill=blue!20] (5.5,0) circle [radius=.35];
+\end{tikzpicture}    
+\end{center}
+\[ w(x)=
+\left\{\begin{array}{c@{\;:\;}r@{x}l}
+0&&>d_\mathrm{ex}+d_\mathrm{hy}\\
+\cos^2\left(\frac{\pi}{2d_\mathrm{hy}}(x-d_\mathrm{ex})\right)&d_\mathrm{ex}+d_\mathrm{hy}>&>d_\mathrm{ex}\\
+1&d_\mathrm{ex}>&
+\end{array}\right.~,
+\]
+\end{frame}
+

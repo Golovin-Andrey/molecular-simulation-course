@@ -1,0 +1,240 @@
+\section{Механические модели ДНК}
+\begin{frame}{Freely Jointed Chain}
+    Имеется полимер из N мономеров, тогда не упакованная длина :$ L=Nl $
+    \begin{itemize}
+        \item сегменты между собой не взаимодействуют
+        \item полимер флуктуирует и его форма определяется простым распределением
+        \item Если полимер образует глобулу:
+        \begin{center}
+        \setlength{\fboxsep}{1pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.2\textwidth]{Ideal_chain_random_walk.png}
+           } 
+           \[ 
+               < R^2 > = Nl^2 =Ll ;\quad P(\vec R ) = \left ( \frac{3}{2 \pi N l^2} \right )^{3/2}e^{-\frac{3 \vec
+           R^2}{2Nl^2}} \] 
+           \[ 
+               \sqrt{\langle \vec{R^2} \rangle} = \sqrt N \, l = \sqrt{L \, l}
+            \]
+
+            \end{center}
+        \end{itemize}
+  \end{frame}
+
+\begin{frame}{Rod model}
+    ДНК представляется как стержень:
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=1.0\textwidth]{rod2.png}
+      }
+      \[ \Delta G = \frac{1}{2} EIL \alpha^2 \]
+      $ E $ - коэффициент Юнга\\
+      $ I $ - момент инерции, для цилиндра радиусом $r, I= \frac{\pi r^4}{4} $
+      \end{center}
+\end{frame}
+
+
+\begin{frame}{Rod model, последовательность контекста}
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.6\textwidth]{rod_table-eps-converted-to.pdf}
+      }
+      \end{center}
+
+\end{frame}
+
+\begin{frame}{Rod model, гибкость }
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.6\textwidth]{rod_dna_2-eps-converted-to}
+      }
+      \end{center}
+
+\end{frame}
+
+
+\begin{frame}{Rod model, биология}
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.6\textwidth]{rod_dna_3-eps-converted-to}
+      }
+      \end{center}
+
+\end{frame}
+
+\begin{frame}{Worm Like Chain model}
+    Суть модели это непрерывное описание цепи для решения ряда ограничений:
+    \begin{itemize}
+       \item Энтропийная эластичность ДНК цепи состоит из малых девиаций по оси молекулы из-за температуры
+       \item Направление цепи коррелирует с длинной цепи, называемой "the persistence length".\\
+           Для ДНК в 10 мМ растворе NaCl, $P_{DNA}$ = 150 п.о. или 550 nm.
+      \item Силы порядка $\frac{k_B T}{P} $ нужны для выравнивания и направления единиц эластичности вдоль оси полимера.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Worm Like Chain model}
+    Фиксированная величина длины контура, L и некая стандартная величина "сгибаемости", С.
+    \[ U = C \int_{s=0}^{s=L} \left |\frac{\partial t}{\partial s} \right | ^2\]
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.6\textwidth]{wlc.jpg}
+      }
+  \end{center}
+  \end{frame}
+
+
+\begin{frame}{Подытожим:}
+    \begin{itemize}
+        \item Для сил действующих в диапазоне <100 fN и >5pN модель FJC работает хорошо.
+            \[ f= \frac{k_B T}{b}\frac{1}{1-z/L} \]
+        \item WLC модель работает во всех диапазонах.
+            \[ f = \frac{k_B T}{P} \left [ \frac{1}{4(1-z/L)^2} -\frac{1}{4}+\frac{z}{L} \right ] \] 
+        \end{itemize}
+    \end{frame}
+
+\section{Мезомоделирование ДНК}
+    \begin{frame}{Моделирование ДНК на уровне пар оснований}
+        Рассмотрим типы движений пар оснований друг относительно друга.
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.5\textwidth]{bases-eps-converted-to}
+      }
+  \end{center}
+  \footnotesize{Rise (Ri), Slide (Sl), Shift (Sh), Twist (Tw), Roll (Ro), and Tilt (Ti) }
+  \end{frame}
+
+  \begin{frame}{Потенциал}
+        \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.9\textwidth]{elips1-eps-converted-to}
+      }
+
+      \[ U (A_1,A_2, r_{12})= U_r \eta_{12} \chi_{12} \]
+      \[ U_r = 4\epsilon \left ( \left ( \frac {\sigma}{h+\gamma\sigma} \right ) ^{12} - \left (%
+                  \frac{\sigma}{h+\gamma\sigma} \right )^{6}  \right ) \]
+
+              $\eta_{12}$ и $\chi_{12}$ отвечают за силу взаимодействия в зависимости  от ориентации эллипсов.
+          \end{center}
+\end{frame}
+
+\begin{frame}{Вид зависимостей}
+        \begin{center}
+        \setlength{\fboxsep}{3pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.75\textwidth]{pot-eps-converted-to}
+      }
+  \end{center}
+\end{frame}
+
+
+\begin{frame}{Растягивание}
+       \begin{center}
+       \setlength{\fboxsep}{3pt}
+         \fcolorbox{black}{white}{%
+         \includegraphics[width=0.8\textwidth]{strech-eps-converted-to}
+     }
+ \end{center}
+ Значения сил совпадают с экспериментальными. Локальные деформации реалистичны.
+ \end{frame}
+   
+
+ \section{Хроматин}
+ \begin{frame}{Хроматин}
+       \begin{center}
+       \setlength{\fboxsep}{3pt}
+         \fcolorbox{black}{white}{%
+         \includegraphics[width=0.9\textwidth]{dna-zigzag-solinoid.jpg}
+     }
+ \end{center}
+ \end{frame}
+
+\begin{frame}{Хроматин, модель блока}
+       \begin{center}
+       \setlength{\fboxsep}{0pt}
+         \fcolorbox{black}{white}{%
+         \includegraphics[width=0.45\textwidth]{ch_m1-eps-converted-to}
+         \includegraphics[width=0.45\textwidth]{ch_m2-eps-converted-to}
+     }
+ \end{center}
+ \end{frame}
+
+%\begin{frame}{Хроматин, фазовое пространство}
+%       \begin{center}
+%       \setlength{\fboxsep}{3pt}
+%         \fcolorbox{black}{white}{%
+%         \includegraphics[width=0.75\textwidth]{chr_phase.eps}
+%     }
+% \end{center}
+% \end{frame}
+
+
+\begin{frame}{Хроматин, запрещённые зоны}
+      \begin{center}
+      \setlength{\fboxsep}{3pt}
+        \fcolorbox{black}{white}{%
+            \includegraphics[width=0.95\textwidth]{ch_forbiden-eps-converted-to}
+    }
+\end{center}
+\end{frame}
+
+\begin{frame}{Хроматин, растягивание}
+ \begin{center}
+      \setlength{\fboxsep}{3pt}
+        \fcolorbox{black}{white}{%
+            \includegraphics[width=0.45\textwidth]{ch_str1-eps-converted-to}
+            \includegraphics[width=0.45\textwidth]{ch_str2-eps-converted-to}
+    }
+ \end{center}
+\end{frame}
+
+
+\begin{frame}{HiC}
+ \begin{center}
+      \setlength{\fboxsep}{3pt}
+        \fcolorbox{black}{white}{%
+            \includegraphics[width=0.9\textwidth]{dna-hic-roadmap.png}
+    }
+ \end{center}
+\end{frame}
+
+\fullFrameMovie[loop&autostart]{../img/1236083s5.mp4}{../img/1236083s5.png}{\copyrightText{Science. 2013 Nov 22; 342(6161): 948–953.}}
+
+
+\begin{frame}{chromatin architecture in haploid nuclei}
+ \begin{center}
+      \setlength{\fboxsep}{3pt}
+        \fcolorbox{black}{white}{%
+            \includegraphics[width=0.9\textwidth]{haploid-simulation.png}
+    }
+ \end{center}
+\end{frame}
+
+\begin{frame}{ДНК-оригами}
+ \begin{center}
+      \setlength{\fboxsep}{3pt}
+        \fcolorbox{black}{white}{%
+            \includegraphics[width=0.45\textwidth]{origami-pic2}
+            \includegraphics[width=0.45\textwidth]{origami-pic}
+    }
+ \end{center}
+doi: 10.1093/nar/gkx1262
+\end{frame}
+\begin{frame}{Моделирование ДНК-оригами}
+ \begin{center}
+      \setlength{\fboxsep}{3pt}
+        \fcolorbox{black}{white}{%
+            \includegraphics[width=0.9\textwidth]{origami-nar.png}
+    }
+ \end{center}
+10.1093/nar/gkx1262
+\end{frame}
+\end{document}
+
+

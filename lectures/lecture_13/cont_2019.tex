@@ -1,0 +1,456 @@
+
+
+
+\section{Свойства лигандов}
+
+\begin{frame}{Описание молекул}{}
+ \begin{itemize}
+	 \item Molecular descriptors. Параметры молекул это некие свойства в количественном описании, которые можно легко рассчитать зная только формулу молекулы. \\
+		 \vspace{1cm}
+		 \textbf{Примеры:}
+		 \begin{itemize}
+			 \item Молекулярная масса
+				 \item Количество атомов
+				 \item Распределение вода/октан
+				 \item Электротопологические индексы
+				 \item Молярная поляризуемость
+				 \item Топологические двугранные углы
+ \end{itemize}
+ \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Распределение октанол/вода}{}
+ \begin{itemize}
+	 \item		  log P где Р степень распределения вещества  в системе  октанол/вода. 
+	 \item		   Для некоторых  веществ трудно определить экспериментально.
+	 \item		    Можно использовать метод пертурбации свободной энергии. Есть ряд неудобств.
+	 \item			 Используют фрагментарный подход. Распределение для молекулы равно сумме распределения компонентов с коэффициентами.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Реализация: CLOGP}
+	\begin{itemize}
+		\item	 Предложено разбивать молекулу по одинарным связям на фрагменты.  
+	\end{itemize}
+	\begin{center}
+        \setlength{\fboxsep}{10pt}
+          \fcolorbox{black}{white}{%
+           \includegraphics[width=0.8\textwidth]{leach1.png}
+        }
+	\end{center}
+	\tiny{Leach,1996}
+	\end{frame}
+
+\begin{frame}{Молярная рефрактивность}
+Молярная рефрактивность отражает способность газа преломлять свет, что так же отражает поляризуемость молекулы.
+$$ MR=\frac{(n^2-1)MW}{(n^2+1)d} $$
+\textit{d} это плотность\\ 
+\textit{n} это некий индекс не сильно изменяющийся для органических соединений.
+\begin{itemize}
+	\item
+		На основании этого значения часто судят о размере молекулы и собственно плотности вещества
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Топологические индексы.}
+	\begin{itemize}
+		\item Хол и Кир предложили множество индексов позволяющих судить о молекуле в одной цифре.
+		\item Основа это дельта значения для тяжёлых атомов
+	\end{itemize}
+$$ \delta_i=\sigma_i - h_i \quad \delta_i^v=Z_i^v  -h_i \quad $$	
+\small 
+$ \delta $ : количество сигма электронов
+$ Z $ : количество валентных электронов \\
+\normalsize
+\textbf{Chi — молекулярные соединения:}
+\begin{columns}
+	\begin{column}{0.3\textwidth}
+		\small
+			$$ ^0 \chi =\sum_{atoms} (\sigma_i)^{-1/2}  $$
+			$$ ^0 \chi^v =\sum_{atoms} (\sigma_i^v)^{-1/2}  $$
+			$$ ^1 \chi =\sum_{atoms} (\sigma_i\sigma_j)^{-1/2}  $$
+			$$ ^1 \chi^v =\sum_{atoms} (\sigma_i^v\sigma_j^v)^{-1/2}  $$
+		\end{column}
+		\begin{column}{0.7\textwidth}
+			        \setlength{\fboxsep}{1pt}
+			          \fcolorbox{black}{white}{%
+			          \includegraphics[width=0.8\textheight]{leach2.png}
+			         } \\
+	\tiny{Leach,1996}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Фармакофорные индексы}
+	\begin{itemize}
+		\item	Как правило выделяют три точки. 
+		\item	Определяют расстояния между точками для разных  конформеров.
+	\end{itemize}
+	\begin{center}
+			        \setlength{\fboxsep}{1pt}
+			          \fcolorbox{black}{white}{%
+			          \includegraphics[width=0.7\textheight]{leach3.png}
+	         }
+  	 \tiny{Leach,1996}
+	\end{center}
+
+\end{frame}
+
+\begin{frame}{Создание выборки}
+	\begin{itemize}
+		\item	   Для поиска заготовки для лекарства важно создать хорошую стартовую выборку  соединений.
+		\item	   Используют рассчитанные параметры молекул для оценки качества выборки.
+		\item	   Надо добиться нормального распределения параметров.
+		\item	   Избегают высокой корреляции для избежания пере представленности выборки.
+	\end{itemize}
+\end{frame}
+	
+\section{Фрагментарное построение лиганда}
+\begin{frame}{Фрагментарное построение лиганда}
+	\begin{itemize}
+		\item 		 Сканирование по базам данных удобно, так как позволяет тут же проверить молекулу.
+		\item		 Сканирование не предполагает создание лиганда \textit{de novo.}
+		\item		 Суть фрагментарного построения лиганда состоит в поиске мест в активном центре белка, где связываются небольшие фрагменты молекул
+		\item 	     Соединяя фрагменты связями при сохранении места связывания, добиваются высоких констант.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Фрагментарное построение лиганда}
+	\begin{center}	
+			        \setlength{\fboxsep}{1pt}
+			          \fcolorbox{black}{white}{%
+			          \includegraphics[width=0.9\textheight]{leach4.png}
+			         }
+  	 \tiny{Leach,1996}
+	\end{center}  	 
+\end{frame}
+
+\begin{frame}{Фрагментарное построение лиганда, реализация}
+	\begin{itemize}
+		\item   GRID аналог докинга.
+		\item   MCSS сайт наполняется фрагментами и  с помощью ЕМ вычленяется место где фрагмент наиболее предпочтителен. Взаимодействия между фрагментами не учитываются.
+		\item   LUDI использует информацию из банка PDB для задания фрагментов образующих водородные связи и т.д.
+		\item   Необязательно всё моделировать, можно использовать РСА и ЯМР для определения места связывания фрагмента.
+	\end{itemize}
+\end{frame}
+	
+\begin{frame}{Реализация ковалентного связывания фрагментов}
+	\begin{itemize}
+		\item  Если у Вас есть два и более фрагмента, то можно искать способ их соединения по базам данных.
+		\item  Реализовано в CAVEAT.
+		\item  Можно строить автоматически строить скелеты. Главный критерий это сохранение взаимного положения фрагментов.
+		\item  Переход от скелета к молекуле сложен, так как надо реализовать возможность синтеза молекулы.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{}
+	\begin{center}	
+			        \setlength{\fboxsep}{1pt}
+			          \fcolorbox{black}{white}{%
+			          \includegraphics[width=0.65\textheight]{leach5.png}
+			         }
+  	 \tiny{Leach,1996}
+	\end{center}
+\end{frame}
+\section{QSAR}
+\begin{frame}{QSAR, количественные соотношения структура/ активность}
+	\begin{itemize}
+		\item 
+			 QSAR — построение математической модели для описания соотношений структура-активность
+			 Задача предсказать свойства молекулы in vivo
+			 В целом такое соотношение можно записать как:
+			 $$ v=f(p) $$ где \textit{v}: активность, а \textit{р}: свойсва из структуры \\
+			 $$ log \left  (\frac{1}{C} \right )=k_1 log P -k_2 (log P)^2 + k_3 \sigma + k_4 $$
+			 $$ \pi=log \left (\frac{P_X}{P_H} \right ) ;\quad
+		 log \left ( \frac{1}{C} \right ) =k_1 \pi  -k_2 \pi^2 + k_3 \sigma + k_4 $$
+	 \item На сегодняшний день существует множество модификаций этой простой формулы, которые учитывают множество параметров молекулы
+	\end{itemize}
+\end{frame}
+		 
+\begin{frame}{QSAR, электронный эффект}
+	Константа \textit{δ} отражает влияние заместителя на смещение электронной плотности. \\
+	Эффект можно увидеть при отрыве протона
+	\begin{center}	
+%			        \setlength{\fboxsep}{1pt}
+%			          \fcolorbox{black}{white}{
+			          \includegraphics[width=1.2\textheight]{qsar.png}
+%			         }
+	\end{center}
+	X=H   $$ K_h= K_{diss}= \frac{[PhCO_2^-]}{[PhCO_2H]} $$
+\end{frame}
+
+\begin{frame}{QSAR, выбор соединений}
+	\begin{itemize}
+		\item	  Для поиска коэффициентов надо синтезировать набор соединений с разными Р.
+		\item  Желательно равномерное распределение выбранных соединений в шкале Р. 
+		\item   Возможна также вариация соединений при разных рН и температуре.
+	\end{itemize}
+\end{frame}
+	
+\begin{frame}{Получение уравнения}
+	\begin{itemize}
+		\item Простейший подход это определение зависимости активности от параметра как линейной регрессии. Тогда определение коэффициентов это просто метод наименьших квадратов.
+		\item Линейная регрессия расширяется до  множественной линейной регрессии, где более чем одна независимая переменная. 
+		\item Считается, что для статистически значимого определения необходимо не менее 5 соединений на каждый параметр.
+		\item Существуют генетические  алгоритмы для поиска коэффициентов регрессии.  
+	\end{itemize}
+\end{frame}
+			
+\begin{frame}{Диаграмма Крейга}
+	\begin{center}
+        \setlength{\fboxsep}{1pt}
+%          \fcolorbox{black}{white}{
+             \begin{figure}
+              \def\svgwidth{0.9\textheight}
+              \includesvg{kreig}	
+		  \end{figure}
+%		   }
+	\end{center}
+\end{frame}
+
+\begin{frame}{Кросс-валидация}
+	 Распространённый способ проверки это выборочное удаление данных из выборки и сравнение результатов.
+\end{frame}
+
+\begin{frame}{Использование QSAR}
+	\begin{itemize}
+		\item   Главная задача это предсказать оптимальную структуру
+		\item   Часто бывает, что QSAR хорошо работает при интерполяции, а не при экстраполяции.
+		\item   Бывает необходимо использовать не линейную зависимость, применяют параболическую. 
+		\item   Существует билинейная модель:
+			$$ log(1/C)= k_1 log P - k_2(log(\beta P +1)) + k_3 $$
+		\item	Отсутствие корреляций для параметра скорее всего означает, что этот параметр не задействован в механизме.
+	\end{itemize}
+\end{frame}
+
+
+
+
+\section{Докинг}
+
+\begin{frame}{Докинг белок-лиганд}
+        Компьютерный метод, воспроизводящий связывание  лиганда с белком
+                          \setlength{\fboxsep}{10pt}
+                            \fcolorbox{black}{white}{%
+                                        \includegraphics[width=0.9\textwidth]{pic9.png}
+                                } \\
+В результате мы можем узнать положение лиганда в комплексе с белком и оценить конста
+нту связывания
+\end{frame}
+
+\begin{frame}{Положение в сайте связывания}
+        \begin{itemize}
+                \item Сайт связывания — место связывания лиганда
+                \item Геометрия связывания — место связывания, ориентация и конформация лиганда
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Использование докинга}
+        \textbf{Основные цели докинга:}
+        \begin{itemize}
+                \item   Виртуальный поиск лигандов
+                \item   Определение геометрии связывания лиганда
+        \end{itemize}
+        \textbf{Если мы знаем, как связывается лиганд, то:}
+        \begin{itemize}
+                \item   Мы можем узнать, какие части важны для связывания
+                \item   Можно предложить изменения для улучшения константы связывания
+                \item   Можем избежать ошибок
+        \end{itemize}
+        \includegraphics[width=0.2\textwidth]{pic10.jpg}
+\end{frame}
+
+\begin{frame}{Два основных компонента программ для докинга}
+        \begin{itemize}
+
+                \item   Алгоритм поиска
+                        \begin{itemize}
+                                \item           Установление места связывания
+                                \item           Установление геометрии связывания
+                                \end{itemize}
+                        \item                   Алгоритм расчёта константы связывания областей с низкой энергией.
+                        \end{itemize}
+\end{frame}
+
+\begin{frame}{Реализация}
+        \textbf{Сегодня существует много программ для докинга}
+        \begin{itemize}
+                \item AutoDock, DOCK, e-Hits, FlexX, FRED, Glide, GOLD, LigandFit, QXP, Surflex-Dock…и т.д.
+                \item разные алгоритмы оценки аффинности и разные алгоритмы поиска
+                \item Важно не путать лиганд-белок докинг и белок-белок докинг
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Практические аспекты}
+        \begin{itemize}
+                \item Часто PDB-структура содержит молекулы воды, почти всегда их надо убрать.
+                \item Надо добавлять протоны к структуре; His?
+                \item Часто в PDB неточно определена ориентация некоторых групп, что сказывается на паттерне водородных связей.
+                \item Протонирование лиганда и его таутомерные формы. 
+        \end{itemize}
+\end{frame}
+\begin{frame}{Rigid|Flexible докинг}
+        \begin{itemize}
+                \item Rigid: лиганд не имеет внутренних степеней свободы, т.е. вращение вокруг связей запрещено.
+                \item Flexible: предполагает учёт вращения вокруг связей лиганда.
+                \item Часто белок рассматривается как жёсткое тело
+        \end{itemize}
+\end{frame}
+
+\begin{frame}{Способы предсказания белок-белковых взаимодействий}
+    Взаимодействующие белки возможно ко-эволюционируют.
+    \begin{itemize}
+        \item Филогенетический профайлинг.\\
+            Поиск пар белковых семейств среди широкого ряда видов. Появление и исчезновение пар семейств возможно
+            указывает на взаимодействие.
+
+        \item Предсказание на основе подобия филогенетических деревьев.
+        \item Методы на основе классификации.
+        \item Поиск гомологичных  мест контакта.
+        \item Ассоциативные методы. Это поиск характеристических  последовательностей на основе профилей и мотивов.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Способы предсказания белок-белковых взаимодействий}
+    \vspace{1cm}
+    \begin{itemize}
+        \item Идентификация структурных паттернов на основе известных структурных данных. \\
+            Построение библиотеки и сканирование по ней.
+        \item Методы Байеса для анализа экспериментальных результатов с значимым уровнем шума.
+        \item Методы исключения доменных  пар. 
+        \item Моделирование структуры комплекса на основе известной структуры и оценка его качества.
+        \item Макромолекулярный докинг. 
+    \end{itemize}
+\end{frame}
+
+  \begin{frame}{Базы данных}
+      \begin{itemize}
+          \item \textbf{String} - база данных экспериментальных и предсказанных  взаимодействий; отличная графика;
+              http://string-db.org/
+          \item \textbf{IntAct} - база данных  на основе литературных  данных или прямая информация от авторов.
+              http://www.ebi.ac.uk/intact/
+          \item \textbf{iHOP} - Информация слинкованая с другими белками. Построена на основе литературных  данных.
+              Представление в виде кусочков текста. http://www.ihop-net.org/
+          \item \textbf{BioGRID} - Источники: литература и результаты high-throughput экспериментов; 
+              http://thebiogrid.org/
+          \item \textbf{MIPS}   Mammalian Protein-Protein Interaction Database, не работает :). 
+              http://mips.helmholtz-muenchen.de/proj/ppi
+      \end{itemize}
+  \end{frame}
+
+\section{Макромолекулярный докинг}
+\begin{frame}{Поиск наименьшего $\Delta G$}
+
+    \begin{itemize}
+        \item   Суть метода основывается на поиске соответствия поверхностей для достижения максимальной поверхности контакта.
+        \item После нахождения возможных конфигураций происходит ранжирование.
+            \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.5\textwidth]{d1.eps}
+           } 
+
+            \end{center}
+        \end{itemize}
+  \end{frame}
+  \begin{frame}{Белковый докинг с использованием FFT}
+            \begin{center}
+        \setlength{\fboxsep}{0pt}
+          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{fft.eps}
+           } 
+
+            \end{center}
+  \end{frame}
+
+  \begin{frame}{Оценка производительности}
+      \begin{itemize}
+          \item Success Rate: для данного количества предсказаний ($N_p$), это процент структур для которых был найден
+              как минимум один удачный результат
+          \item Hit Count: среднее количество хитов при данном значении $N_p$.
+      \end{itemize}
+  \end{frame}
+
+
+  \begin{frame}{Зависимость Success Rate от шага вращения}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{step.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+
+  \begin{frame}{Зависимость Hint count от шага вращения}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{hc.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+  \begin{frame}{Решеточная комплементарность поверхности}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{gsc.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+
+  \begin{frame}{Парная комплементарность поверхности}
+            \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{psc.eps}
+%           } 
+
+            \end{center}
+  \end{frame}
+
+  \begin{frame}{Функция оценки энергии связывания}
+
+      \[ \Delta G = \Delta E_{VdW} + \Delta E_{el.}+ \Delta G_{desol} +\Delta G_{const} \]
+
+      \begin{itemize}
+          \item $\Delta E_{VdW}$ - это комплементарность поверхности
+          \item $\Delta G_{desol}$ - это гидрофобика
+          \item $\Delta E_{el.}$ - это электростатика
+          \item $\Delta G_{const}$ - это изменение вращательной и прочих энтропий.
+          \end{itemize}
+
+          \[  \Delta G_{desol}= \sum_i \sum_j N_{ij}\Delta G_{ij} \]
+      \end{frame}
+
+      \begin{frame}{Влияние на Succes rate}
+      \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{desol_el.eps}
+%           } 
+
+            \end{center}
+
+      \end{frame}
+      \begin{frame}{Влияние на Hit Count}
+      \begin{center}
+%        \setlength{\fboxsep}{0pt}
+%          \fcolorbox{black}{white}{%
+          \includegraphics[width=0.8\textwidth]{hc_desol_el.eps}
+%           } 
+
+            \end{center}
+
+      \end{frame}
+
+\begin{frame}{Вопросы?}
+\end{frame}
+
